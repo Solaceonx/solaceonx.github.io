@@ -6,6 +6,20 @@
   <meta name="description" content="Research projects from Luke Y. Xia.">
   <title>Research — Luke Y. Xia</title>
   <link rel="stylesheet" href="styles.css?v=20261004b">
+  <style>
+    .research-publications {
+      display: grid;
+      gap: 16px;
+      max-width: 960px;
+      margin: 18px 0;
+      padding: 0;
+      list-style: none;
+    }
+    .research-publications li { min-width: 0; }
+    .research-publications a { font-size: 16px; font-weight: 600; }
+    .research-publications span { display: block; font-size: 14px; line-height: 1.5; }
+    .research-publication-venue { color: var(--muted); }
+  </style>
 </head>
 <body class="research-page starfield-page">
   <canvas id="starfield" aria-hidden="true"></canvas>
@@ -59,11 +73,27 @@
           <p class="research-label">Undergraduate work</p>
           <h2>Lead-Author Work</h2>
           <p>I am incredibly fortunate to have been advised by Professors <a href="https://dornsife.usc.edu/james-bullock/" target="_blank" rel="noopener">James Bullock,</a> <a href="https://ics.uci.edu/people/sandy-irani/" target="_blank" rel="noopener">Sandy Irani,</a> <a href="https://ireap.umd.edu/clark/faculty/1284/Marc-Swisdak" target="_blank" rel="noopener">Marc Swisdak,</a> <a href="https://faculty.uci.edu/profile/?facultyId=2190" target="_blank" rel="noopener">Steve White,</a> and <a href="http://www.kylekremer.com/" target="_blank" rel="noopener">Kyle Kremer</a>. Here are the papers that came out of my undergraduate work.</p>
-          <ul>
-            <li><a href="https://arxiv.org/abs/2611.38267" target="_blank" rel="noopener">Predicted Spins of Galactic Satellite Systems and How to Observe Them</a> (arXiv preprint, 2026)</li>
-            <li><a href="https://academic.oup.com/mnras/article/549/3/stag964/8690240" target="_blank" rel="noopener">Pickles on FIRE: The 3D Shape Evolution of Simulated Milky Way-Mass Galaxies</a> (MNRAS, 2026)</li>
-            <li><a href="https://doi.org/10.3847/1538-4357/ae31f4" target="_blank" rel="noopener">The Shape of FIREbox Galaxies and a Potential Tension with Low-Mass Disks</a> (ApJ, 2026, corresponding author)</li>
-            <li><a href="https://doi.org/10.1063/5.0222454" target="_blank" rel="noopener">Magnetic Reconnection on a Klein Bottle</a> (Physics of Plasmas, 2024)</li>
+          <ul class="research-publications" role="list">
+            <li>
+              <a href="https://arxiv.org/abs/2611.38267" target="_blank" rel="noopener">Predicted Spins of Galactic Satellite Systems and How to Observe Them</a>
+              <span><strong>Luke Y. Xia,</strong> James S. Bullock</span>
+              <span class="research-publication-venue">arXiv:2611.38267, 2026</span>
+            </li>
+            <li>
+              <a href="https://academic.oup.com/mnras/article/549/3/stag964/8690240" target="_blank" rel="noopener">Pickles on FIRE: The 3D Shape Evolution of Simulated Milky Way-Mass Galaxies</a>
+              <span><strong>Luke Y. Xia,</strong> Courtney Klein, Jenny D. Wang, James Bullock, Michael Boylan-Kolchin, Vincent Caudillo, Jorge Moreno, Francisco J. Mercado, Robert Feldmann</span>
+              <span class="research-publication-venue">Monthly Notices of the Royal Astronomical Society 549 (3), stag964, 2026</span>
+            </li>
+            <li>
+              <a href="https://doi.org/10.3847/1538-4357/ae31f4" target="_blank" rel="noopener">The Shape of FIREbox Galaxies and a Potential Tension with Low-Mass Disks</a>
+              <span>Courtney Klein, Jenny D. Wang, <strong>Luke Y. Xia,</strong> James S. Bullock, Jorge Moreno, Robert Feldmann, Francisco J. Mercado, Claude-André Faucher-Giguère, Jonathan Stern, N. Nicole Sanchez, Abdelaziz Hussein, Michelle S. Park</span>
+              <span class="research-publication-venue">The Astrophysical Journal 998 (1), 125, 2026 · Corresponding author</span>
+            </li>
+            <li>
+              <a href="https://doi.org/10.1063/5.0222454" target="_blank" rel="noopener">Magnetic Reconnection on a Klein Bottle</a>
+              <span><strong>Luke Y. Xia,</strong> Marc Swisdak</span>
+              <span class="research-publication-venue">Physics of Plasmas, 2024</span>
+            </li>
           </ul>
           <p>Open the project tabs below for quick summaries of these papers and to learn about the projects I haven’t published.</p>
           <div class="research-project-list">
