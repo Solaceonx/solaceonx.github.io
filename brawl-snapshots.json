@@ -91216,38 +91216,23 @@
   {
     "date": "2026-12-04",
     "label": "Dec 4",
-    "fetchedAt": "2026-12-04T09:41:05.365Z",
+    "fetchedAt": "2026-12-04T19:04:01.191Z",
     "tag": "#QVCQGUC99",
     "name": "Solaceonx",
     "trophies": 39580,
     "highestTrophies": 39580,
-    "lifetimeWinsTotal": 8688,
-    "threeVsThreeVictories": 7457,
+    "lifetimeWinsTotal": 8689,
+    "threeVsThreeVictories": 7458,
     "soloVictories": 227,
     "duoVictories": 1004,
-    "rankedPoints": 5546,
+    "rankedPoints": 5470,
     "trophyGamesTotal": 556,
     "trophyWinsTotal": 358,
     "trophyLossesTotal": 193,
-    "rankedGamesTotal": 759,
-    "rankedWinsTotal": 424,
-    "rankedLossesTotal": 333,
-    "trophyRecentGames": [
-      {
-        "brawler": "JANET",
-        "image": "assets/brawlers/16000057.png",
-        "mode": "Duo Showdown",
-        "result": "win",
-        "battleTime": "20261203T071805.000Z"
-      },
-      {
-        "brawler": "NORI",
-        "image": "assets/brawlers/16000107.png",
-        "mode": "Duo Showdown",
-        "result": "win",
-        "battleTime": "20261203T071537.000Z"
-      }
-    ],
+    "rankedGamesTotal": 762,
+    "rankedWinsTotal": 425,
+    "rankedLossesTotal": 335,
+    "trophyRecentGames": [],
     "trophyModeCounts": {
       "Knockout": 35,
       "Brawl Ball": 255,
@@ -91305,7 +91290,7 @@
     "rankedModeCounts": {
       "Knockout": 124,
       "Heist": 132,
-      "Brawl Ball": 124,
+      "Brawl Ball": 127,
       "Hot Zone": 110,
       "Bounty": 113,
       "Gem Grab": 156
@@ -91322,7 +91307,8 @@
       "BARLEY": 2,
       "POCO": 10,
       "BROCK": 4,
-      "ASH": 3
+      "ASH": 3,
+      "MR. P": 3
     },
     "rankedAllTimeBrawlerCounts": {
       "MICO": 36,
@@ -91354,7 +91340,7 @@
       "CHESTER": 11,
       "MEG": 2,
       "LARRY & LAWRIE": 2,
-      "MR. P": 17,
+      "MR. P": 20,
       "WILLOW": 2,
       "NORI": 2,
       "ASH": 12,
@@ -91889,9 +91875,6 @@
     ],
     "trackingSchemaVersion": 2,
     "seenBattleKeys": [
-      "20260910T221033.000Z:15000050:brawlBall:brawlBall:soloRanked",
-      "20260910T221321.000Z:15000050:brawlBall:brawlBall:soloRanked",
-      "20260910T221425.000Z:15000050:brawlBall:brawlBall:soloRanked",
       "20260910T221909.000Z:15000306:hotZone:hotZone:soloRanked",
       "20260910T222058.000Z:15000306:hotZone:hotZone:soloRanked",
       "20260910T222651.000Z:15000083:bounty:bounty:soloRanked",
@@ -92488,7 +92471,10 @@
       "20261204T092823.000Z:15000010:gemGrab:gemGrab:soloRanked",
       "20261204T093236.000Z:15000293:hotZone:hotZone:soloRanked",
       "20261204T093530.000Z:15000293:hotZone:hotZone:soloRanked",
-      "20261204T093801.000Z:15000293:hotZone:hotZone:soloRanked"
+      "20261204T093801.000Z:15000293:hotZone:hotZone:soloRanked",
+      "20261204T094346.000Z:15000118:brawlBall:brawlBall:soloRanked",
+      "20261204T094448.000Z:15000118:brawlBall:brawlBall:soloRanked",
+      "20261204T094711.000Z:15000118:brawlBall:brawlBall:soloRanked"
     ],
     "rankedGamesLog": [
       {
@@ -93462,6 +93448,18 @@
       {
         "date": "2026-12-04",
         "mode": "Hot Zone"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "Brawl Ball"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "Brawl Ball"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "Brawl Ball"
       }
     ]
   }

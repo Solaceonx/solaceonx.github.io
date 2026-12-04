@@ -672,22 +672,7 @@ window.BRAWL_DATA = {
         "trophies": 39580
       }
     ],
-    "recentGames": [
-      {
-        "brawler": "JANET",
-        "image": "assets/brawlers/16000057.png",
-        "mode": "Duo Showdown",
-        "result": "win",
-        "battleTime": "20261203T071805.000Z"
-      },
-      {
-        "brawler": "NORI",
-        "image": "assets/brawlers/16000107.png",
-        "mode": "Duo Showdown",
-        "result": "win",
-        "battleTime": "20261203T071537.000Z"
-      }
-    ],
+    "recentGames": [],
     "gamesHistory": [
       {
         "date": "2026-06-30",
@@ -2009,7 +1994,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-04",
         "label": "Dec 4",
-        "wins": 8688
+        "wins": 8689
       }
     ],
     "winsHistory": [
@@ -4146,7 +4131,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-04",
         "label": "Dec 4",
-        "points": 5546
+        "points": 5470
       }
     ],
     "gamesHistory": [
@@ -4798,7 +4783,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-04",
         "label": "Dec 4",
-        "games": 759
+        "games": 762
       }
     ],
     "winsHistory": [
@@ -5450,7 +5435,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-04",
         "label": "Dec 4",
-        "wins": 424
+        "wins": 425
       }
     ],
     "lossesHistory": [
@@ -6102,7 +6087,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-04",
         "label": "Dec 4",
-        "losses": 333
+        "losses": 335
       }
     ],
     "modes": [
@@ -6118,7 +6103,7 @@ window.BRAWL_DATA = {
       },
       {
         "mode": "Brawl Ball",
-        "count": 124,
+        "count": 127,
         "image": null
       },
       {
@@ -6167,6 +6152,11 @@ window.BRAWL_DATA = {
         "name": "ASH",
         "count": 3,
         "image": "assets/brawlers/16000051.png"
+      },
+      {
+        "name": "MR. P",
+        "count": 3,
+        "image": "assets/brawlers/16000031.png"
       },
       {
         "name": "BARLEY",
@@ -6251,6 +6241,11 @@ window.BRAWL_DATA = {
         "image": "assets/brawlers/16000061.png"
       },
       {
+        "name": "MR. P",
+        "count": 20,
+        "image": "assets/brawlers/16000031.png"
+      },
+      {
         "name": "BUZZ",
         "count": 18,
         "image": "assets/brawlers/16000049.png"
@@ -6259,11 +6254,6 @@ window.BRAWL_DATA = {
         "name": "GENE",
         "count": 17,
         "image": "assets/brawlers/16000021.png"
-      },
-      {
-        "name": "MR. P",
-        "count": 17,
-        "image": "assets/brawlers/16000031.png"
       },
       {
         "name": "KIT",
@@ -7395,6 +7385,18 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-04",
         "mode": "Hot Zone"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "Brawl Ball"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "Brawl Ball"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "Brawl Ball"
       }
     ]
   },
