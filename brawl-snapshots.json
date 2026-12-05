@@ -91878,23 +91878,108 @@
   {
     "date": "2026-12-05",
     "label": "Dec 5",
-    "fetchedAt": "2026-12-05T02:26:56.996Z",
+    "fetchedAt": "2026-12-05T13:20:44.917Z",
     "tag": "#QVCQGUC99",
     "name": "Solaceonx",
-    "trophies": 39580,
-    "highestTrophies": 39580,
-    "lifetimeWinsTotal": 8689,
-    "threeVsThreeVictories": 7458,
+    "trophies": 40033,
+    "highestTrophies": 40035,
+    "lifetimeWinsTotal": 8708,
+    "threeVsThreeVictories": 7477,
     "soloVictories": 227,
     "duoVictories": 1004,
     "rankedPoints": 5470,
-    "trophyGamesTotal": 556,
-    "trophyWinsTotal": 358,
-    "trophyLossesTotal": 193,
+    "trophyGamesTotal": 576,
+    "trophyWinsTotal": 377,
+    "trophyLossesTotal": 194,
     "rankedGamesTotal": 762,
     "rankedWinsTotal": 425,
     "rankedLossesTotal": 335,
-    "trophyRecentGames": [],
+    "trophyRecentGames": [
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Basket Brawl",
+        "result": "defeat",
+        "battleTime": "20261205T092152.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Basket Brawl",
+        "result": "victory",
+        "battleTime": "20261205T091735.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Basket Brawl",
+        "result": "victory",
+        "battleTime": "20261205T091411.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Basket Brawl",
+        "result": "victory",
+        "battleTime": "20261205T091143.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Basket Brawl",
+        "result": "victory",
+        "battleTime": "20261205T090805.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Basket Brawl",
+        "result": "victory",
+        "battleTime": "20261205T090630.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Basket Brawl",
+        "result": "victory",
+        "battleTime": "20261205T090440.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Basket Brawl",
+        "result": "victory",
+        "battleTime": "20261205T090220.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Basket Brawl",
+        "result": "victory",
+        "battleTime": "20261205T090057.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Basket Brawl",
+        "result": "victory",
+        "battleTime": "20261205T090003.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Basket Brawl",
+        "result": "victory",
+        "battleTime": "20261205T085717.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Basket Brawl",
+        "result": "victory",
+        "battleTime": "20261205T085417.000Z"
+      }
+    ],
     "trophyModeCounts": {
       "Knockout": 35,
       "Brawl Ball": 255,
@@ -91905,7 +91990,7 @@
       "Brawl Ball5V5": 33,
       "Gem Grab": 29,
       "Bounty": 15,
-      "Basket Brawl": 10,
+      "Basket Brawl": 30,
       "Duo Showdown": 55,
       "Trio Showdown": 18,
       "Heist": 3,
@@ -91947,7 +92032,7 @@
       "MAISIE": 1,
       "NORI": 27,
       "PIERCE": 18,
-      "LOU": 2
+      "LOU": 22
     },
     "rankedModeCounts": {
       "Knockout": 124,
@@ -92537,26 +92622,6 @@
     ],
     "trackingSchemaVersion": 2,
     "seenBattleKeys": [
-      "20260910T221909.000Z:15000306:hotZone:hotZone:soloRanked",
-      "20260910T222058.000Z:15000306:hotZone:hotZone:soloRanked",
-      "20260910T222651.000Z:15000083:bounty:bounty:soloRanked",
-      "20260910T222900.000Z:15000083:bounty:bounty:soloRanked",
-      "20260910T223111.000Z:15000083:bounty:bounty:soloRanked",
-      "20260910T223453.000Z:15000368:knockout:knockout:soloRanked",
-      "20260910T223623.000Z:15000368:knockout:knockout:soloRanked",
-      "20260910T224139.000Z:15000300:hotZone:hotZone:soloRanked",
-      "20260910T224428.000Z:15000300:hotZone:hotZone:soloRanked",
-      "20260913T003658.000Z:15000440:knockout:knockout:soloRanked",
-      "20260913T003829.000Z:15000440:knockout:knockout:soloRanked",
-      "20260913T004332.000Z:15000050:brawlBall:brawlBall:soloRanked",
-      "20260913T004424.000Z:15000050:brawlBall:brawlBall:soloRanked",
-      "20260913T004905.000Z:15000019:heist:heist:soloRanked",
-      "20260913T005119.000Z:15000019:heist:heist:soloRanked",
-      "20260913T005407.000Z:15000019:heist:heist:soloRanked",
-      "20260913T005836.000Z:15000072:heist:heist:soloRanked",
-      "20260913T010000.000Z:15000072:heist:heist:soloRanked",
-      "20260913T010157.000Z:15000072:heist:heist:soloRanked",
-      "20260913T010632.000Z:15000293:hotZone:hotZone:soloRanked",
       "20260913T010841.000Z:15000293:hotZone:hotZone:soloRanked",
       "20260913T011256.000Z:15000019:heist:heist:soloRanked",
       "20260913T011505.000Z:15000019:heist:heist:soloRanked",
@@ -93136,7 +93201,27 @@
       "20261204T093801.000Z:15000293:hotZone:hotZone:soloRanked",
       "20261204T094346.000Z:15000118:brawlBall:brawlBall:soloRanked",
       "20261204T094448.000Z:15000118:brawlBall:brawlBall:soloRanked",
-      "20261204T094711.000Z:15000118:brawlBall:brawlBall:soloRanked"
+      "20261204T094711.000Z:15000118:brawlBall:brawlBall:soloRanked",
+      "20261205T084241.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T084333.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T084438.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T084735.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T084826.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T084938.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T085036.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T085300.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T085417.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T085717.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T090003.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T090057.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T090220.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T090440.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T090630.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T090805.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T091143.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T091411.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T091735.000Z:15000387:basketBrawl:basketBrawl:ranked",
+      "20261205T092152.000Z:15000387:basketBrawl:basketBrawl:ranked"
     ],
     "rankedGamesLog": [
       {
