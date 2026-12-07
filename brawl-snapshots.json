@@ -93372,23 +93372,65 @@
   {
     "date": "2026-12-07",
     "label": "Dec 7",
-    "fetchedAt": "2026-12-07T03:30:30.532Z",
+    "fetchedAt": "2026-12-07T15:21:46.832Z",
     "tag": "#QVCQGUC99",
     "name": "Solaceonx",
-    "trophies": 40043,
-    "highestTrophies": 40043,
-    "lifetimeWinsTotal": 8709,
-    "threeVsThreeVictories": 7478,
+    "trophies": 40048,
+    "highestTrophies": 40048,
+    "lifetimeWinsTotal": 8711,
+    "threeVsThreeVictories": 7480,
     "soloVictories": 227,
     "duoVictories": 1004,
     "rankedPoints": 5470,
-    "trophyGamesTotal": 577,
-    "trophyWinsTotal": 378,
-    "trophyLossesTotal": 194,
+    "trophyGamesTotal": 583,
+    "trophyWinsTotal": 380,
+    "trophyLossesTotal": 198,
     "rankedGamesTotal": 762,
     "rankedWinsTotal": 425,
     "rankedLossesTotal": 335,
     "trophyRecentGames": [
+      {
+        "brawler": "LUMI",
+        "image": "assets/brawlers/16000091.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261207T034119.000Z"
+      },
+      {
+        "brawler": "LUMI",
+        "image": "assets/brawlers/16000091.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261207T034015.000Z"
+      },
+      {
+        "brawler": "LUMI",
+        "image": "assets/brawlers/16000091.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261207T033645.000Z"
+      },
+      {
+        "brawler": "LUMI",
+        "image": "assets/brawlers/16000091.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261207T033446.000Z"
+      },
+      {
+        "brawler": "LUMI",
+        "image": "assets/brawlers/16000091.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261207T033319.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261207T033153.000Z"
+      },
       {
         "brawler": "KAZE",
         "image": "assets/brawlers/16000094.png",
@@ -93430,53 +93472,11 @@
         "mode": "Basket Brawl",
         "result": "victory",
         "battleTime": "20261205T090805.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T090630.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T090440.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T090220.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T090057.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T090003.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T085717.000Z"
       }
     ],
     "trophyModeCounts": {
       "Knockout": 35,
-      "Brawl Ball": 256,
+      "Brawl Ball": 262,
       "Hot Zone": 38,
       "Knockout5V5": 3,
       "Air Hockey": 11,
@@ -93493,14 +93493,14 @@
     },
     "trophyBrawlerCounts": {
       "GENE": 42,
-      "LUMI": 65,
+      "LUMI": 70,
       "COLETTE": 78,
       "GUS": 12,
       "TICK": 5,
       "RUFFS": 2,
       "8-BIT": 3,
       "SURGE": 73,
-      "KAZE": 43,
+      "KAZE": 44,
       "BYRON": 14,
       "BO": 9,
       "MICO": 1,
@@ -94116,12 +94116,6 @@
     ],
     "trackingSchemaVersion": 2,
     "seenBattleKeys": [
-      "20260913T011256.000Z:15000019:heist:heist:soloRanked",
-      "20260913T011505.000Z:15000019:heist:heist:soloRanked",
-      "20260913T011931.000Z:15000306:hotZone:hotZone:soloRanked",
-      "20260913T012127.000Z:15000306:hotZone:hotZone:soloRanked",
-      "20260913T012539.000Z:15000306:hotZone:hotZone:soloRanked",
-      "20260913T012716.000Z:15000306:hotZone:hotZone:soloRanked",
       "20260913T012906.000Z:15000306:hotZone:hotZone:soloRanked",
       "20260913T013324.000Z:15000548:knockout:knockout:soloRanked",
       "20260913T013557.000Z:15000548:knockout:knockout:soloRanked",
@@ -94715,7 +94709,13 @@
       "20261205T091411.000Z:15000387:basketBrawl:basketBrawl:ranked",
       "20261205T091735.000Z:15000387:basketBrawl:basketBrawl:ranked",
       "20261205T092152.000Z:15000387:basketBrawl:basketBrawl:ranked",
-      "20261207T033014.000Z:15001379:brawlBall:brawlBall:ranked"
+      "20261207T033014.000Z:15001379:brawlBall:brawlBall:ranked",
+      "20261207T033153.000Z:15001379:brawlBall:brawlBall:ranked",
+      "20261207T033319.000Z:15001379:brawlBall:brawlBall:ranked",
+      "20261207T033446.000Z:15001379:brawlBall:brawlBall:ranked",
+      "20261207T033645.000Z:15001379:brawlBall:brawlBall:ranked",
+      "20261207T034015.000Z:15001379:brawlBall:brawlBall:ranked",
+      "20261207T034119.000Z:15001379:brawlBall:brawlBall:ranked"
     ],
     "rankedGamesLog": [
       {

@@ -684,10 +684,52 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-07",
         "label": "Dec 7",
-        "trophies": 40043
+        "trophies": 40048
       }
     ],
     "recentGames": [
+      {
+        "brawler": "LUMI",
+        "image": "assets/brawlers/16000091.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261207T034119.000Z"
+      },
+      {
+        "brawler": "LUMI",
+        "image": "assets/brawlers/16000091.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261207T034015.000Z"
+      },
+      {
+        "brawler": "LUMI",
+        "image": "assets/brawlers/16000091.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261207T033645.000Z"
+      },
+      {
+        "brawler": "LUMI",
+        "image": "assets/brawlers/16000091.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261207T033446.000Z"
+      },
+      {
+        "brawler": "LUMI",
+        "image": "assets/brawlers/16000091.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261207T033319.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261207T033153.000Z"
+      },
       {
         "brawler": "KAZE",
         "image": "assets/brawlers/16000094.png",
@@ -729,48 +771,6 @@ window.BRAWL_DATA = {
         "mode": "Basket Brawl",
         "result": "victory",
         "battleTime": "20261205T090805.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T090630.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T090440.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T090220.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T090057.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T090003.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T085717.000Z"
       }
     ],
     "gamesHistory": [
@@ -1437,7 +1437,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-07",
         "label": "Dec 7",
-        "games": 577
+        "games": 583
       }
     ],
     "lifetimeWinsHistory": [
@@ -2124,7 +2124,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-07",
         "label": "Dec 7",
-        "wins": 8709
+        "wins": 8711
       }
     ],
     "winsHistory": [
@@ -2791,7 +2791,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-07",
         "label": "Dec 7",
-        "wins": 378
+        "wins": 380
       }
     ],
     "lossesHistory": [
@@ -3458,13 +3458,13 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-07",
         "label": "Dec 7",
-        "losses": 194
+        "losses": 198
       }
     ],
     "modes": [
       {
         "mode": "Brawl Ball",
-        "count": 256,
+        "count": 262,
         "image": null
       },
       {
