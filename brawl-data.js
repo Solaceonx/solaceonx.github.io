@@ -690,9 +690,21 @@ window.BRAWL_DATA = {
         "date": "2026-12-08",
         "label": "Dec 8",
         "trophies": 40048
+      },
+      {
+        "date": "2026-12-09",
+        "label": "Dec 9",
+        "trophies": 40044
       }
     ],
     "recentGames": [
+      {
+        "brawler": "LUMI",
+        "image": "assets/brawlers/16000091.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261208T234107.000Z"
+      },
       {
         "brawler": "LUMI",
         "image": "assets/brawlers/16000091.png",
@@ -769,13 +781,6 @@ window.BRAWL_DATA = {
         "mode": "Basket Brawl",
         "result": "victory",
         "battleTime": "20261205T091143.000Z"
-      },
-      {
-        "brawler": "LOU",
-        "image": "assets/brawlers/16000041.png",
-        "mode": "Basket Brawl",
-        "result": "victory",
-        "battleTime": "20261205T090805.000Z"
       }
     ],
     "gamesHistory": [
@@ -1448,6 +1453,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-08",
         "label": "Dec 8",
         "games": 583
+      },
+      {
+        "date": "2026-12-09",
+        "label": "Dec 9",
+        "games": 584
       }
     ],
     "lifetimeWinsHistory": [
@@ -2140,6 +2150,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-08",
         "label": "Dec 8",
         "wins": 8711
+      },
+      {
+        "date": "2026-12-09",
+        "label": "Dec 9",
+        "wins": 8711
       }
     ],
     "winsHistory": [
@@ -2811,6 +2826,11 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-08",
         "label": "Dec 8",
+        "wins": 380
+      },
+      {
+        "date": "2026-12-09",
+        "label": "Dec 9",
         "wins": 380
       }
     ],
@@ -3484,12 +3504,17 @@ window.BRAWL_DATA = {
         "date": "2026-12-08",
         "label": "Dec 8",
         "losses": 198
+      },
+      {
+        "date": "2026-12-09",
+        "label": "Dec 9",
+        "losses": 199
       }
     ],
     "modes": [
       {
         "mode": "Brawl Ball",
-        "count": 262,
+        "count": 263,
         "image": null
       },
       {
@@ -4337,6 +4362,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-08",
         "label": "Dec 8",
         "points": 5470
+      },
+      {
+        "date": "2026-12-09",
+        "label": "Dec 9",
+        "points": 5470
       }
     ],
     "gamesHistory": [
@@ -5008,6 +5038,11 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-08",
         "label": "Dec 8",
+        "games": 762
+      },
+      {
+        "date": "2026-12-09",
+        "label": "Dec 9",
         "games": 762
       }
     ],
@@ -5681,6 +5716,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-08",
         "label": "Dec 8",
         "wins": 425
+      },
+      {
+        "date": "2026-12-09",
+        "label": "Dec 9",
+        "wins": 425
       }
     ],
     "lossesHistory": [
@@ -6352,6 +6392,11 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-08",
         "label": "Dec 8",
+        "losses": 335
+      },
+      {
+        "date": "2026-12-09",
+        "label": "Dec 9",
         "losses": 335
       }
     ],
