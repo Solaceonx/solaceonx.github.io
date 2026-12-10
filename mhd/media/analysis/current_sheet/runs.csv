@@ -388,11 +388,222 @@ enzo_ct,Enzo CT,64,42,complete,True,2.5,17.136761,1,Code-reported: Enzo wall clo
 enzo_ct,Enzo CT,128,42,complete,True,2.5,31.979821,1,Code-reported: Enzo wall clock at the end (with its output); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-enzo-ct-run-N128-s42/data/enzo_ct_r1,
 enzo_ct,Enzo CT,256,42,complete,True,2.5,102.350941,1,Code-reported: Enzo wall clock at the end (with its output); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-enzo-ct-run-N256-s42/data/enzo_ct_r1,
 enzo_ct,Enzo CT,512,42,complete,True,2.5,441.269738,1,Code-reported: Enzo wall clock at the end (with its output); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-enzo-ct-run-N512-s42/data/enzo_ct_r1,
-phantom_sph,Phantom SPH,32,42,complete,True,2.5,54.6,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/current_sheet-phantom-sph-run-N32-s42/data/phantom_sph_r1,
-phantom_sph,Phantom SPH,64,42,complete,True,2.5,292.57,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/current_sheet-phantom-sph-run-N64-s42/data/phantom_sph_r1,
-phantom_sph,Phantom SPH,128,42,complete,True,2.5,662.14,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/current_sheet-phantom-sph-run-N128-s42/data/phantom_sph_r1,
-phantom_sph,Phantom SPH,256,42,complete,True,2.5,2236.5,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/current_sheet-phantom-sph-run-N256-s42/data/phantom_sph_r1,
-phantom_sph,Phantom SPH,512,42,complete,True,2.5,14905.0,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/current_sheet-phantom-sph-run-N512-s42/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,32,42,complete,True,2.5,54.6,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/current_sheet-phantom-sph-run-N32-s42/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,64,42,complete,True,2.5,292.57,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/current_sheet-phantom-sph-run-N64-s42/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,128,42,complete,True,2.5,662.14,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/current_sheet-phantom-sph-run-N128-s42/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,256,42,complete,True,2.5,2236.5,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/current_sheet-phantom-sph-run-N256-s42/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,512,42,complete,True,2.5,14905.0,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/current_sheet-phantom-sph-run-N512-s42/data/phantom_sph_r1,
+castro_plm,Castro PLM,32,42,complete,True,2.5,1.365763178,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-castro-plm-run-N32-s42/data/castro_plm_r1,
+castro_plm,Castro PLM,64,42,complete,True,2.5,2.634613283,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-castro-plm-run-N64-s42/data/castro_plm_r1,
+castro_plm,Castro PLM,128,42,complete,True,2.5,8.108670208,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-castro-plm-run-N128-s42/data/castro_plm_r1,
+castro_plm,Castro PLM,256,42,failed,False,2.375,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-castro-plm-run-N256-s42/data/castro_plm_r1,"exit code 1; missing output times [2.5]
+ of maximum length dt = 0.0003708699311
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 2.442773941 with dt = 0.0003708699311[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000600243 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0003708699311 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 0.0001854349656
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 2.442773941 with dt = 0.0001854349656[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000597911 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0001854349656 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 9.271748278e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 2.442773941 with dt = 9.271748278e-05[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000600236 on level 0
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[32m  Beginning subcycle 2 starting at time 2.442866658 with dt = 9.271748278e-05[0m
+  Estimated number of subcycles remaining: 7
+
+... mhd ...!!! 
+
+Castro::do_new_sources() time = 0.000618248 on level 0
+
+Castro::do_old_sources() time = 0.000563005 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 9.271748278e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 4.635874139e-05
+[0m
+
+  The subcycle mechanism requested 14 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm,Castro PLM,512,42,failed,False,1.5,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-castro-plm-run-N512-s42/data/castro_plm_r1,"exit code 1; missing output times [1.625, 1.75, 1.875, 2.0, 2.125, 2.25, 2.375, 2.5]
+emaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001430943 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0002315930442 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 0.0001157965221
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 1.538858927 with dt = 0.0001157965221[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001414836 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0001157965221 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 5.789826104e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 1.538858927 with dt = 5.789826104e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001441631 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 5.789826104e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.894913052e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 1.538858927 with dt = 2.894913052e-05[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.0024847 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 2.894913052e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.447456526e-05
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_ppm,Castro PPM,32,42,complete,True,2.5,1.210709205,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-castro-ppm-run-N32-s42/data/castro_ppm_r1,
+castro_ppm,Castro PPM,64,42,complete,True,2.5,2.91776124,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-castro-ppm-run-N64-s42/data/castro_ppm_r1,
+castro_ppm,Castro PPM,128,42,complete,True,2.5,8.515857494,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-castro-ppm-run-N128-s42/data/castro_ppm_r1,
+castro_ppm,Castro PPM,256,42,failed,False,1.75,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-castro-ppm-run-N256-s42/data/castro_ppm_r1,"exit code 1; missing output times [1.875, 2.0, 2.125, 2.25, 2.375, 2.5]
+maining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000980713 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0006690965275 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 0.0003345482638
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 1.861969512 with dt = 0.0003345482638[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000500875 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0003345482638 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 0.0001672741319
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 1.861969512 with dt = 0.0001672741319[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.00050141 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0001672741319 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 8.363706594e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 1.861969512 with dt = 8.363706594e-05[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000502714 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 8.363706594e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 4.181853297e-05
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_ppm,Castro PPM,512,42,complete,True,2.5,369.519919,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-castro-ppm-run-N512-s42/data/castro_ppm_r1,
 ramses2_matched,RAMSES II HLL,32,42,complete,True,2.5,0.5531728,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.5,ramses2_results/current_sheet-ramses2-matched-run-N32-s42/data/ramses2_matched_r1,
 ramses2_matched,RAMSES II HLL,64,42,complete,True,2.5,2.00125,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.5,ramses2_results/current_sheet-ramses2-matched-run-N64-s42/data/ramses2_matched_r1,
 ramses2_matched,RAMSES II HLL,128,42,complete,True,2.5,15.8114393,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.5,ramses2_results/current_sheet-ramses2-matched-run-N128-s42/data/ramses2_matched_r1,
@@ -423,3 +634,93 @@ ramses2f32_uct,RAMSES II UCT-HLLD fp32,64,42,complete,True,2.5,0.8980119,1,Code-
 ramses2f32_uct,RAMSES II UCT-HLLD fp32,128,42,complete,True,2.5,4.3032489,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.8,ramses2_results/current_sheet-ramses2f32-uct-run-N128-s42/data/ramses2f32_uct_r1,
 ramses2f32_uct,RAMSES II UCT-HLLD fp32,256,42,complete,True,2.5,48.5872154,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.8,ramses2_results/current_sheet-ramses2f32-uct-run-N256-s42/data/ramses2f32_uct_r1,
 ramses2f32_uct,RAMSES II UCT-HLLD fp32,512,42,complete,True,2.5,833.9036865,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.8,ramses2_results/current_sheet-ramses2f32-uct-run-N512-s42/data/ramses2f32_uct_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,32,42,complete,True,2.5,0.4442485,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenakf32-matched-run-N32-s42/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,64,42,complete,True,2.5,8.160722,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenakf32-matched-run-N64-s42/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,128,42,complete,True,2.5,15.05775,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenakf32-matched-run-N128-s42/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,256,42,complete,True,2.5,134.309,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenakf32-matched-run-N256-s42/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,512,42,complete,True,2.5,1839.087,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenakf32-matched-run-N512-s42/data/athenakf32_matched_r1,
+athenakf32_best,AthenaK PPM/HLLD fp32,32,42,complete,True,2.5,0.7912785,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenakf32-best-run-N32-s42/data/athenakf32_best_r1,
+athenakf32_best,AthenaK PPM/HLLD fp32,64,42,complete,True,2.5,5.666223,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenakf32-best-run-N64-s42/data/athenakf32_best_r1,
+athenakf32_best,AthenaK PPM/HLLD fp32,128,42,not a result,False,2.5,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenakf32-best-run-N128-s42/data/athenakf32_best_r1,"field energy above 10 times AthenaK's after t = 2.5: ran to the end, not a result"
+athenakf32_best,AthenaK PPM/HLLD fp32,256,42,not a result,False,2.5,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenakf32-best-run-N256-s42/data/athenakf32_best_r1,"field energy above 10 times AthenaK's after t = 2.5: ran to the end, not a result"
+athenakf32_best,AthenaK PPM/HLLD fp32,512,42,complete,True,2.5,3803.922,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenakf32-best-run-N512-s42/data/athenakf32_best_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,32,42,complete,True,2.5,0.929,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenapkf32-matched-run-N32-s42/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,64,42,complete,True,2.5,1.41,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenapkf32-matched-run-N64-s42/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,128,42,complete,True,2.5,4.39,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenapkf32-matched-run-N128-s42/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,256,42,complete,True,2.5,9.81,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenapkf32-matched-run-N256-s42/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,512,42,complete,True,2.5,32.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenapkf32-matched-run-N512-s42/data/athenapkf32_matched_r1,
+athenapkf32_best,AthenaPK PPM/HLLD fp32,32,42,complete,True,2.5,1.63,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenapkf32-best-run-N32-s42/data/athenapkf32_best_r1,
+athenapkf32_best,AthenaPK PPM/HLLD fp32,64,42,not a result,False,2.5,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenapkf32-best-run-N64-s42/data/athenapkf32_best_r1,"field energy above 10 times AthenaK's after t = 2.5: ran to the end, not a result"
+athenapkf32_best,AthenaPK PPM/HLLD fp32,128,42,not a result,False,2.5,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenapkf32-best-run-N128-s42/data/athenapkf32_best_r1,"field energy above 10 times AthenaK's after t = 2.5: ran to the end, not a result"
+athenapkf32_best,AthenaPK PPM/HLLD fp32,256,42,complete,True,2.5,55.6,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenapkf32-best-run-N256-s42/data/athenapkf32_best_r1,
+athenapkf32_best,AthenaPK PPM/HLLD fp32,512,42,complete,True,2.5,131.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/current_sheet-athenapkf32-best-run-N512-s42/data/athenapkf32_best_r1,
+athenak_matched_own,"AthenaK PLM/HLLE, Courant 0.4",32,42,complete,True,2.5,0.2655168,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenak-matched_own-run-N32-s42/data/athenak_matched_own_r1,
+athenak_matched_own,"AthenaK PLM/HLLE, Courant 0.4",64,42,complete,True,2.5,0.4413331,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenak-matched_own-run-N64-s42/data/athenak_matched_own_r1,
+athenak_matched_own,"AthenaK PLM/HLLE, Courant 0.4",128,42,complete,True,2.5,0.8747581,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenak-matched_own-run-N128-s42/data/athenak_matched_own_r1,
+athenak_matched_own,"AthenaK PLM/HLLE, Courant 0.4",256,42,complete,True,2.5,3.634415,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenak-matched_own-run-N256-s42/data/athenak_matched_own_r1,
+athenak_matched_own,"AthenaK PLM/HLLE, Courant 0.4",512,42,complete,True,2.5,13.30445,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenak-matched_own-run-N512-s42/data/athenak_matched_own_r1,
+athenak_best_own,"AthenaK PPM/HLLD, Courant 0.4",32,42,complete,True,2.5,0.3743103,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenak-best_own-run-N32-s42/data/athenak_best_own_r1,
+athenak_best_own,"AthenaK PPM/HLLD, Courant 0.4",64,42,complete,True,2.5,0.7326718,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenak-best_own-run-N64-s42/data/athenak_best_own_r1,
+athenak_best_own,"AthenaK PPM/HLLD, Courant 0.4",128,42,not a result,False,2.5,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenak-best_own-run-N128-s42/data/athenak_best_own_r1,"field energy above 10 times AthenaK's after t = 2.5: ran to the end, not a result"
+athenak_best_own,"AthenaK PPM/HLLD, Courant 0.4",256,42,complete,True,2.5,8.283573,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenak-best_own-run-N256-s42/data/athenak_best_own_r1,
+athenak_best_own,"AthenaK PPM/HLLD, Courant 0.4",512,42,complete,True,2.5,19.59734,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenak-best_own-run-N512-s42/data/athenak_best_own_r1,
+athenapp_matched_own,"Athena++ PLM/HLLE, Courant 0.4",32,42,complete,True,2.5,0.5500000000000002,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-matched_own-run-N32-s42/data/athenapp_matched_own_r1,
+athenapp_matched_own,"Athena++ PLM/HLLE, Courant 0.4",64,42,complete,True,2.5,0.4800000000000002,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-matched_own-run-N64-s42/data/athenapp_matched_own_r1,
+athenapp_matched_own,"Athena++ PLM/HLLE, Courant 0.4",128,42,complete,True,2.5,0.8800000000000001,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-matched_own-run-N128-s42/data/athenapp_matched_own_r1,
+athenapp_matched_own,"Athena++ PLM/HLLE, Courant 0.4",256,42,complete,True,2.5,4.709999999999999,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-matched_own-run-N256-s42/data/athenapp_matched_own_r1,
+athenapp_matched_own,"Athena++ PLM/HLLE, Courant 0.4",512,42,complete,True,2.5,39.4,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-matched_own-run-N512-s42/data/athenapp_matched_own_r1,
+athenapp_best_own,"Athena++ PPM/HLLD, Courant 0.4",32,42,complete,True,2.5,0.35000000000000003,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-best_own-run-N32-s42/data/athenapp_best_own_r1,
+athenapp_best_own,"Athena++ PPM/HLLD, Courant 0.4",64,42,complete,True,2.5,0.8400010000000002,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-best_own-run-N64-s42/data/athenapp_best_own_r1,
+athenapp_best_own,"Athena++ PPM/HLLD, Courant 0.4",128,42,not a result,False,2.5,,0,incomplete or invalid,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-best_own-run-N128-s42/data/athenapp_best_own_r1,"field energy above 10 times AthenaK's after t = 2.5: ran to the end, not a result"
+athenapp_best_own,"Athena++ PPM/HLLD, Courant 0.4",256,42,complete,True,2.5,32.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-best_own-run-N256-s42/data/athenapp_best_own_r1,
+athenapp_best_own,"Athena++ PPM/HLLD, Courant 0.4",512,42,complete,True,2.5,275.28999999999996,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-best_own-run-N512-s42/data/athenapp_best_own_r1,
+pluto_ct_matched_own,"gPLUTO CT PLM/HLL, Courant 0.4",32,42,complete,True,2.5,6.3682,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-ct_matched_own-run-N32-s42/data/pluto_ct_matched_own_r1,
+pluto_ct_matched_own,"gPLUTO CT PLM/HLL, Courant 0.4",64,42,complete,True,2.5,7.0944,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-ct_matched_own-run-N64-s42/data/pluto_ct_matched_own_r1,
+pluto_ct_matched_own,"gPLUTO CT PLM/HLL, Courant 0.4",128,42,complete,True,2.5,7.9427,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-ct_matched_own-run-N128-s42/data/pluto_ct_matched_own_r1,
+pluto_ct_matched_own,"gPLUTO CT PLM/HLL, Courant 0.4",256,42,complete,True,2.5,11.3646,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-ct_matched_own-run-N256-s42/data/pluto_ct_matched_own_r1,
+pluto_ct_matched_own,"gPLUTO CT PLM/HLL, Courant 0.4",512,42,complete,True,2.5,20.5121,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-ct_matched_own-run-N512-s42/data/pluto_ct_matched_own_r1,
+pluto_ct_best_own,"gPLUTO CT PPM/HLLD, Courant 0.4",32,42,complete,True,2.5,9.0069,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-ct_best_own-run-N32-s42/data/pluto_ct_best_own_r1,
+pluto_ct_best_own,"gPLUTO CT PPM/HLLD, Courant 0.4",64,42,complete,True,2.5,8.4722,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-ct_best_own-run-N64-s42/data/pluto_ct_best_own_r1,
+pluto_ct_best_own,"gPLUTO CT PPM/HLLD, Courant 0.4",128,42,complete,True,2.5,18.7655,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-ct_best_own-run-N128-s42/data/pluto_ct_best_own_r1,
+pluto_ct_best_own,"gPLUTO CT PPM/HLLD, Courant 0.4",256,42,complete,True,2.5,19.6972,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-ct_best_own-run-N256-s42/data/pluto_ct_best_own_r1,
+pluto_ct_best_own,"gPLUTO CT PPM/HLLD, Courant 0.4",512,42,complete,True,2.5,54.5537,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-ct_best_own-run-N512-s42/data/pluto_ct_best_own_r1,
+pluto_glm_best_own,"gPLUTO GLM PPM/HLLD, Courant 0.4",32,42,complete,True,2.5,5.9226,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-glm_best_own-run-N32-s42/data/pluto_glm_best_own_r1,
+pluto_glm_best_own,"gPLUTO GLM PPM/HLLD, Courant 0.4",64,42,complete,True,2.5,7.4019,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-glm_best_own-run-N64-s42/data/pluto_glm_best_own_r1,
+pluto_glm_best_own,"gPLUTO GLM PPM/HLLD, Courant 0.4",128,42,complete,True,2.5,8.5681,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-glm_best_own-run-N128-s42/data/pluto_glm_best_own_r1,
+pluto_glm_best_own,"gPLUTO GLM PPM/HLLD, Courant 0.4",256,42,complete,True,2.5,14.8556,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-glm_best_own-run-N256-s42/data/pluto_glm_best_own_r1,
+pluto_glm_best_own,"gPLUTO GLM PPM/HLLD, Courant 0.4",512,42,complete,True,2.5,33.013,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-pluto-glm_best_own-run-N512-s42/data/pluto_glm_best_own_r1,
+enzo_dedner_own,"Enzo Dedner, Courant 0.4",32,42,complete,True,2.5,8.610444,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-enzo-dedner_own-run-N32-s42/data/enzo_dedner_own_r1,
+enzo_dedner_own,"Enzo Dedner, Courant 0.4",64,42,complete,True,2.5,16.60398,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-enzo-dedner_own-run-N64-s42/data/enzo_dedner_own_r1,
+enzo_dedner_own,"Enzo Dedner, Courant 0.4",128,42,complete,True,2.5,25.889008,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-enzo-dedner_own-run-N128-s42/data/enzo_dedner_own_r1,
+enzo_dedner_own,"Enzo Dedner, Courant 0.4",256,42,complete,True,2.5,46.493594,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-enzo-dedner_own-run-N256-s42/data/enzo_dedner_own_r1,
+enzo_dedner_own,"Enzo Dedner, Courant 0.4",512,42,complete,True,2.5,146.812355,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-enzo-dedner_own-run-N512-s42/data/enzo_dedner_own_r1,
+enzo_ct2_own,"Enzo CT, Courant 0.4",32,42,complete,True,2.5,15.305618,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-enzo-ct2_own-run-N32-s42/data/enzo_ct2_own_r1,
+enzo_ct2_own,"Enzo CT, Courant 0.4",64,42,complete,True,2.5,27.756732,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-enzo-ct2_own-run-N64-s42/data/enzo_ct2_own_r1,
+enzo_ct2_own,"Enzo CT, Courant 0.4",128,42,complete,True,2.5,52.653895,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-enzo-ct2_own-run-N128-s42/data/enzo_ct2_own_r1,
+enzo_ct2_own,"Enzo CT, Courant 0.4",256,42,complete,True,2.5,113.062122,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-enzo-ct2_own-run-N256-s42/data/enzo_ct2_own_r1,
+enzo_ct2_own,"Enzo CT, Courant 0.4",512,42,complete,True,2.5,659.381151,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-enzo-ct2_own-run-N512-s42/data/enzo_ct2_own_r1,
+castro_plm_ship,"Castro PLM, as shipped: no flattening, Courant 0.8",32,42,complete,True,2.5,0.530013344,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.8,newcodes_results/mhd-results-referee2/current_sheet-castro-plm_ship-run-N32-s42/data/castro_plm_ship_r1,
+castro_plm_ship,"Castro PLM, as shipped: no flattening, Courant 0.8",64,42,complete,True,2.5,1.189317309,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.8,newcodes_results/mhd-results-referee2/current_sheet-castro-plm_ship-run-N64-s42/data/castro_plm_ship_r1,
+castro_plm_ship,"Castro PLM, as shipped: no flattening, Courant 0.8",128,42,not a result,False,2.5,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.8,newcodes_results/mhd-results-referee2/current_sheet-castro-plm_ship-run-N128-s42/data/castro_plm_ship_r1,"field energy above 10 times AthenaK's after t = 2.5: ran to the end, not a result"
+castro_plm_ship,"Castro PLM, as shipped: no flattening, Courant 0.8",256,42,complete,True,2.5,20.68081141,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.8,newcodes_results/mhd-results-referee2/current_sheet-castro-plm_ship-run-N256-s42/data/castro_plm_ship_r1,
+castro_plm_ship,"Castro PLM, as shipped: no flattening, Courant 0.8",512,42,complete,True,2.5,140.8132096,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.8,newcodes_results/mhd-results-referee2/current_sheet-castro-plm_ship-run-N512-s42/data/castro_plm_ship_r1,
+enzo_dedner_hlld,"Enzo Dedner, HLLD",32,42,complete,True,2.5,18.638763,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/current_sheet-enzo-dedner_hlld-run-N32-s42/data/enzo_dedner_hlld_r1,
+enzo_dedner_hlld,"Enzo Dedner, HLLD",64,42,complete,True,2.5,20.895751,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/current_sheet-enzo-dedner_hlld-run-N64-s42/data/enzo_dedner_hlld_r1,
+enzo_dedner_hlld,"Enzo Dedner, HLLD",128,42,complete,True,2.5,30.501249,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/current_sheet-enzo-dedner_hlld-run-N128-s42/data/enzo_dedner_hlld_r1,
+enzo_dedner_hlld,"Enzo Dedner, HLLD",256,42,complete,True,2.5,69.682382,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/current_sheet-enzo-dedner_hlld-run-N256-s42/data/enzo_dedner_hlld_r1,
+enzo_dedner_hlld,"Enzo Dedner, HLLD",512,42,complete,True,2.5,274.640695,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/current_sheet-enzo-dedner_hlld-run-N512-s42/data/enzo_dedner_hlld_r1,
+phantom_sph_proj,"Phantom SPMHD, div B projection on",32,42,complete,True,2.5,3.05,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,CPU ranks not fetched,fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-referee2/current_sheet-phantom-sph_proj-run-N32-s42/data/phantom_sph_proj_r1,
+phantom_sph_proj,"Phantom SPMHD, div B projection on",64,42,complete,True,2.5,29.81,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,CPU ranks not fetched,fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-referee2/current_sheet-phantom-sph_proj-run-N64-s42/data/phantom_sph_proj_r1,
+phantom_sph_proj,"Phantom SPMHD, div B projection on",128,42,complete,True,2.5,233.52,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,CPU ranks not fetched,fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-referee2/current_sheet-phantom-sph_proj-run-N128-s42/data/phantom_sph_proj_r1,
+phantom_sph_proj,"Phantom SPMHD, div B projection on",256,42,complete,True,2.5,1369.5,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,CPU ranks not fetched,fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-referee2/current_sheet-phantom-sph_proj-run-N256-s42/data/phantom_sph_proj_r1,
+phantom_sph_proj,"Phantom SPMHD, div B projection on",512,42,complete,True,2.5,8591.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,CPU ranks not fetched,fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-referee2/current_sheet-phantom-sph_proj-run-N512-s42/data/phantom_sph_proj_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,32,42,complete,True,2.5,1.87,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/current_sheet-athenapk-best_fofc-run-N32-s42/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,64,42,not a result,False,2.5,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/current_sheet-athenapk-best_fofc-run-N64-s42/data/athenapk_best_fofc_r1,"field energy above 10 times AthenaK's after t = 2.5: ran to the end, not a result"
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,128,42,not a result,False,2.5,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/current_sheet-athenapk-best_fofc-run-N128-s42/data/athenapk_best_fofc_r1,"field energy above 10 times AthenaK's after t = 2.5: ran to the end, not a result"
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,256,42,complete,True,2.5,72.9,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/current_sheet-athenapk-best_fofc-run-N256-s42/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,512,42,not a result,False,2.5,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/current_sheet-athenapk-best_fofc-run-N512-s42/data/athenapk_best_fofc_r1,"field energy above 10 times AthenaK's after t = 2.5: ran to the end, not a result"
+athenapp_ship,Athena++ as shipped,32,42,complete,True,2.5,0.20000700000000002,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-ship-run-N32-s42/data/athenapp_ship_r1,
+athenapp_ship,Athena++ as shipped,64,42,complete,True,2.5,0.44000000000000017,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-ship-run-N64-s42/data/athenapp_ship_r1,
+athenapp_ship,Athena++ as shipped,128,42,complete,True,2.5,1.2100000000000006,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-ship-run-N128-s42/data/athenapp_ship_r1,
+athenapp_ship,Athena++ as shipped,256,42,complete,True,2.5,7.24,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-ship-run-N256-s42/data/athenapp_ship_r1,
+athenapp_ship,Athena++ as shipped,512,42,complete,True,2.5,56.75999999999999,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/current_sheet-athenapp-ship-run-N512-s42/data/athenapp_ship_r1,

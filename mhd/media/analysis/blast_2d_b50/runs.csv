@@ -649,11 +649,695 @@ enzo_ct,Enzo CT,64,42,complete,True,0.01,4.720996,1,Code-reported: Enzo wall clo
 enzo_ct,Enzo CT,128,42,complete,True,0.01,6.69659,1,Code-reported: Enzo wall clock at the end (with its output); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-enzo-ct-run-N128-s42/data/enzo_ct_r1,
 enzo_ct,Enzo CT,256,42,complete,True,0.01,17.099054,1,Code-reported: Enzo wall clock at the end (with its output); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-enzo-ct-run-N256-s42/data/enzo_ct_r1,
 enzo_ct,Enzo CT,512,42,complete,True,0.01,81.122565,1,Code-reported: Enzo wall clock at the end (with its output); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-enzo-ct-run-N512-s42/data/enzo_ct_r1,
-phantom_sph,Phantom SPH,32,42,complete,True,0.010000000000000222,32.68,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/blast_2d_b50-phantom-sph-run-N32-s42/data/phantom_sph_r1,
-phantom_sph,Phantom SPH,64,42,complete,True,0.010000000000000222,30.85,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/blast_2d_b50-phantom-sph-run-N64-s42/data/phantom_sph_r1,
-phantom_sph,Phantom SPH,128,42,complete,True,0.010000000000000222,80.712,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/blast_2d_b50-phantom-sph-run-N128-s42/data/phantom_sph_r1,
-phantom_sph,Phantom SPH,256,42,complete,True,0.010000000000000222,424.1,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/blast_2d_b50-phantom-sph-run-N256-s42/data/phantom_sph_r1,
-phantom_sph,Phantom SPH,512,42,complete,True,0.010000000000000222,1784.9,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/blast_2d_b50-phantom-sph-run-N512-s42/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,32,42,complete,True,0.010000000000000222,32.68,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/blast_2d_b50-phantom-sph-run-N32-s42/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,64,42,complete,True,0.010000000000000222,30.85,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/blast_2d_b50-phantom-sph-run-N64-s42/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,128,42,complete,True,0.010000000000000222,80.712,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/blast_2d_b50-phantom-sph-run-N128-s42/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,256,42,complete,True,0.010000000000000222,424.1,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/blast_2d_b50-phantom-sph-run-N256-s42/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,512,42,complete,True,0.010000000000000222,1784.9,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/blast_2d_b50-phantom-sph-run-N512-s42/data/phantom_sph_r1,
+castro_plm,Castro PLM,32,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-castro-plm-run-N32-s42/data/castro_plm_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+
+  Estimated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000505012 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0002344524056 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 0.0001172262028
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 0.0001172262028[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000194891 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0001172262028 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 5.86131014e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 5.86131014e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000216269 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 5.86131014e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.93065507e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 2.93065507e-05[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000640038 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 2.93065507e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.465327535e-05
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm,Castro PLM,64,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-castro-plm-run-N64-s42/data/castro_plm_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+m
+  Estimated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000265219 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0001172262028 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 5.86131014e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 5.86131014e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000207784 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 5.86131014e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.93065507e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 2.93065507e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.00066002 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 2.93065507e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.465327535e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 1.465327535e-05[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000974722 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.465327535e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 7.326637675e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm,Castro PLM,128,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-castro-plm-run-N128-s42/data/castro_plm_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+ Estimated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000398693 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 5.86131014e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.93065507e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 2.93065507e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000386951 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 2.93065507e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.465327535e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 1.465327535e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000294561 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.465327535e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 7.326637675e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 7.326637675e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000859724 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 7.326637675e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 3.663318838e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm,Castro PLM,256,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-castro-plm-run-N256-s42/data/castro_plm_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+stimated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000639274 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 2.93065507e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.465327535e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 1.465327535e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000559863 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.465327535e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 7.326637675e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 7.326637675e-06[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.00054675 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 7.326637675e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 3.663318838e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 3.663318838e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000545568 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.663318838e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.831659419e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm,Castro PLM,512,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-castro-plm-run-N512-s42/data/castro_plm_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+timated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001545873 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.465327535e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 7.326637675e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 7.326637675e-06[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.00153351 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 7.326637675e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 3.663318838e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 3.663318838e-06[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001497141 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.663318838e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.831659419e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 1.831659419e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001475861 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.831659419e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 9.158297094e-07
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_ppm,Castro PPM,32,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-castro-ppm-run-N32-s42/data/castro_ppm_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+
+  Estimated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000370415 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0002344524056 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 0.0001172262028
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 0.0001172262028[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000201743 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0001172262028 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 5.86131014e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 5.86131014e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000180863 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 5.86131014e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.93065507e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 2.93065507e-05[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000656013 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 2.93065507e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.465327535e-05
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_ppm,Castro PPM,64,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-castro-ppm-run-N64-s42/data/castro_ppm_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+
+  Estimated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000378141 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0001172262028 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 5.86131014e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 5.86131014e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000209814 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 5.86131014e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.93065507e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 2.93065507e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000193911 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 2.93065507e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.465327535e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 1.465327535e-05[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000655175 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.465327535e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 7.326637675e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_ppm,Castro PPM,128,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-castro-ppm-run-N128-s42/data/castro_ppm_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+  Estimated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000403223 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 5.86131014e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.93065507e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 2.93065507e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000297741 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 2.93065507e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.465327535e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 1.465327535e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.00074076 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.465327535e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 7.326637675e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 7.326637675e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000283366 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 7.326637675e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 3.663318838e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_ppm,Castro PPM,256,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-castro-ppm-run-N256-s42/data/castro_ppm_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+timated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000685333 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 2.93065507e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.465327535e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 1.465327535e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000562541 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.465327535e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 7.326637675e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 7.326637675e-06[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000560271 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 7.326637675e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 3.663318838e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 3.663318838e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001064064 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.663318838e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.831659419e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_ppm,Castro PPM,512,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-castro-ppm-run-N512-s42/data/castro_ppm_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+imated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001587628 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.465327535e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 7.326637675e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 7.326637675e-06[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001535203 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 7.326637675e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 3.663318838e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 3.663318838e-06[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001493589 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.663318838e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.831659419e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 1.831659419e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001492094 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.831659419e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 9.158297094e-07
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
 ramses2_matched,RAMSES II HLL,32,42,complete,True,0.01,0.2657471,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.5,ramses2_results/blast_2d_b50-ramses2-matched-run-N32-s42/data/ramses2_matched_r1,
 ramses2_matched,RAMSES II HLL,64,42,complete,True,0.01,0.5299239,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.5,ramses2_results/blast_2d_b50-ramses2-matched-run-N64-s42/data/ramses2_matched_r1,
 ramses2_matched,RAMSES II HLL,128,42,complete,True,0.01,3.2375791,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.5,ramses2_results/blast_2d_b50-ramses2-matched-run-N128-s42/data/ramses2_matched_r1,
@@ -684,3 +1368,515 @@ ramses2f32_uct,RAMSES II UCT-HLLD fp32,64,42,complete,True,0.01,0.428838,1,Code-
 ramses2f32_uct,RAMSES II UCT-HLLD fp32,128,42,complete,True,0.01,1.2010479,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.8,ramses2_results/blast_2d_b50-ramses2f32-uct-run-N128-s42/data/ramses2f32_uct_r1,
 ramses2f32_uct,RAMSES II UCT-HLLD fp32,256,42,complete,True,0.01,9.8364506,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.8,ramses2_results/blast_2d_b50-ramses2f32-uct-run-N256-s42/data/ramses2f32_uct_r1,
 ramses2f32_uct,RAMSES II UCT-HLLD fp32,512,42,complete,True,0.01,143.7988663,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.8,ramses2_results/blast_2d_b50-ramses2f32-uct-run-N512-s42/data/ramses2f32_uct_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,32,42,complete,True,0.00999999978,0.1368282,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenakf32-matched-run-N32-s42/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,64,42,complete,True,0.00999999978,1.839494,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenakf32-matched-run-N64-s42/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,128,42,complete,True,0.00999999978,5.531068,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenakf32-matched-run-N128-s42/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,256,42,complete,True,0.00999999978,32.34486,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenakf32-matched-run-N256-s42/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,512,42,complete,True,0.00999999978,382.782,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenakf32-matched-run-N512-s42/data/athenakf32_matched_r1,
+athenakf32_best,AthenaK PPM/HLLD fp32,32,42,complete,True,0.00999999978,0.1904425,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenakf32-best-run-N32-s42/data/athenakf32_best_r1,
+athenakf32_best,AthenaK PPM/HLLD fp32,64,42,complete,True,0.00999999978,3.581764,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenakf32-best-run-N64-s42/data/athenakf32_best_r1,
+athenakf32_best,AthenaK PPM/HLLD fp32,128,42,complete,True,0.00999999978,8.593703,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenakf32-best-run-N128-s42/data/athenakf32_best_r1,
+athenakf32_best,AthenaK PPM/HLLD fp32,256,42,complete,True,0.00999999978,48.27034,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenakf32-best-run-N256-s42/data/athenakf32_best_r1,
+athenakf32_best,AthenaK PPM/HLLD fp32,512,42,complete,True,0.00999999978,578.9269,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenakf32-best-run-N512-s42/data/athenakf32_best_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,32,42,complete,True,0.009999999776482582,0.481,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenapkf32-matched-run-N32-s42/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,64,42,complete,True,0.009999999776482582,0.568,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenapkf32-matched-run-N64-s42/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,128,42,complete,True,0.009999999776482582,1.13,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenapkf32-matched-run-N128-s42/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,256,42,complete,True,0.009999999776482582,2.22,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenapkf32-matched-run-N256-s42/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,512,42,complete,True,0.009999999776482582,5.28,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenapkf32-matched-run-N512-s42/data/athenapkf32_matched_r1,
+athenapkf32_best,AthenaPK PPM/HLLD fp32,32,42,complete,True,0.009999999776482582,0.625,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenapkf32-best-run-N32-s42/data/athenapkf32_best_r1,
+athenapkf32_best,AthenaPK PPM/HLLD fp32,64,42,complete,True,0.009999999776482582,0.985,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenapkf32-best-run-N64-s42/data/athenapkf32_best_r1,
+athenapkf32_best,AthenaPK PPM/HLLD fp32,128,42,complete,True,0.009999999776482582,3.49,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenapkf32-best-run-N128-s42/data/athenapkf32_best_r1,
+athenapkf32_best,AthenaPK PPM/HLLD fp32,256,42,complete,True,0.009999999776482582,6.61,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenapkf32-best-run-N256-s42/data/athenapkf32_best_r1,
+athenapkf32_best,AthenaPK PPM/HLLD fp32,512,42,complete,True,0.009999999776482582,15.9,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/blast_2d_b50-athenapkf32-best-run-N512-s42/data/athenapkf32_best_r1,
+athenak_matched_own,"AthenaK PLM/HLLE, Courant 0.4",32,42,complete,True,0.01,0.08660574,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenak-matched_own-run-N32-s42/data/athenak_matched_own_r1,
+athenak_matched_own,"AthenaK PLM/HLLE, Courant 0.4",64,42,complete,True,0.01,0.1038766,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenak-matched_own-run-N64-s42/data/athenak_matched_own_r1,
+athenak_matched_own,"AthenaK PLM/HLLE, Courant 0.4",128,42,complete,True,0.01,0.1819604,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenak-matched_own-run-N128-s42/data/athenak_matched_own_r1,
+athenak_matched_own,"AthenaK PLM/HLLE, Courant 0.4",256,42,complete,True,0.01,0.6066118,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenak-matched_own-run-N256-s42/data/athenak_matched_own_r1,
+athenak_matched_own,"AthenaK PLM/HLLE, Courant 0.4",512,42,complete,True,0.01,5.9712,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenak-matched_own-run-N512-s42/data/athenak_matched_own_r1,
+athenak_best_own,"AthenaK PPM/HLLD, Courant 0.4",32,42,complete,True,0.01,0.09641024,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenak-best_own-run-N32-s42/data/athenak_best_own_r1,
+athenak_best_own,"AthenaK PPM/HLLD, Courant 0.4",64,42,complete,True,0.01,0.1322878,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenak-best_own-run-N64-s42/data/athenak_best_own_r1,
+athenak_best_own,"AthenaK PPM/HLLD, Courant 0.4",128,42,complete,True,0.01,0.262429,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenak-best_own-run-N128-s42/data/athenak_best_own_r1,
+athenak_best_own,"AthenaK PPM/HLLD, Courant 0.4",256,42,complete,True,0.01,3.43512,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenak-best_own-run-N256-s42/data/athenak_best_own_r1,
+athenak_best_own,"AthenaK PPM/HLLD, Courant 0.4",512,42,complete,True,0.01,8.355674,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenak-best_own-run-N512-s42/data/athenak_best_own_r1,
+athenapp_matched_own,"Athena++ PLM/HLLE, Courant 0.4",32,42,complete,True,0.01,0.24,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-matched_own-run-N32-s42/data/athenapp_matched_own_r1,
+athenapp_matched_own,"Athena++ PLM/HLLE, Courant 0.4",64,42,complete,True,0.01,0.23999999999999996,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-matched_own-run-N64-s42/data/athenapp_matched_own_r1,
+athenapp_matched_own,"Athena++ PLM/HLLE, Courant 0.4",128,42,complete,True,0.01,0.38000000000000006,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-matched_own-run-N128-s42/data/athenapp_matched_own_r1,
+athenapp_matched_own,"Athena++ PLM/HLLE, Courant 0.4",256,42,complete,True,0.01,1.3800000000000003,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-matched_own-run-N256-s42/data/athenapp_matched_own_r1,
+athenapp_matched_own,"Athena++ PLM/HLLE, Courant 0.4",512,42,complete,True,0.01,13.25,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-matched_own-run-N512-s42/data/athenapp_matched_own_r1,
+athenapp_best_own,"Athena++ PPM/HLLD, Courant 0.4",32,42,complete,True,0.01,0.170001,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-best_own-run-N32-s42/data/athenapp_best_own_r1,
+athenapp_best_own,"Athena++ PPM/HLLD, Courant 0.4",64,42,complete,True,0.01,0.22999999999999998,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-best_own-run-N64-s42/data/athenapp_best_own_r1,
+athenapp_best_own,"Athena++ PPM/HLLD, Courant 0.4",128,42,complete,True,0.01,0.610001,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-best_own-run-N128-s42/data/athenapp_best_own_r1,
+athenapp_best_own,"Athena++ PPM/HLLD, Courant 0.4",256,42,complete,True,0.01,3.4600000000000004,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-best_own-run-N256-s42/data/athenapp_best_own_r1,
+athenapp_best_own,"Athena++ PPM/HLLD, Courant 0.4",512,42,complete,True,0.01,31.409999999999997,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-best_own-run-N512-s42/data/athenapp_best_own_r1,
+pluto_ct_matched_own,"gPLUTO CT PLM/HLL, Courant 0.4",32,42,complete,True,0.01,3.0313,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-ct_matched_own-run-N32-s42/data/pluto_ct_matched_own_r1,
+pluto_ct_matched_own,"gPLUTO CT PLM/HLL, Courant 0.4",64,42,complete,True,0.01,4.387,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-ct_matched_own-run-N64-s42/data/pluto_ct_matched_own_r1,
+pluto_ct_matched_own,"gPLUTO CT PLM/HLL, Courant 0.4",128,42,complete,True,0.01,8.9992,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-ct_matched_own-run-N128-s42/data/pluto_ct_matched_own_r1,
+pluto_ct_matched_own,"gPLUTO CT PLM/HLL, Courant 0.4",256,42,complete,True,0.01,4.2633,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-ct_matched_own-run-N256-s42/data/pluto_ct_matched_own_r1,
+pluto_ct_matched_own,"gPLUTO CT PLM/HLL, Courant 0.4",512,42,complete,True,0.01,5.7175,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-ct_matched_own-run-N512-s42/data/pluto_ct_matched_own_r1,
+pluto_ct_best_own,"gPLUTO CT PPM/HLLD, Courant 0.4",32,42,complete,True,0.01,2.9576,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-ct_best_own-run-N32-s42/data/pluto_ct_best_own_r1,
+pluto_ct_best_own,"gPLUTO CT PPM/HLLD, Courant 0.4",64,42,complete,True,0.01,3.3242,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-ct_best_own-run-N64-s42/data/pluto_ct_best_own_r1,
+pluto_ct_best_own,"gPLUTO CT PPM/HLLD, Courant 0.4",128,42,complete,True,0.01,6.7701,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-ct_best_own-run-N128-s42/data/pluto_ct_best_own_r1,
+pluto_ct_best_own,"gPLUTO CT PPM/HLLD, Courant 0.4",256,42,complete,True,0.01,7.9886,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-ct_best_own-run-N256-s42/data/pluto_ct_best_own_r1,
+pluto_ct_best_own,"gPLUTO CT PPM/HLLD, Courant 0.4",512,42,complete,True,0.01,6.125,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-ct_best_own-run-N512-s42/data/pluto_ct_best_own_r1,
+pluto_glm_best_own,"gPLUTO GLM PPM/HLLD, Courant 0.4",32,42,complete,True,0.01,5.1461,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-glm_best_own-run-N32-s42/data/pluto_glm_best_own_r1,
+pluto_glm_best_own,"gPLUTO GLM PPM/HLLD, Courant 0.4",64,42,complete,True,0.01,3.0872,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-glm_best_own-run-N64-s42/data/pluto_glm_best_own_r1,
+pluto_glm_best_own,"gPLUTO GLM PPM/HLLD, Courant 0.4",128,42,complete,True,0.01,2.9501,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-glm_best_own-run-N128-s42/data/pluto_glm_best_own_r1,
+pluto_glm_best_own,"gPLUTO GLM PPM/HLLD, Courant 0.4",256,42,complete,True,0.01,5.2696,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-glm_best_own-run-N256-s42/data/pluto_glm_best_own_r1,
+pluto_glm_best_own,"gPLUTO GLM PPM/HLLD, Courant 0.4",512,42,complete,True,0.01,8.8241,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-pluto-glm_best_own-run-N512-s42/data/pluto_glm_best_own_r1,
+enzo_dedner_own,"Enzo Dedner, Courant 0.4",32,42,complete,True,0.01,10.869185,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-dedner_own-run-N32-s42/data/enzo_dedner_own_r1,
+enzo_dedner_own,"Enzo Dedner, Courant 0.4",64,42,complete,True,0.01,13.237441,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-dedner_own-run-N64-s42/data/enzo_dedner_own_r1,
+enzo_dedner_own,"Enzo Dedner, Courant 0.4",128,42,complete,True,0.01,9.189708,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-dedner_own-run-N128-s42/data/enzo_dedner_own_r1,
+enzo_dedner_own,"Enzo Dedner, Courant 0.4",256,42,complete,True,0.01,31.022233,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-dedner_own-run-N256-s42/data/enzo_dedner_own_r1,
+enzo_dedner_own,"Enzo Dedner, Courant 0.4",512,42,complete,True,0.01,32.365183,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-dedner_own-run-N512-s42/data/enzo_dedner_own_r1,
+enzo_ct2_own,"Enzo CT, Courant 0.4",32,42,complete,True,0.01,6.258222,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-ct2_own-run-N32-s42/data/enzo_ct2_own_r1,
+enzo_ct2_own,"Enzo CT, Courant 0.4",64,42,complete,True,0.01,8.345904,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-ct2_own-run-N64-s42/data/enzo_ct2_own_r1,
+enzo_ct2_own,"Enzo CT, Courant 0.4",128,42,complete,True,0.01,14.329077,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-ct2_own-run-N128-s42/data/enzo_ct2_own_r1,
+enzo_ct2_own,"Enzo CT, Courant 0.4",256,42,complete,True,0.01,14.960039,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-ct2_own-run-N256-s42/data/enzo_ct2_own_r1,
+enzo_ct2_own,"Enzo CT, Courant 0.4",512,42,complete,True,0.01,50.072934,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-ct2_own-run-N512-s42/data/enzo_ct2_own_r1,
+castro_plm_ship,"Castro PLM, as shipped: no flattening, Courant 0.8",32,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.8,newcodes_results/mhd-results-referee2/blast_2d_b50-castro-plm_ship-run-N32-s42/data/castro_plm_ship_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+imated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000323147 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0006252064149 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 0.0003126032075
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 0.0003126032075[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000190544 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0003126032075 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 0.0001563016037
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 0.0001563016037[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000665988 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0001563016037 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 7.815080187e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 7.815080187e-05[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000241936 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 7.815080187e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 3.907540093e-05
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm_ship,"Castro PLM, as shipped: no flattening, Courant 0.8",64,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.8,newcodes_results/mhd-results-referee2/blast_2d_b50-castro-plm_ship-run-N64-s42/data/castro_plm_ship_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+timated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000274767 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0003126032075 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 0.0001563016037
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 0.0001563016037[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.00106626 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0001563016037 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 7.815080187e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 7.815080187e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000682989 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 7.815080187e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 3.907540093e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 3.907540093e-05[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000264355 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.907540093e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.953770047e-05
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm_ship,"Castro PLM, as shipped: no flattening, Courant 0.8",128,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.8,newcodes_results/mhd-results-referee2/blast_2d_b50-castro-plm_ship-run-N128-s42/data/castro_plm_ship_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+imated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000843506 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.0001563016037 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 7.815080187e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 7.815080187e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000268513 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 7.815080187e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 3.907540093e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 3.907540093e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000245732 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.907540093e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.953770047e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 1.953770047e-05[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000244051 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.953770047e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 9.768850233e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm_ship,"Castro PLM, as shipped: no flattening, Courant 0.8",256,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.8,newcodes_results/mhd-results-referee2/blast_2d_b50-castro-plm_ship-run-N256-s42/data/castro_plm_ship_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+imated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000662053 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 7.815080187e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 3.907540093e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 3.907540093e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000541171 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.907540093e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.953770047e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 1.953770047e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000538176 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.953770047e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 9.768850233e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 9.768850233e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000550683 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 9.768850233e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 4.884425117e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm_ship,"Castro PLM, as shipped: no flattening, Courant 0.8",512,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.8,newcodes_results/mhd-results-referee2/blast_2d_b50-castro-plm_ship-run-N512-s42/data/castro_plm_ship_r1,"exit code 1; missing output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]
+timated number of subcycles remaining: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001562462 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.907540093e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.953770047e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 1.953770047e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.002278149 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.953770047e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 9.768850233e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 9.768850233e-06[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.00148651 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 9.768850233e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 4.884425117e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0 with dt = 4.884425117e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001470142 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 4.884425117e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.442212558e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+enzo_dedner_hlld,"Enzo Dedner, HLLD",32,42,complete,True,0.01,5.296439,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-dedner_hlld-run-N32-s42/data/enzo_dedner_hlld_r1,
+enzo_dedner_hlld,"Enzo Dedner, HLLD",64,42,failed,False,0.01,,0,incomplete or invalid,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-dedner_hlld-run-N64-s42/data/enzo_dedner_hlld_r1,"exit code 0; missing output times []; nonfinite state at output times [0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009, 0.01]
+essor 8 CommunicationTime = 0.012865
+Communication: processor 10 CommunicationTime = 0.015150
+Communication: processor 9 CommunicationTime = 0.005284
+UpdateMHDPrim: tau < 0. etot_old=-5048.42, etot=-5048.42, etot_new=-5585.49, v2=6.95281e-310, v2old=315.908, dU[iTau] = -867.478, dtFixed = 5.4613e-05
+rho_new=0.0837932, rho=0.0921068, rho_old=0.0921068, B2_old/rho_old=2700.27
+UpdateMHDPrim: tau < 0. etot_old=-2094.67, etot=-2094.67, etot_new=-2132.75, v2=6.95281e-310, v2old=6374.59, dU[iTau] = -1164.17, dtFixed = 5.4613e-05
+rho_new=0.263574, rho=0.266423, rho_old=0.266423, B2_old/rho_old=-nan
+UpdateMHDPrim: tau < 0. etot_old=-5048.42, etot=-5585.49, etot_new=-5444.41, v2=6.95281e-310, v2old=315.908, dU[iTau] = -1381.8, dtFixed = 5.4613e-05
+rho_new=0.0861295, rho=0.0837932, rho_old=0.0921068, B2_old/rho_old=2700.27
+UpdateMHDPrim: tau < 0. etot_old=-2094.67, etot=-2132.75, etot_new=-2132.98, v2=6.95281e-310, v2old=6374.59, dU[iTau] = -1392.86, dtFixed = 5.4613e-05
+rho_new=0.263733, rho=0.263574, rho_old=0.266423, B2_old/rho_old=-nan
+UpdateMHDPrim: tau < 0. etot_old=-5444.41, etot=-5444.41, etot_new=-5424.78, v2=6.95281e-310, v2old=263.597, dU[iTau] = -66.9956, dtFixed = 4.07339e-05
+rho_new=0.0864734, rho=0.0861295, rho_old=0.0861295, B2_old/rho_old=2295.76
+UpdateMHDPrim: tau < 0. etot_old=-2132.98, etot=-2132.98, etot_new=-2136.73, v2=6.95281e-310, v2old=6554.18, dU[iTau] = -291.559, dtFixed = 4.07339e-05
+rho_new=0.263626, rho=0.263733, rho_old=0.263733, B2_old/rho_old=-nan
+UpdateMHDPrim: tau < 0. etot_old=-5444.41, etot=-5424.78, etot_new=-5421.79, v2=6.95281e-310, v2old=263.597, dU[iTau] = -33.5286, dtFixed = 4.07339e-05
+rho_new=0.086513, rho=0.0864734, rho_old=0.0861295, B2_old/rho_old=2295.76
+UpdateMHDPrim: tau < 0. etot_old=-2132.98, etot=-2136.73, etot_new=-2140.73, v2=6.95281e-310, v2old=6554.18, dU[iTau] = -254.43, dtFixed = 4.07339e-05
+rho_new=0.263111, rho=0.263626, rho_old=0.263733, B2_old/rho_old=-nan
+Communication: processor 11 CommunicationTime = 0.012487
+"
+enzo_dedner_hlld,"Enzo Dedner, HLLD",128,42,failed,False,0.01,,0,incomplete or invalid,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-dedner_hlld-run-N128-s42/data/enzo_dedner_hlld_r1,"exit code 0; missing output times []; nonfinite state at output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009, 0.01]
+03833, rho_old=1.03981, B2_old/rho_old=-135.347
+UpdateMHDPrim: tau < 0. etot_old=-50.8124, etot=-50.8124, etot_new=-53.2399, v2=6.95269e-310, v2old=123.65, dU[iTau] = -438.605, dtFixed = 3.31664e-05
+rho_new=0.752454, rho=0.751756, rho_old=0.751756, B2_old/rho_old=145.557
+UpdateMHDPrim: tau < 0. etot_old=-34.5878, etot=-34.5878, etot_new=-39.2966, v2=6.95269e-310, v2old=311.037, dU[iTau] = -1133.3, dtFixed = 3.31664e-05
+rho_new=1.0361, rho=1.03806, rho_old=1.03806, B2_old/rho_old=-141.248
+UpdateMHDPrim: tau < 0. etot_old=-50.8124, etot=-53.2399, etot_new=-53.1403, v2=6.95269e-310, v2old=123.65, dU[iTau] = -408.146, dtFixed = 3.31664e-05
+rho_new=0.752649, rho=0.752454, rho_old=0.751756, B2_old/rho_old=145.557
+UpdateMHDPrim: tau < 0. etot_old=-34.5878, etot=-39.2966, etot_new=-39.3085, v2=6.95269e-310, v2old=311.037, dU[iTau] = -1132.82, dtFixed = 3.31664e-05
+rho_new=1.03576, rho=1.0361, rho_old=1.03806, B2_old/rho_old=-141.248
+UpdateMHDPrim: tau < 0. etot_old=-53.1403, etot=-53.1403, etot_new=-54.7887, v2=6.95269e-310, v2old=124.147, dU[iTau] = -410.343, dtFixed = 2.44379e-05
+rho_new=0.753431, rho=0.752649, rho_old=0.752649, B2_old/rho_old=145.656
+UpdateMHDPrim: tau < 0. etot_old=-39.3085, etot=-39.3085, etot_new=-42.808, v2=6.95269e-310, v2old=331.684, dU[iTau] = -1132.89, dtFixed = 2.44379e-05
+rho_new=1.03387, rho=1.03576, rho_old=1.03576, B2_old/rho_old=-146.808
+UpdateMHDPrim: tau < 0. etot_old=-53.1403, etot=-54.7887, etot_new=-54.8316, v2=6.95269e-310, v2old=124.147, dU[iTau] = -431.615, dtFixed = 2.44379e-05
+rho_new=0.753449, rho=0.753431, rho_old=0.752649, B2_old/rho_old=145.656
+UpdateMHDPrim: tau < 0. etot_old=-39.3085, etot=-42.808, etot_new=-40.4151, v2=6.95269e-310, v2old=331.684, dU[iTau] = 454.834, dtFixed = 2.44379e-05
+rho_new=1.03364, rho=1.03387, rho_old=1.03576, B2_old/rho_old=-146.808
+Communication: processor 3 CommunicationTime = 0.092594
+Communication: processor 1 CommunicationTime = 0.055953
+Communication: processor 9 CommunicationTime = 0.081298
+"
+enzo_dedner_hlld,"Enzo Dedner, HLLD",256,42,failed,False,0.008,,0,incomplete or invalid,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-dedner_hlld-run-N256-s42/data/enzo_dedner_hlld_r1,"exit code 1; missing output times [0.009000000000000001, 0.01]; nonfinite state at output times [0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008]
+teMHDPrim: use rho: 0.000063
+UpdateMHDPrim: rho <0 at 7 3 0: rho_old=1.000076, rho=1.000076, rho_new=nan, dU[iD]=nan
+UpdateMHDPrim: use rho: 1.000076
+UpdateMHDPrim: rho <0 at 17 27 0: rho_old=0.000063, rho=0.000063, rho_new=-0.000813, dU[iD]=-0.001751
+UpdateMHDPrim: use rho: 0.000063
+UpdateMHDPrim: rho <0 at 7 3 0: rho_old=1.000076, rho=1.000076, rho_new=nan, dU[iD]=nan
+UpdateMHDPrim: use rho: 1.000076
+UpdateMHDPrim: rho <0 at 17 27 0: rho_old=0.000063, rho=0.000063, rho_new=-0.001688, dU[iD]=-0.001751
+UpdateMHDPrim: use rho: 0.000063
+UpdateMHDPrim: rho <0 at 7 3 0: rho_old=1.000076, rho=1.000076, rho_new=nan, dU[iD]=nan
+UpdateMHDPrim: use rho: 1.000076
+UpdateMHDPrim: rho <0 at 17 27 0: rho_old=0.000063, rho=0.000063, rho_new=-0.000813, dU[iD]=-0.001751
+UpdateMHDPrim: use rho: 0.000063
+UpdateMHDPrim: rho <0 at 7 3 0: rho_old=1.000076, rho=1.000076, rho_new=nan, dU[iD]=nan
+UpdateMHDPrim: use rho: 1.000076
+UpdateMHDPrim: rho <0 at 17 27 0: rho_old=0.000063, rho=0.000063, rho_new=-0.001688, dU[iD]=-0.001751
+UpdateMHDPrim: use rho: 0.000063
+UpdateMHDPrim: rho <0 at 7 3 0: rho_old=1.000076, rho=1.000076, rho_new=nan, dU[iD]=nan
+UpdateMHDPrim: use rho: 1.000076
+UpdateMHDPrim: rho <0 at 17 27 0: rho_old=0.000063, rho=0.000063, rho_new=-0.000813, dU[iD]=-0.001751
+UpdateMHDPrim: use rho: 0.000063
+UpdateMHDPrim: rho <0 at 7 3 0: rho_old=1.000076, rho=1.000076, rho_new=nan, dU[iD]=nan
+UpdateMHDPrim: use rho: 1.000076
+UpdateMHDPrim: rho <0 at 17 27 0: rho_old=0.000063, rho=0.000063, rho_new=-0.001688, dU[iD]=-0.001751
+UpdateMHDPrim: use rho: 0.000063
+UpdateMHDPrim: rho <0 at 7 3 0: rho_old=1.000076, rho=1.000076, rho_new=nan, dU[iD]=nan
+UpdateMHDPrim: use rho: 1.000076
+UpdateMHDPrim: rho <0 at 17 27 0: rho_old=0.000063, rho=0.000063, rho_new=-0.000813, dU[iD]=-0.001751
+UpdateMHDPrim: use rho: 0.000063
+UpdateMHDPrim: rho <0 at 7 3 0: rho_old=1.000076, rho=1.000076, rho_new=nan, dU[iD]=nan
+UpdateMHDPrim: use rho: 1.000076
+Communication: processor 10 CommunicationTime = 24.552921
+"
+enzo_dedner_hlld,"Enzo Dedner, HLLD",512,42,failed,False,0.004,,0,incomplete or invalid,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/blast_2d_b50-enzo-dedner_hlld-run-N512-s42/data/enzo_dedner_hlld_r1,"exit code 1; missing output times [0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01]; nonfinite state at output times [0.001, 0.002, 0.003, 0.004]
+ dtFixed = 6.17128e-09
+rho_new=0.89903, rho=0.900496, rho_old=0.900496, B2_old/rho_old=2.94036e+06
+UpdateMHDPrim: tau < 0. etot_old=-156.22, etot=-156.22, etot_new=-170.759, v2=6.95264e-310, v2old=10.527, dU[iTau] = -9.1107e+06, dtFixed = 6.17128e-09
+rho_new=0.992055, rho=0.992243, rho_old=0.992243, B2_old/rho_old=99840
+UpdateMHDPrim: tau < 0. etot_old=-5.73106e+07, etot=-5.73106e+07, etot_new=-5.92467e+07, v2=6.95264e-310, v2old=1.06006e+07, dU[iTau] = -1.15293e+12, dtFixed = 6.17128e-09
+Grid_MHDRK2_2ndStep: Fallback failed, give up...
+Grid_MHDRK2_2ndStep: Fallback failed, give up...
+UpdateMHDPrim: use rh[2026-12-06T12:39:48.589] error: Detected 1 oom_kill event in StepId=54922813.19. Some of the step tasks have been OOM Killed.
+srun: error: sh04-10n16: task 10: Out Of Memory
+srun: Terminating StepId=54922813.19
+[2026-12-06T12:39:49.002] error: *** STEP 54922813.19 ON sh04-10n16 CANCELLED AT 2026-12-06T12:39:49 DUE TO TASK FAILURE ***
+UpdateMHDPrim: tau < 0. etot_old=-UpdateMHDPrim: tau < 0. etot_old=-9.46825e+07, etot=-9.46825e+07, etot_new=-9.48671e+07, v2=6.95319e-310, v2old=5.13379e+09, dU[iTau] = -1UpdateMHDPrim: tau < 0. etot_old=-997.411, etot=-997.411, etot_new=-999.308, v2=6.95302e-310, v2old=166.759, dU[iTau] = -1.14313rho_new=0.928006,UpdateMHDPrim: tau < 0. etot_old=-5095.14, etot=-5095.1rho_new=0.983488, rho=0.98493, rho_old=0.98493, B2_old/rUpdateMHDPrim: tau < 0. etot_old=-6.46323, etot=-6.46323, etot_new=-6.44896, v2=6.95274e-310,rho_new=0.915947, rho=UpdateMHDPrim: rho <0 at 128 125 0: rho_old=0.000008, rho=0.000008, rho_new=-0.000000, dU[iD]=-0UpdateMHDPrim: tau < 0. etot_old=-3260.21, etot=-3260.21, etot_new=-3259.35, v2=6.95295e-310, v2old=3337.26, dU[iTau] = 142706, dtFixed = rho_new=0.320266, rho=0.320266, rho_old=0.320266, B2_old/rUpdaUpdateMHDPrim: tau < 0. etot_old=-973.007, etot=-973.007, etot_new=-973.167, vUpdateMHDPrim: rho <0 at 83 80 0: UpdateMHDPrim: tau < 0. etot_old=-165.811, etot=-165.811, etot_new=-166.078, v2=6.95267e-310, v2old"
+phantom_sph_proj,"Phantom SPMHD, div B projection on",32,42,complete,True,0.010000000000000222,143.57,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,CPU ranks not fetched,fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-referee2/blast_2d_b50-phantom-sph_proj-run-N32-s42/data/phantom_sph_proj_r1,
+phantom_sph_proj,"Phantom SPMHD, div B projection on",64,42,complete,True,0.010000000000000222,163.6,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,CPU ranks not fetched,fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-referee2/blast_2d_b50-phantom-sph_proj-run-N64-s42/data/phantom_sph_proj_r1,
+phantom_sph_proj,"Phantom SPMHD, div B projection on",128,42,complete,True,0.010000000000000222,294.7,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,CPU ranks not fetched,fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-referee2/blast_2d_b50-phantom-sph_proj-run-N128-s42/data/phantom_sph_proj_r1,
+phantom_sph_proj,"Phantom SPMHD, div B projection on",256,42,complete,True,0.010000000000000222,427.42,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,CPU ranks not fetched,fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-referee2/blast_2d_b50-phantom-sph_proj-run-N256-s42/data/phantom_sph_proj_r1,
+phantom_sph_proj,"Phantom SPMHD, div B projection on",512,42,complete,True,0.010000000000000222,2630.3,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,CPU ranks not fetched,fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-referee2/blast_2d_b50-phantom-sph_proj-run-N512-s42/data/phantom_sph_proj_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,32,42,complete,True,0.01,0.506,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapk-best_fofc-run-N32-s42/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,64,42,complete,True,0.01,0.972,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapk-best_fofc-run-N64-s42/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,128,42,complete,True,0.01,3.37,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapk-best_fofc-run-N128-s42/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,256,42,complete,True,0.01,7.15,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapk-best_fofc-run-N256-s42/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,512,42,complete,True,0.01,26.3,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapk-best_fofc-run-N512-s42/data/athenapk_best_fofc_r1,
+athenapp_ship,Athena++ as shipped,32,42,complete,True,0.01,0.160001,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-ship-run-N32-s42/data/athenapp_ship_r1,
+athenapp_ship,Athena++ as shipped,64,42,complete,True,0.01,0.15000000000000002,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-ship-run-N64-s42/data/athenapp_ship_r1,
+athenapp_ship,Athena++ as shipped,128,42,complete,True,0.01,0.24000099999999994,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-ship-run-N128-s42/data/athenapp_ship_r1,
+athenapp_ship,Athena++ as shipped,256,42,complete,True,0.01,1.0499999999999998,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-ship-run-N256-s42/data/athenapp_ship_r1,
+athenapp_ship,Athena++ as shipped,512,42,complete,True,0.01,10.58,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/blast_2d_b50-athenapp-ship-run-N512-s42/data/athenapp_ship_r1,

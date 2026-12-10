@@ -3013,11 +3013,11 @@ enzo_ct,Enzo CT,256,42,complete,True,0.2,12247.560584,1,Code-reported: Enzo wall
 enzo_ct,Enzo CT,256,43,complete,True,0.2,6655.62585,1,Code-reported: Enzo wall clock at the end (with its output); wall_seconds includes startup,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-enzo-ct-run-N256-s43/data/enzo_ct_r1,
 enzo_ct,Enzo CT,512,42,complete,True,0.2,90205.032891,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,128 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-enzo-ct-run-N512-s42/data/enzo_ct_r1,
 enzo_ct,Enzo CT,512,43,complete,True,0.2,113068.787237,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,128 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-enzo-ct-run-N512-s43/data/enzo_ct_r1,
-phantom_sph,Phantom SPH,64,42,complete,True,0.20000000000000023,1628.1,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/decay_supersonic-phantom-sph-run-N64-s42/data/phantom_sph_r1,
-phantom_sph,Phantom SPH,64,43,complete,True,0.20000000000000023,1091.7,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/decay_supersonic-phantom-sph-run-N64-s43/data/phantom_sph_r1,
-phantom_sph,Phantom SPH,128,42,complete,True,0.20000000000000023,6870.6,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/decay_supersonic-phantom-sph-run-N128-s42/data/phantom_sph_r1,
-phantom_sph,Phantom SPH,128,43,complete,True,0.20000000000000023,6119.0,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/decay_supersonic-phantom-sph-run-N128-s43/data/phantom_sph_r1,
-phantom_sph,Phantom SPH,256,42,failed,False,0.020000000000000222,,0,incomplete or invalid,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/decay_supersonic-phantom-sph-run-N256-s42/data/phantom_sph_r1,"exit code 1; missing output times [0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+phantom_sph,Phantom SPMHD,64,42,complete,True,0.20000000000000023,1628.1,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/decay_supersonic-phantom-sph-run-N64-s42/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,64,43,complete,True,0.20000000000000023,1091.7,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/decay_supersonic-phantom-sph-run-N64-s43/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,128,42,complete,True,0.20000000000000023,6870.6,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/decay_supersonic-phantom-sph-run-N128-s42/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,128,43,complete,True,0.20000000000000023,6119.0,1,Code-reported: Phantom total wall time (with its set-up and output); wall_seconds includes startup,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/decay_supersonic-phantom-sph-run-N128-s43/data/phantom_sph_r1,
+phantom_sph,Phantom SPMHD,256,42,failed,False,0.020000000000000222,,0,incomplete or invalid,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/decay_supersonic-phantom-sph-run-N256-s42/data/phantom_sph_r1,"exit code 1; missing output times [0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
   0.34724E-01 dt =  9.481E-06 (courant)
  t =  0.34733E-01 dt =  9.227E-06 (courant)
  t =  0.34742E-01 dt =  9.292E-06 (courant)
@@ -3064,7 +3064,7 @@ phantom_sph,Phantom SPH,256,42,failed,False,0.020000000000000222,,0,incomplete o
 
  FATAL ERROR! maketree: number of nodes exceeds array dimensions, increase ncellsmax and recompile  = 33554432
 "
-phantom_sph,Phantom SPH,256,43,failed,False,0.04000000000000022,,0,incomplete or invalid,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/decay_supersonic-phantom-sph-run-N256-s43/data/phantom_sph_r1,"exit code 1; missing output times [0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+phantom_sph,Phantom SPMHD,256,43,failed,False,0.04000000000000022,,0,incomplete or invalid,32 CPU ranks (record),fp64 evolution; Float32 snapshots,,newcodes_results/mhd-results-newcodes/decay_supersonic-phantom-sph-run-N256-s43/data/phantom_sph_r1,"exit code 1; missing output times [0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
 9909E-01 dt =  1.339E-05 (courant)
  t =  0.49922E-01 dt =  1.340E-05 (courant)
  t =  0.49935E-01 dt =  1.354E-05 (courant)
@@ -3112,6 +3112,550 @@ phantom_sph,Phantom SPH,256,43,failed,False,0.04000000000000022,,0,incomplete or
 
  FATAL ERROR! evolve: h|divb|/b is too large; recommend to increase the overcleanfac
 "
+castro_plm,Castro PLM,64,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-plm-run-N64-s42/data/castro_plm_r1,"exit code 1; missing output times [0.02, 0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 8.944614563e-06
+[0m
+
+[1m[32m  Beginning subcycle 7 starting at time 0.01628111999 with dt = 8.944614563e-06[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.0002214 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 8.944614563e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 4.472307281e-06
+[0m
+
+[1m[32m  Beginning subcycle 7 starting at time 0.01628111999 with dt = 4.472307281e-06[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000222232 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 4.472307281e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.236153641e-06
+[0m
+
+[1m[32m  Beginning subcycle 7 starting at time 0.01628111999 with dt = 2.236153641e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000250384 on level 0
+
+...estimated hydro-limited timestep at level 0: 2.928381334e-08
+...hydro-limited CFL timestep constrained at (i,j,k) = (49,19,49)
+Castro::estTimeStep (hydro-limited) at level 0:  estdt = 2.928381334e-08
+
+Advance was unsuccessful with reason: post-advance timestep validity check failed; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 2.236153641e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.11807682e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm,Castro PLM,64,43,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-plm-run-N64-s43/data/castro_plm_r1,"exit code 1; missing output times [0.02, 0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+.000293561 on level 0
+
+Castro::do_old_sources() time = 0.000262811 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 0.000131527271 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 6.576363548e-05
+[0m
+
+[1m[32m  Beginning subcycle 2 starting at time 0.01771023871 with dt = 6.576363548e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000254684 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 6.576363548e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 3.288181774e-05
+[0m
+
+[1m[32m  Beginning subcycle 2 starting at time 0.01771023871 with dt = 3.288181774e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000272368 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.288181774e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.644090887e-05
+[0m
+
+[1m[32m  Beginning subcycle 2 starting at time 0.01771023871 with dt = 1.644090887e-05[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.000272584 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.644090887e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 8.220454435e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm,Castro PLM,128,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-plm-run-N128-s42/data/castro_plm_r1,"exit code 1; missing output times [0.02, 0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+mum length dt = 3.561521787e-05
+[0m
+
+[1m[32m  Beginning subcycle 2 starting at time 0.01502393777 with dt = 3.561521787e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001038465 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.561521787e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.780760893e-05
+[0m
+
+[1m[32m  Beginning subcycle 2 starting at time 0.01502393777 with dt = 1.780760893e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001035128 on level 0
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[32m  Beginning subcycle 3 starting at time 0.01504174538 with dt = 1.780760893e-05[0m
+  Estimated number of subcycles remaining: 3
+
+... mhd ...!!! 
+
+Castro::do_new_sources() time = 0.001206953 on level 0
+
+Castro::do_old_sources() time = 0.001020119 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.780760893e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 8.903804466e-06
+[0m
+
+[1m[32m  Beginning subcycle 3 starting at time 0.01504174538 with dt = 8.903804466e-06[0m
+  Estimated number of subcycles remaining: 6
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001023296 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 8.903804466e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 4.451902233e-06
+[0m
+
+  The subcycle mechanism requested 12 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm,Castro PLM,128,43,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-plm-run-N128-s43/data/castro_plm_r1,"exit code 1; missing output times [0.02, 0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+ng subcycle 5 starting at time 0.01618210766 with dt = 8.167036341e-06[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_new_sources() time = 0.001199019 on level 0
+
+Castro::do_old_sources() time = 0.001039829 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 8.167036341e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 4.083518171e-06
+[0m
+
+[1m[32m  Beginning subcycle 5 starting at time 0.01618210766 with dt = 4.083518171e-06[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001033991 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 4.083518171e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.041759085e-06
+[0m
+
+[1m[32m  Beginning subcycle 5 starting at time 0.01618210766 with dt = 2.041759085e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.001062903 on level 0
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[32m  Beginning subcycle 6 starting at time 0.01618414942 with dt = 2.041759085e-06[0m
+  Estimated number of subcycles remaining: 7
+
+... mhd ...!!! 
+
+Castro::do_new_sources() time = 0.001249681 on level 0
+
+Castro::do_old_sources() time = 0.001043787 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 2.041759085e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.020879543e-06
+[0m
+
+  The subcycle mechanism requested 14 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm,Castro PLM,256,42,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-plm-run-N256-s42/data/castro_plm_r1,"exit code 1; missing output times [0.02, 0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+ning: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.006908591 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 7.110424952e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 3.555212476e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0.01400998544 with dt = 3.555212476e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.006962828 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.555212476e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.777606238e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0.01400998544 with dt = 1.777606238e-05[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.00695993 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.777606238e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 8.88803119e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0.01400998544 with dt = 8.88803119e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.006948639 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 8.88803119e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 4.444015595e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm,Castro PLM,256,43,failed,False,0.0,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-plm-run-N256-s43/data/castro_plm_r1,"exit code 1; missing output times [0.02, 0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+sity; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 8.153115321e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 4.076557661e-06
+[0m
+
+[1m[32m  Beginning subcycle 5 starting at time 0.01531318121 with dt = 4.076557661e-06[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.007042297 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 4.076557661e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.03827883e-06
+[0m
+
+[1m[32m  Beginning subcycle 5 starting at time 0.01531318121 with dt = 2.03827883e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.006963735 on level 0
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[32m  Beginning subcycle 6 starting at time 0.01531521949 with dt = 2.03827883e-06[0m
+  Estimated number of subcycles remaining: 7
+
+... mhd ...!!! 
+
+Castro::do_new_sources() time = 0.008184128 on level 0
+
+Castro::do_old_sources() time = 0.006953955 on level 0
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[32m  Beginning subcycle 7 starting at time 0.01531725777 with dt = 2.03827883e-06[0m
+  Estimated number of subcycles remaining: 6
+
+... mhd ...!!! 
+
+Castro::do_new_sources() time = 0.008145728 on level 0
+
+Castro::do_old_sources() time = 0.006937442 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 2.03827883e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.019139415e-06
+[0m
+
+  The subcycle mechanism requested 12 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm,Castro PLM,512,42,failed,False,0.0,,0,incomplete or invalid,2 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-plm-run-N512-s42/data/castro_plm_r1,"exit code 1; missing output times [0.02, 0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+g: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.028052015 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.553704764e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.776852382e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0.01375637332 with dt = 1.776852382e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.028374705 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.776852382e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 8.884261911e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0.01375637332 with dt = 8.884261911e-06[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.02804975 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 8.884261911e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 4.442130956e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0.01375637332 with dt = 4.442130956e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.028065416 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 4.442130956e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.221065478e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::0::Error: too many subcycles. !!!
+"
+castro_plm,Castro PLM,512,43,failed,False,0.0,,0,incomplete or invalid,2 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-plm-run-N512-s43/data/castro_plm_r1,"exit code 1; missing output times [0.02, 0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+ning: 1
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.028041689 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 3.25978001e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 1.629890005e-05
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0.01509495724 with dt = 1.629890005e-05[0m
+  Estimated number of subcycles remaining: 2
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.028044065 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 1.629890005e-05 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 8.149450026e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0.01509495724 with dt = 8.149450026e-06[0m
+  Estimated number of subcycles remaining: 4
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.028041 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 8.149450026e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 4.074725013e-06
+[0m
+
+[1m[32m  Beginning subcycle 1 starting at time 0.01509495724 with dt = 4.074725013e-06[0m
+  Estimated number of subcycles remaining: 8
+
+... mhd ...!!! 
+
+Castro::do_old_sources() time = 0.028035833 on level 0
+
+Advance was unsuccessful with reason: invalid density; proceeding to a retry.
+
+[1m[32m  Subcycle completed[0m
+
+
+[1m[31m  Timestep 4.074725013e-06 rejected at level 0.
+  Performing a retry, with subcycled timesteps of maximum length dt = 2.037362507e-06
+[0m
+
+  The subcycle mechanism requested 16 subcycled timesteps, which is larger than the maximum of 10.
+  If you would like to override this, increase the parameter castro.max_subcycles.
+amrex::Abort::1::Error: too many subcycles. !!!
+"
+castro_ppm,Castro PPM,64,42,complete,True,0.2,3.653159576,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-ppm-run-N64-s42/data/castro_ppm_r1,
+castro_ppm,Castro PPM,64,43,complete,True,0.2,3.417770985,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-ppm-run-N64-s43/data/castro_ppm_r1,
+castro_ppm,Castro PPM,128,42,complete,True,0.2,39.67467579,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-ppm-run-N128-s42/data/castro_ppm_r1,
+castro_ppm,Castro PPM,128,43,complete,True,0.2,33.39297956,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-ppm-run-N128-s43/data/castro_ppm_r1,
+castro_ppm,Castro PPM,256,42,complete,True,0.2,646.6787434,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-ppm-run-N256-s42/data/castro_ppm_r1,
+castro_ppm,Castro PPM,256,43,complete,True,0.2,566.639641,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-ppm-run-N256-s43/data/castro_ppm_r1,
+castro_ppm,Castro PPM,512,42,complete,True,0.2,7115.774361,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,2 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-ppm-run-N512-s42/data/castro_ppm_r1,
+castro_ppm,Castro PPM,512,43,complete,True,0.2,6340.788315,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,2 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-castro-ppm-run-N512-s43/data/castro_ppm_r1,
 ramses2_matched,RAMSES II HLL,64,42,failed,False,0.06,,0,incomplete or invalid,1 H100,fp64 evolution; Float32 snapshots,0.5,ramses2_results/decay_supersonic-ramses2-matched-run-N64-s42/data/ramses2_matched_r1,"exit code 1; missing output times [0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
 Mb
  Used memory: 386.4 Mb
@@ -4514,3 +5058,464 @@ ramses2f32_uct,RAMSES II UCT-HLLD fp32,256,42,complete,True,0.2,32.2578082,1,Cod
 ramses2f32_uct,RAMSES II UCT-HLLD fp32,256,43,complete,True,0.2,32.2124462,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.8,ramses2_results/decay_supersonic-ramses2f32-uct-run-N256-s43/data/ramses2f32_uct_r1,
 ramses2f32_uct,RAMSES II UCT-HLLD fp32,512,42,complete,True,0.2,827.5129051,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.8,ramses2_results/decay_supersonic-ramses2f32-uct-run-N512-s42/data/ramses2f32_uct_r1,
 ramses2f32_uct,RAMSES II UCT-HLLD fp32,512,43,complete,True,0.2,622.4054565,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.8,ramses2_results/decay_supersonic-ramses2f32-uct-run-N512-s43/data/ramses2f32_uct_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,64,42,complete,True,0.200000003,10.21624,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenakf32-matched-run-N64-s42/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,64,43,complete,True,0.200000003,3.865013,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenakf32-matched-run-N64-s43/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,128,42,complete,True,0.200000003,11.62935,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenakf32-matched-run-N128-s42/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,128,43,complete,True,0.200000003,11.13274,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenakf32-matched-run-N128-s43/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,256,42,complete,True,0.200000003,110.3601,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenakf32-matched-run-N256-s42/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,256,43,complete,True,0.200000003,110.5041,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenakf32-matched-run-N256-s43/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,512,42,complete,True,0.200000003,1471.595,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenakf32-matched-run-N512-s42/data/athenakf32_matched_r1,
+athenakf32_matched,AthenaK PLM/HLLE fp32,512,43,complete,True,0.200000003,1507.792,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenakf32-matched-run-N512-s43/data/athenakf32_matched_r1,
+athenakf32_best,AthenaK PPM/HLLD fp32,64,42,not a result,False,0.199999973,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenakf32-best-run-N64-s42/data/athenakf32_best_r1,state not finite after t = 0; recorded as complete
+athenakf32_best,AthenaK PPM/HLLD fp32,64,43,not a result,False,0.199999973,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenakf32-best-run-N64-s43/data/athenakf32_best_r1,state not finite after t = 0.02; recorded as complete
+athenakf32_best,AthenaK PPM/HLLD fp32,128,42,not a result,False,0.199999973,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenakf32-best-run-N128-s42/data/athenakf32_best_r1,state not finite after t = 0.02; recorded as complete
+athenakf32_best,AthenaK PPM/HLLD fp32,128,43,not a result,False,0.199999973,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenakf32-best-run-N128-s43/data/athenakf32_best_r1,state not finite after t = 0; recorded as complete
+athenakf32_best,AthenaK PPM/HLLD fp32,256,42,not a result,False,0.199999973,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenakf32-best-run-N256-s42/data/athenakf32_best_r1,state not finite after t = 0.02; recorded as complete
+athenakf32_best,AthenaK PPM/HLLD fp32,256,43,not a result,False,0.199999973,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenakf32-best-run-N256-s43/data/athenakf32_best_r1,state not finite after t = 0; recorded as complete
+athenakf32_best,AthenaK PPM/HLLD fp32,512,42,not a result,False,0.199999973,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenakf32-best-run-N512-s42/data/athenakf32_best_r1,state not finite after t = 0; recorded as complete
+athenakf32_best,AthenaK PPM/HLLD fp32,512,43,failed,False,0.0,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenakf32-best-run-N512-s43/data/athenakf32_best_r1,"exit code 0; missing output times [0.02, 0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+
+Root grid = 1 x 1 x 1 MeshBlocks
+Total number of MeshBlocks = 1
+Number of logical  levels of refinement = 0 (1 levels total)
+Number of physical levels of refinement = 0 (1 levels total)
+Number of parallel ranks = 1
+
+Setup complete, executing task list(s)...
+
+elapsed=3.081001e+01 cycle=0 time=0.000000e+00 dt=3.260034e-05
+
+Terminating on cycle limit
+time=1.933464e-02 cycle=53760
+tlim=2.000000e-01 nlim=53760
+
+MeshBlock-cycles = 53760
+cpu time used  = 2.373572e+04
+zone-cycles/cpu_second = 3.039952e+08
+particle-updates/cpu_second = 0.000000e+00
+"
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,64,42,complete,True,0.19999997317790985,10.7,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-matched-run-N64-s42/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,64,43,complete,True,0.19999997317790985,9.38,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-matched-run-N64-s43/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,128,42,complete,True,0.19999997317790985,61.6,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-matched-run-N128-s42/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,128,43,complete,True,0.19999997317790985,55.9,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-matched-run-N128-s43/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,256,42,complete,True,0.19999997317790985,586.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-matched-run-N256-s42/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,256,43,complete,True,0.19999997317790985,340.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-matched-run-N256-s43/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,512,42,complete,True,0.19999997317790985,4680.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-matched-run-N512-s42/data/athenapkf32_matched_r1,
+athenapkf32_matched,AthenaPK PLM/HLLE fp32,512,43,complete,True,0.19999997317790985,3190.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-matched-run-N512-s43/data/athenapkf32_matched_r1,
+athenapkf32_best,AthenaPK PPM/HLLD fp32,64,42,failed,False,0.19999997317790985,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-best-run-N64-s42/data/athenapkf32_best_r1,"exit code 0; missing output times []; nonfinite state at output times [0.03999999910593033, 0.05999999865889549, 0.07999999821186066, 0.09999999403953552, 0.11999998986721039, 0.13999998569488525, 0.15999998152256012, 0.17999997735023499, 0.19999997317790985]
+Starting up hydro driver
+### PARTHENON WARNING
+  Message:     The following input parameters are set but unused:
+
+
+  File:        /scratch/users/lyxia/mhd-codes-sweep/newcodes/athenapk-f32/tree/external/parthenon/src/parameter_input.cpp
+  Line number: 687
+# Variables in use:
+# Package: parthenon::resolved_state
+# ---------------------------------------------------
+# Variables:
+# Name	Metadata flags
+# ---------------------------------------------------
+prim                      Cell,Provides,Real,Derived,Hydro,parthenon::resolved_state
+cons                      Cell,Provides,Real,Independent,FillGhost,WithFluxes,Hydro,parthenon::resolved_state
+bnd_flux::cons            Face,Provides,Real,Derived,OneCopy,Flux,CellMemAligned,parthenon::resolved_state
+# ---------------------------------------------------
+# Sparse Variables:
+# Name	sparse id	Metadata flags
+# ---------------------------------------------------
+# ---------------------------------------------------
+# Swarms:
+# Swarm	Value	metadata
+# ---------------------------------------------------
+
+
+Setup complete, executing driver...
+
+cycle=0 time=0.00000000e+00 dt=2.84539332e-04 zone-cycles/wsec_step=0.00e+00 wsec_total=2.34e-01 wsec_step=1.88e+00
+
+Driver completed.
+time=2.00e-01 cycle=149
+tlim=2.00e-01 nlim=6720
+
+walltime used = 3.37e+00
+zone-cycles/wallsecond = 1.14e+07
+"
+athenapkf32_best,AthenaPK PPM/HLLD fp32,64,43,failed,False,0.19999997317790985,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-best-run-N64-s43/data/athenapkf32_best_r1,"exit code 0; missing output times []; nonfinite state at output times [0.03999999910593033, 0.05999999865889549, 0.07999999821186066, 0.09999999403953552, 0.11999998986721039, 0.13999998569488525, 0.15999998152256012, 0.17999997735023499, 0.19999997317790985]
+Starting up hydro driver
+### PARTHENON WARNING
+  Message:     The following input parameters are set but unused:
+
+
+  File:        /scratch/users/lyxia/mhd-codes-sweep/newcodes/athenapk-f32/tree/external/parthenon/src/parameter_input.cpp
+  Line number: 687
+# Variables in use:
+# Package: parthenon::resolved_state
+# ---------------------------------------------------
+# Variables:
+# Name	Metadata flags
+# ---------------------------------------------------
+prim                      Cell,Provides,Real,Derived,Hydro,parthenon::resolved_state
+cons                      Cell,Provides,Real,Independent,FillGhost,WithFluxes,Hydro,parthenon::resolved_state
+bnd_flux::cons            Face,Provides,Real,Derived,OneCopy,Flux,CellMemAligned,parthenon::resolved_state
+# ---------------------------------------------------
+# Sparse Variables:
+# Name	sparse id	Metadata flags
+# ---------------------------------------------------
+# ---------------------------------------------------
+# Swarms:
+# Swarm	Value	metadata
+# ---------------------------------------------------
+
+
+Setup complete, executing driver...
+
+cycle=0 time=0.00000000e+00 dt=2.60961882e-04 zone-cycles/wsec_step=0.00e+00 wsec_total=2.33e-01 wsec_step=3.44e+00
+
+Driver completed.
+time=2.00e-01 cycle=151
+tlim=2.00e-01 nlim=6720
+
+walltime used = 2.91e+00
+zone-cycles/wallsecond = 1.34e+07
+"
+athenapkf32_best,AthenaPK PPM/HLLD fp32,128,42,failed,False,0.19999997317790985,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-best-run-N128-s42/data/athenapkf32_best_r1,"exit code 0; missing output times []; nonfinite state at output times [0.019999999552965164, 0.03999999910593033, 0.05999999865889549, 0.07999999821186066, 0.09999999403953552, 0.11999998986721039, 0.13999998569488525, 0.15999998152256012, 0.17999997735023499, 0.19999997317790985]
+Starting up hydro driver
+### PARTHENON WARNING
+  Message:     The following input parameters are set but unused:
+
+
+  File:        /scratch/users/lyxia/mhd-codes-sweep/newcodes/athenapk-f32/tree/external/parthenon/src/parameter_input.cpp
+  Line number: 687
+# Variables in use:
+# Package: parthenon::resolved_state
+# ---------------------------------------------------
+# Variables:
+# Name	Metadata flags
+# ---------------------------------------------------
+prim                      Cell,Provides,Real,Derived,Hydro,parthenon::resolved_state
+cons                      Cell,Provides,Real,Independent,FillGhost,WithFluxes,Hydro,parthenon::resolved_state
+bnd_flux::cons            Face,Provides,Real,Derived,OneCopy,Flux,CellMemAligned,parthenon::resolved_state
+# ---------------------------------------------------
+# Sparse Variables:
+# Name	sparse id	Metadata flags
+# ---------------------------------------------------
+# ---------------------------------------------------
+# Swarms:
+# Swarm	Value	metadata
+# ---------------------------------------------------
+
+
+Setup complete, executing driver...
+
+cycle=0 time=0.00000000e+00 dt=1.42192468e-04 zone-cycles/wsec_step=0.00e+00 wsec_total=1.55e+00 wsec_step=3.15e+00
+
+Driver completed.
+time=2.00e-01 cycle=209
+tlim=2.00e-01 nlim=13440
+
+walltime used = 1.33e+01
+zone-cycles/wallsecond = 3.26e+07
+"
+athenapkf32_best,AthenaPK PPM/HLLD fp32,128,43,failed,False,0.19999997317790985,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-best-run-N128-s43/data/athenapkf32_best_r1,"exit code 0; missing output times []; nonfinite state at output times [0.03999999910593033, 0.05999999865889549, 0.07999999821186066, 0.09999999403953552, 0.11999998986721039, 0.13999998569488525, 0.15999998152256012, 0.17999997735023499, 0.19999997317790985]
+Starting up hydro driver
+### PARTHENON WARNING
+  Message:     The following input parameters are set but unused:
+
+
+  File:        /scratch/users/lyxia/mhd-codes-sweep/newcodes/athenapk-f32/tree/external/parthenon/src/parameter_input.cpp
+  Line number: 687
+# Variables in use:
+# Package: parthenon::resolved_state
+# ---------------------------------------------------
+# Variables:
+# Name	Metadata flags
+# ---------------------------------------------------
+prim                      Cell,Provides,Real,Derived,Hydro,parthenon::resolved_state
+cons                      Cell,Provides,Real,Independent,FillGhost,WithFluxes,Hydro,parthenon::resolved_state
+bnd_flux::cons            Face,Provides,Real,Derived,OneCopy,Flux,CellMemAligned,parthenon::resolved_state
+# ---------------------------------------------------
+# Sparse Variables:
+# Name	sparse id	Metadata flags
+# ---------------------------------------------------
+# ---------------------------------------------------
+# Swarms:
+# Swarm	Value	metadata
+# ---------------------------------------------------
+
+
+Setup complete, executing driver...
+
+cycle=0 time=0.00000000e+00 dt=1.30423898e-04 zone-cycles/wsec_step=0.00e+00 wsec_total=1.58e+00 wsec_step=3.26e+00
+
+Driver completed.
+time=2.00e-01 cycle=209
+tlim=2.00e-01 nlim=13440
+
+walltime used = 1.57e+01
+zone-cycles/wallsecond = 2.77e+07
+"
+athenapkf32_best,AthenaPK PPM/HLLD fp32,256,42,failed,False,0.19999997317790985,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-best-run-N256-s42/data/athenapkf32_best_r1,"exit code 0; missing output times []; nonfinite state at output times [0.019999999552965164, 0.03999999910593033, 0.05999999865889549, 0.07999999821186066, 0.09999999403953552, 0.11999998986721039, 0.13999998569488525, 0.15999998152256012, 0.17999997735023499, 0.19999997317790985]
+Starting up hydro driver
+### PARTHENON WARNING
+  Message:     The following input parameters are set but unused:
+
+
+  File:        /scratch/users/lyxia/mhd-codes-sweep/newcodes/athenapk-f32/tree/external/parthenon/src/parameter_input.cpp
+  Line number: 687
+# Variables in use:
+# Package: parthenon::resolved_state
+# ---------------------------------------------------
+# Variables:
+# Name	Metadata flags
+# ---------------------------------------------------
+prim                      Cell,Provides,Real,Derived,Hydro,parthenon::resolved_state
+cons                      Cell,Provides,Real,Independent,FillGhost,WithFluxes,Hydro,parthenon::resolved_state
+bnd_flux::cons            Face,Provides,Real,Derived,OneCopy,Flux,CellMemAligned,parthenon::resolved_state
+# ---------------------------------------------------
+# Sparse Variables:
+# Name	sparse id	Metadata flags
+# ---------------------------------------------------
+# ---------------------------------------------------
+# Swarms:
+# Swarm	Value	metadata
+# ---------------------------------------------------
+
+
+Setup complete, executing driver...
+
+cycle=0 time=0.00000000e+00 dt=7.11030516e-05 zone-cycles/wsec_step=0.00e+00 wsec_total=1.20e+01 wsec_step=1.37e+01
+
+Driver completed.
+time=2.00e-01 cycle=313
+tlim=2.00e-01 nlim=26880
+
+walltime used = 6.65e+01
+zone-cycles/wallsecond = 7.85e+07
+"
+athenapkf32_best,AthenaPK PPM/HLLD fp32,256,43,failed,False,0.19999997317790985,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-best-run-N256-s43/data/athenapkf32_best_r1,"exit code 0; missing output times []; nonfinite state at output times [0.03999999910593033, 0.05999999865889549, 0.07999999821186066, 0.09999999403953552, 0.11999998986721039, 0.13999998569488525, 0.15999998152256012, 0.17999997735023499, 0.19999997317790985]
+Starting up hydro driver
+### PARTHENON WARNING
+  Message:     The following input parameters are set but unused:
+
+
+  File:        /scratch/users/lyxia/mhd-codes-sweep/newcodes/athenapk-f32/tree/external/parthenon/src/parameter_input.cpp
+  Line number: 687
+# Variables in use:
+# Package: parthenon::resolved_state
+# ---------------------------------------------------
+# Variables:
+# Name	Metadata flags
+# ---------------------------------------------------
+prim                      Cell,Provides,Real,Derived,Hydro,parthenon::resolved_state
+cons                      Cell,Provides,Real,Independent,FillGhost,WithFluxes,Hydro,parthenon::resolved_state
+bnd_flux::cons            Face,Provides,Real,Derived,OneCopy,Flux,CellMemAligned,parthenon::resolved_state
+# ---------------------------------------------------
+# Sparse Variables:
+# Name	sparse id	Metadata flags
+# ---------------------------------------------------
+# ---------------------------------------------------
+# Swarms:
+# Swarm	Value	metadata
+# ---------------------------------------------------
+
+
+Setup complete, executing driver...
+
+cycle=0 time=0.00000000e+00 dt=6.52018134e-05 zone-cycles/wsec_step=0.00e+00 wsec_total=1.24e+01 wsec_step=1.40e+01
+
+Driver completed.
+time=2.00e-01 cycle=417
+tlim=2.00e-01 nlim=26880
+
+walltime used = 9.76e+01
+zone-cycles/wallsecond = 7.13e+07
+"
+athenapkf32_best,AthenaPK PPM/HLLD fp32,512,42,failed,False,0.19999997317790985,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-best-run-N512-s42/data/athenapkf32_best_r1,"exit code 0; missing output times []; nonfinite state at output times [0.019999999552965164, 0.03999999910593033, 0.05999999865889549, 0.07999999821186066, 0.09999999403953552, 0.11999998986721039, 0.13999998569488525, 0.15999998152256012, 0.17999997735023499, 0.19999997317790985]
+Starting up hydro driver
+### PARTHENON WARNING
+  Message:     The following input parameters are set but unused:
+
+
+  File:        /scratch/users/lyxia/mhd-codes-sweep/newcodes/athenapk-f32/tree/external/parthenon/src/parameter_input.cpp
+  Line number: 687
+# Variables in use:
+# Package: parthenon::resolved_state
+# ---------------------------------------------------
+# Variables:
+# Name	Metadata flags
+# ---------------------------------------------------
+prim                      Cell,Provides,Real,Derived,Hydro,parthenon::resolved_state
+cons                      Cell,Provides,Real,Independent,FillGhost,WithFluxes,Hydro,parthenon::resolved_state
+bnd_flux::cons            Face,Provides,Real,Derived,OneCopy,Flux,CellMemAligned,parthenon::resolved_state
+# ---------------------------------------------------
+# Sparse Variables:
+# Name	sparse id	Metadata flags
+# ---------------------------------------------------
+# ---------------------------------------------------
+# Swarms:
+# Swarm	Value	metadata
+# ---------------------------------------------------
+
+
+Setup complete, executing driver...
+
+cycle=0 time=0.00000000e+00 dt=3.55476404e-05 zone-cycles/wsec_step=0.00e+00 wsec_total=9.90e+01 wsec_step=1.01e+02
+
+Driver completed.
+time=2.00e-01 cycle=616
+tlim=2.00e-01 nlim=53760
+
+walltime used = 7.34e+02
+zone-cycles/wallsecond = 1.12e+08
+"
+athenapkf32_best,AthenaPK PPM/HLLD fp32,512,43,failed,False,0.19999997317790985,,0,incomplete or invalid,1 H100,fp32 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapkf32-best-run-N512-s43/data/athenapkf32_best_r1,"exit code 0; missing output times []; nonfinite state at output times [0.019999999552965164, 0.03999999910593033, 0.05999999865889549, 0.07999999821186066, 0.09999999403953552, 0.11999998986721039, 0.13999998569488525, 0.15999998152256012, 0.17999997735023499, 0.19999997317790985]
+Starting up hydro driver
+### PARTHENON WARNING
+  Message:     The following input parameters are set but unused:
+
+
+  File:        /scratch/users/lyxia/mhd-codes-sweep/newcodes/athenapk-f32/tree/external/parthenon/src/parameter_input.cpp
+  Line number: 687
+# Variables in use:
+# Package: parthenon::resolved_state
+# ---------------------------------------------------
+# Variables:
+# Name	Metadata flags
+# ---------------------------------------------------
+prim                      Cell,Provides,Real,Derived,Hydro,parthenon::resolved_state
+cons                      Cell,Provides,Real,Independent,FillGhost,WithFluxes,Hydro,parthenon::resolved_state
+bnd_flux::cons            Face,Provides,Real,Derived,OneCopy,Flux,CellMemAligned,parthenon::resolved_state
+# ---------------------------------------------------
+# Sparse Variables:
+# Name	sparse id	Metadata flags
+# ---------------------------------------------------
+# ---------------------------------------------------
+# Swarms:
+# Swarm	Value	metadata
+# ---------------------------------------------------
+
+
+Setup complete, executing driver...
+
+cycle=0 time=0.00000000e+00 dt=3.26003392e-05 zone-cycles/wsec_step=0.00e+00 wsec_total=1.01e+02 wsec_step=1.03e+02
+
+Driver completed.
+time=2.00e-01 cycle=692
+tlim=2.00e-01 nlim=53760
+
+walltime used = 8.65e+02
+zone-cycles/wallsecond = 1.07e+08
+"
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,64,42,complete,True,0.19999999999999998,15.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenapk-best_fofc-run-N64-s42/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,64,43,complete,True,0.19999999999999998,16.3,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenapk-best_fofc-run-N64-s43/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,128,42,complete,True,0.19999999999999998,110.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenapk-best_fofc-run-N128-s42/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,128,43,complete,True,0.19999999999999998,114.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenapk-best_fofc-run-N128-s43/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,256,42,complete,True,0.19999999999999998,942.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenapk-best_fofc-run-N256-s42/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,256,43,complete,True,0.19999999999999998,957.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenapk-best_fofc-run-N256-s43/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,512,42,complete,True,0.19999999999999998,16100.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenapk-best_fofc-run-N512-s42/data/athenapk_best_fofc_r1,
+athenapk_best_fofc,AthenaPK PPM/HLLD + FOFC,512,43,complete,True,0.19999999999999998,14400.0,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-newcodes/decay_supersonic-athenapk-best_fofc-run-N512-s43/data/athenapk_best_fofc_r1,
+athenak_plm_hlle_rk3_fofc,"AthenaK PLM/HLLE/RK3, flux correction",128,42,complete,True,0.2,27.73296,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-plm_hlle_rk3_fofc-run-N128-s42/data/athenak_plm_hlle_rk3_fofc_r1,
+athenak_plm_hlle_rk3_fofc,"AthenaK PLM/HLLE/RK3, flux correction",128,43,complete,True,0.2,27.58463,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-plm_hlle_rk3_fofc-run-N128-s43/data/athenak_plm_hlle_rk3_fofc_r1,
+athenak_plm_hlle_rk3_fofc,"AthenaK PLM/HLLE/RK3, flux correction",256,42,complete,True,0.2,247.1801,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-plm_hlle_rk3_fofc-run-N256-s42/data/athenak_plm_hlle_rk3_fofc_r1,
+athenak_plm_hlle_rk3_fofc,"AthenaK PLM/HLLE/RK3, flux correction",256,43,complete,True,0.2,249.9497,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-plm_hlle_rk3_fofc-run-N256-s43/data/athenak_plm_hlle_rk3_fofc_r1,
+athenak_ppm4_hlle_rk3_fofc,"AthenaK PPM/HLLE, flux correction",128,42,complete,True,0.2,37.29004,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-ppm4_hlle_rk3_fofc-run-N128-s42/data/athenak_ppm4_hlle_rk3_fofc_r1,
+athenak_ppm4_hlle_rk3_fofc,"AthenaK PPM/HLLE, flux correction",128,43,complete,True,0.2,27.7891,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-ppm4_hlle_rk3_fofc-run-N128-s43/data/athenak_ppm4_hlle_rk3_fofc_r1,
+athenak_ppm4_hlle_rk3_fofc,"AthenaK PPM/HLLE, flux correction",256,42,complete,True,0.2,304.7375,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-ppm4_hlle_rk3_fofc-run-N256-s42/data/athenak_ppm4_hlle_rk3_fofc_r1,
+athenak_ppm4_hlle_rk3_fofc,"AthenaK PPM/HLLE, flux correction",256,43,complete,True,0.2,317.2144,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-ppm4_hlle_rk3_fofc-run-N256-s43/data/athenak_ppm4_hlle_rk3_fofc_r1,
+athenak_plm_hlld_rk3_fofc,"AthenaK PLM/HLLD, flux correction",128,42,complete,True,0.2,26.4948,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-plm_hlld_rk3_fofc-run-N128-s42/data/athenak_plm_hlld_rk3_fofc_r1,
+athenak_plm_hlld_rk3_fofc,"AthenaK PLM/HLLD, flux correction",128,43,complete,True,0.2,35.3634,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-plm_hlld_rk3_fofc-run-N128-s43/data/athenak_plm_hlld_rk3_fofc_r1,
+athenak_plm_hlld_rk3_fofc,"AthenaK PLM/HLLD, flux correction",256,42,complete,True,0.2,259.5042,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-plm_hlld_rk3_fofc-run-N256-s42/data/athenak_plm_hlld_rk3_fofc_r1,
+athenak_plm_hlld_rk3_fofc,"AthenaK PLM/HLLD, flux correction",256,43,complete,True,0.2,271.0995,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-plm_hlld_rk3_fofc-run-N256-s43/data/athenak_plm_hlld_rk3_fofc_r1,
+athenak_best_fofc,AthenaK PPM/HLLD + FOFC,128,42,complete,True,0.2,32.80421,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-best_fofc-run-N128-s42/data/athenak_best_fofc_r1,
+athenak_best_fofc,AthenaK PPM/HLLD + FOFC,128,43,complete,True,0.2,34.162,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-best_fofc-run-N128-s43/data/athenak_best_fofc_r1,
+athenak_best_fofc,AthenaK PPM/HLLD + FOFC,256,42,complete,True,0.2,326.2028,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-best_fofc-run-N256-s42/data/athenak_best_fofc_r1,
+athenak_best_fofc,AthenaK PPM/HLLD + FOFC,256,43,complete,True,0.2,346.5154,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,1 H100,fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenak-best_fofc-run-N256-s43/data/athenak_best_fofc_r1,
+athenapp_matched_iso,"Athena++ PLM/HLLE, isothermal",64,42,complete,True,0.2,24.17,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-matched_iso-run-N64-s42/data/athenapp_matched_iso_r1,
+athenapp_matched_iso,"Athena++ PLM/HLLE, isothermal",64,43,complete,True,0.2,9.35,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-matched_iso-run-N64-s43/data/athenapp_matched_iso_r1,
+athenapp_matched_iso,"Athena++ PLM/HLLE, isothermal",128,42,complete,True,0.2,223.64000000000001,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-matched_iso-run-N128-s42/data/athenapp_matched_iso_r1,
+athenapp_matched_iso,"Athena++ PLM/HLLE, isothermal",128,43,complete,True,0.2,108.9,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-matched_iso-run-N128-s43/data/athenapp_matched_iso_r1,
+athenapp_matched_iso,"Athena++ PLM/HLLE, isothermal",256,42,complete,True,0.2,3836.06,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-matched_iso-run-N256-s42/data/athenapp_matched_iso_r1,
+athenapp_matched_iso,"Athena++ PLM/HLLE, isothermal",256,43,complete,True,0.2,,0,valid timing not recorded,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-matched_iso-run-N256-s43/data/athenapp_matched_iso_r1,
+athenapp_best_iso,"Athena++ PPM/HLLD, isothermal",64,42,failed,False,0.2,,0,incomplete or invalid,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-best_iso-run-N64-s42/data/athenapp_best_iso_r1,"exit code 0; missing output times []; nonfinite state at output times [0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+
+Setup complete, entering main loop...
+
+
+Terminating on time limit
+time=0.2 cycle=528
+tlim=0.2 nlim=6720
+
+zone-cycles = 262144
+cpu time used  = 0.12
+zone-cycles/cpu_second = 2.18453e+06
+"
+athenapp_best_iso,"Athena++ PPM/HLLD, isothermal",64,43,failed,False,0.2,,0,incomplete or invalid,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-best_iso-run-N64-s43/data/athenapp_best_iso_r1,"exit code 0; missing output times []; nonfinite state at output times [0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+
+Setup complete, entering main loop...
+
+
+Terminating on time limit
+time=0.2 cycle=502
+tlim=0.2 nlim=6720
+
+zone-cycles = 262144
+cpu time used  = 0.09
+zone-cycles/cpu_second = 2.91271e+06
+"
+athenapp_best_iso,"Athena++ PPM/HLLD, isothermal",128,42,failed,False,0.2,,0,incomplete or invalid,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-best_iso-run-N128-s42/data/athenapp_best_iso_r1,"exit code 0; missing output times []; nonfinite state at output times [0.02, 0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+
+Setup complete, entering main loop...
+
+
+Terminating on time limit
+time=0.2 cycle=746
+tlim=0.2 nlim=13440
+
+zone-cycles = 2097152
+cpu time used  = 0.49
+zone-cycles/cpu_second = 4.2799e+06
+"
+athenapp_best_iso,"Athena++ PPM/HLLD, isothermal",128,43,failed,False,0.2,,0,incomplete or invalid,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-best_iso-run-N128-s43/data/athenapp_best_iso_r1,"exit code 0; missing output times []; nonfinite state at output times [0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+
+Setup complete, entering main loop...
+
+
+Terminating on time limit
+time=0.2 cycle=642
+tlim=0.2 nlim=13440
+
+zone-cycles = 2097152
+cpu time used  = 0.42
+zone-cycles/cpu_second = 4.99322e+06
+"
+athenapp_best_iso,"Athena++ PPM/HLLD, isothermal",256,42,failed,False,0.2,,0,incomplete or invalid,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-best_iso-run-N256-s42/data/athenapp_best_iso_r1,"exit code 0; missing output times []; nonfinite state at output times [0.02, 0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+
+Setup complete, entering main loop...
+
+
+Terminating on time limit
+time=0.2 cycle=802
+tlim=0.2 nlim=26880
+
+zone-cycles = 16777216
+cpu time used  = 3.5
+zone-cycles/cpu_second = 4.79349e+06
+"
+athenapp_best_iso,"Athena++ PPM/HLLD, isothermal",256,43,failed,False,0.2,,0,incomplete or invalid,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.3,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-best_iso-run-N256-s43/data/athenapp_best_iso_r1,"exit code 0; missing output times []; nonfinite state at output times [0.04, 0.06, 0.08, 0.1, 0.12, 0.14, 0.16, 0.18, 0.2]
+
+Setup complete, entering main loop...
+
+
+Terminating on time limit
+time=0.2 cycle=811
+tlim=0.2 nlim=26880
+
+zone-cycles = 16777216
+cpu time used  = 6.44
+zone-cycles/cpu_second = 2.60516e+06
+"
+athenapp_ship,Athena++ as shipped,64,42,complete,True,0.2,24.39,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-ship-run-N64-s42/data/athenapp_ship_r1,
+athenapp_ship,Athena++ as shipped,64,43,complete,True,0.2,9.89,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-ship-run-N64-s43/data/athenapp_ship_r1,
+athenapp_ship,Athena++ as shipped,128,42,complete,True,0.2,275.73,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,16 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-ship-run-N128-s42/data/athenapp_ship_r1,
+athenapp_ship,Athena++ as shipped,128,43,complete,True,0.2,113.73999999999998,1,Code-reported evolution-loop time (includes its own output in repeat 1); wall_seconds includes startup,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-ship-run-N128-s43/data/athenapp_ship_r1,
+athenapp_ship,Athena++ as shipped,256,43,complete,True,0.2,,0,valid timing not recorded,32 CPU ranks (environment),fp64 evolution; Float32 snapshots,0.4,newcodes_results/mhd-results-referee2/decay_supersonic-athenapp-ship-run-N256-s43/data/athenapp_ship_r1,
