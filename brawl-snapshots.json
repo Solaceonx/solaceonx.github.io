@@ -96360,22 +96360,22 @@
   {
     "date": "2026-12-11",
     "label": "Dec 11",
-    "fetchedAt": "2026-12-11T05:53:07.458Z",
+    "fetchedAt": "2026-12-11T23:30:48.021Z",
     "tag": "#QVCQGUC99",
     "name": "Solaceonx",
     "trophies": 40046,
     "highestTrophies": 40050,
-    "lifetimeWinsTotal": 8729,
-    "threeVsThreeVictories": 7498,
+    "lifetimeWinsTotal": 8742,
+    "threeVsThreeVictories": 7511,
     "soloVictories": 227,
     "duoVictories": 1004,
-    "rankedPoints": 6435,
+    "rankedPoints": 6808,
     "trophyGamesTotal": 584,
     "trophyWinsTotal": 380,
     "trophyLossesTotal": 199,
-    "rankedGamesTotal": 786,
-    "rankedWinsTotal": 440,
-    "rankedLossesTotal": 344,
+    "rankedGamesTotal": 805,
+    "rankedWinsTotal": 453,
+    "rankedLossesTotal": 350,
     "trophyRecentGames": [],
     "trophyModeCounts": {
       "Knockout": 35,
@@ -96433,26 +96433,26 @@
     },
     "rankedModeCounts": {
       "Knockout": 124,
-      "Heist": 136,
-      "Brawl Ball": 135,
+      "Heist": 140,
+      "Brawl Ball": 137,
       "Hot Zone": 117,
-      "Bounty": 115,
-      "Gem Grab": 159
+      "Bounty": 125,
+      "Gem Grab": 162
     },
     "rankedSeasonStart": "2026-11-19",
     "rankedCurrentBrawlerCounts": {
       "TICK": 6,
-      "HANK": 7,
+      "HANK": 9,
       "8-BIT": 5,
       "MICO": 1,
-      "EDGAR": 10,
+      "EDGAR": 17,
       "BELLE": 1,
-      "BUZZ": 2,
+      "BUZZ": 5,
       "BARLEY": 2,
       "POCO": 10,
-      "BROCK": 4,
+      "BROCK": 7,
       "ASH": 3,
-      "MR. P": 8,
+      "MR. P": 12,
       "COLETTE": 7,
       "BYRON": 2,
       "GENE": 2
@@ -96470,11 +96470,11 @@
       "JAE-YONG": 1,
       "8-BIT": 67,
       "MANDY": 13,
-      "BUZZ": 18,
-      "EDGAR": 54,
+      "BUZZ": 21,
+      "EDGAR": 61,
       "BO": 63,
       "COLETTE": 39,
-      "BROCK": 55,
+      "BROCK": 58,
       "TICK": 60,
       "RICO": 3,
       "SURGE": 6,
@@ -96487,7 +96487,7 @@
       "CHESTER": 11,
       "MEG": 2,
       "LARRY & LAWRIE": 2,
-      "MR. P": 25,
+      "MR. P": 29,
       "WILLOW": 2,
       "NORI": 2,
       "ASH": 12,
@@ -96496,7 +96496,7 @@
       "AMBER": 2,
       "EMZ": 4,
       "WENDY": 3,
-      "HANK": 14,
+      "HANK": 16,
       "SIRIUS": 6,
       "PAM": 2
     },
@@ -97022,25 +97022,6 @@
     ],
     "trackingSchemaVersion": 2,
     "seenBattleKeys": [
-      "20260919T054530.000Z:15000548:knockout:knockout:soloRanked",
-      "20260919T054706.000Z:15000548:knockout:knockout:soloRanked",
-      "20260919T055150.000Z:15000007:gemGrab:gemGrab:soloRanked",
-      "20260919T055327.000Z:15000007:gemGrab:gemGrab:soloRanked",
-      "20260919T055836.000Z:15000007:gemGrab:gemGrab:soloRanked",
-      "20260919T060041.000Z:15000007:gemGrab:gemGrab:soloRanked",
-      "20260922T041819.000Z:15000292:hotZone:hotZone:soloRanked",
-      "20260922T042042.000Z:15000292:hotZone:hotZone:soloRanked",
-      "20260922T042424.000Z:15000018:heist:heist:soloRanked",
-      "20260922T042537.000Z:15000018:heist:heist:soloRanked",
-      "20260922T043007.000Z:15000005:bounty:bounty:soloRanked",
-      "20260922T043225.000Z:15000005:bounty:bounty:soloRanked",
-      "20260922T043701.000Z:15000010:gemGrab:gemGrab:soloRanked",
-      "20260922T043919.000Z:15000010:gemGrab:gemGrab:soloRanked",
-      "20260922T044426.000Z:15000300:hotZone:hotZone:soloRanked",
-      "20260922T044633.000Z:15000300:hotZone:hotZone:soloRanked",
-      "20260922T045046.000Z:15000440:knockout:knockout:soloRanked",
-      "20260922T045301.000Z:15000440:knockout:knockout:soloRanked",
-      "20260922T045446.000Z:15000440:knockout:knockout:soloRanked",
       "20260922T045841.000Z:15000072:heist:heist:soloRanked",
       "20260922T050026.000Z:15000072:heist:heist:soloRanked",
       "20260922T050502.000Z:15000115:gemGrab:gemGrab:soloRanked",
@@ -97621,7 +97602,26 @@
       "20261211T053838.000Z:15000019:heist:heist:soloRanked",
       "20261211T054126.000Z:15000019:heist:heist:soloRanked",
       "20261211T054815.000Z:15000022:bounty:bounty:soloRanked",
-      "20261211T055033.000Z:15000022:bounty:bounty:soloRanked"
+      "20261211T055033.000Z:15000022:bounty:bounty:soloRanked",
+      "20261211T055507.000Z:15000082:bounty:bounty:soloRanked",
+      "20261211T055655.000Z:15000082:bounty:bounty:soloRanked",
+      "20261211T055846.000Z:15000082:bounty:bounty:soloRanked",
+      "20261211T060250.000Z:15000115:gemGrab:gemGrab:soloRanked",
+      "20261211T060434.000Z:15000115:gemGrab:gemGrab:soloRanked",
+      "20261211T060712.000Z:15000115:gemGrab:gemGrab:soloRanked",
+      "20261211T061216.000Z:15000005:bounty:bounty:soloRanked",
+      "20261211T061433.000Z:15000005:bounty:bounty:soloRanked",
+      "20261211T061651.000Z:15000005:bounty:bounty:soloRanked",
+      "20261211T062207.000Z:15000018:heist:heist:soloRanked",
+      "20261211T062444.000Z:15000018:heist:heist:soloRanked",
+      "20261211T062953.000Z:15000083:bounty:bounty:soloRanked",
+      "20261211T063204.000Z:15000083:bounty:bounty:soloRanked",
+      "20261211T063622.000Z:15000018:heist:heist:soloRanked",
+      "20261211T063830.000Z:15000018:heist:heist:soloRanked",
+      "20261211T064148.000Z:15000025:brawlBall:brawlBall:soloRanked",
+      "20261211T064456.000Z:15000025:brawlBall:brawlBall:soloRanked",
+      "20261211T065021.000Z:15000005:bounty:bounty:soloRanked",
+      "20261211T065229.000Z:15000005:bounty:bounty:soloRanked"
     ],
     "rankedGamesLog": [
       {
@@ -98695,6 +98695,82 @@
       {
         "date": "2026-12-11",
         "mode": "Heist"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Gem Grab"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Gem Grab"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Gem Grab"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Brawl Ball"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Brawl Ball"
       },
       {
         "date": "2026-12-11",

@@ -2099,7 +2099,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-11",
         "label": "Dec 11",
-        "wins": 8729
+        "wins": 8742
       }
     ],
     "winsHistory": [
@@ -4341,7 +4341,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-11",
         "label": "Dec 11",
-        "points": 6435
+        "points": 6808
       }
     ],
     "gamesHistory": [
@@ -5028,7 +5028,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-11",
         "label": "Dec 11",
-        "games": 786
+        "games": 805
       }
     ],
     "winsHistory": [
@@ -5715,7 +5715,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-11",
         "label": "Dec 11",
-        "wins": 440
+        "wins": 453
       }
     ],
     "lossesHistory": [
@@ -6402,23 +6402,28 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-11",
         "label": "Dec 11",
-        "losses": 344
+        "losses": 350
       }
     ],
     "modes": [
       {
         "mode": "Gem Grab",
-        "count": 159,
+        "count": 162,
         "image": null
       },
       {
         "mode": "Heist",
-        "count": 136,
+        "count": 140,
         "image": null
       },
       {
         "mode": "Brawl Ball",
-        "count": 135,
+        "count": 137,
+        "image": null
+      },
+      {
+        "mode": "Bounty",
+        "count": 125,
         "image": null
       },
       {
@@ -6430,18 +6435,18 @@ window.BRAWL_DATA = {
         "mode": "Hot Zone",
         "count": 117,
         "image": null
-      },
-      {
-        "mode": "Bounty",
-        "count": 115,
-        "image": null
       }
     ],
     "currentSeasonBrawlers": [
       {
         "name": "EDGAR",
-        "count": 10,
+        "count": 17,
         "image": "assets/brawlers/16000043.png"
+      },
+      {
+        "name": "MR. P",
+        "count": 12,
+        "image": "assets/brawlers/16000031.png"
       },
       {
         "name": "POCO",
@@ -6449,19 +6454,19 @@ window.BRAWL_DATA = {
         "image": "assets/brawlers/16000013.png"
       },
       {
-        "name": "MR. P",
-        "count": 8,
-        "image": "assets/brawlers/16000031.png"
+        "name": "HANK",
+        "count": 9,
+        "image": "assets/brawlers/16000069.png"
+      },
+      {
+        "name": "BROCK",
+        "count": 7,
+        "image": "assets/brawlers/16000003.png"
       },
       {
         "name": "COLETTE",
         "count": 7,
         "image": "assets/brawlers/16000039.png"
-      },
-      {
-        "name": "HANK",
-        "count": 7,
-        "image": "assets/brawlers/16000069.png"
       },
       {
         "name": "TICK",
@@ -6474,9 +6479,9 @@ window.BRAWL_DATA = {
         "image": "assets/brawlers/16000027.png"
       },
       {
-        "name": "BROCK",
-        "count": 4,
-        "image": "assets/brawlers/16000003.png"
+        "name": "BUZZ",
+        "count": 5,
+        "image": "assets/brawlers/16000049.png"
       },
       {
         "name": "ASH",
@@ -6487,11 +6492,6 @@ window.BRAWL_DATA = {
         "name": "BARLEY",
         "count": 2,
         "image": "assets/brawlers/16000006.png"
-      },
-      {
-        "name": "BUZZ",
-        "count": 2,
-        "image": "assets/brawlers/16000049.png"
       },
       {
         "name": "BYRON",
@@ -6531,6 +6531,11 @@ window.BRAWL_DATA = {
         "image": "assets/brawlers/16000014.png"
       },
       {
+        "name": "EDGAR",
+        "count": 61,
+        "image": "assets/brawlers/16000043.png"
+      },
+      {
         "name": "POCO",
         "count": 61,
         "image": "assets/brawlers/16000013.png"
@@ -6542,13 +6547,8 @@ window.BRAWL_DATA = {
       },
       {
         "name": "BROCK",
-        "count": 55,
+        "count": 58,
         "image": "assets/brawlers/16000003.png"
-      },
-      {
-        "name": "EDGAR",
-        "count": 54,
-        "image": "assets/brawlers/16000043.png"
       },
       {
         "name": "BELLE",
@@ -6567,7 +6567,7 @@ window.BRAWL_DATA = {
       },
       {
         "name": "MR. P",
-        "count": 25,
+        "count": 29,
         "image": "assets/brawlers/16000031.png"
       },
       {
@@ -6576,24 +6576,24 @@ window.BRAWL_DATA = {
         "image": "assets/brawlers/16000061.png"
       },
       {
+        "name": "BUZZ",
+        "count": 21,
+        "image": "assets/brawlers/16000049.png"
+      },
+      {
         "name": "GENE",
         "count": 19,
         "image": "assets/brawlers/16000021.png"
       },
       {
-        "name": "BUZZ",
-        "count": 18,
-        "image": "assets/brawlers/16000049.png"
+        "name": "HANK",
+        "count": 16,
+        "image": "assets/brawlers/16000069.png"
       },
       {
         "name": "KIT",
         "count": 15,
         "image": "assets/brawlers/16000076.png"
-      },
-      {
-        "name": "HANK",
-        "count": 14,
-        "image": "assets/brawlers/16000069.png"
       },
       {
         "name": "MANDY",
@@ -7815,6 +7815,82 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-11",
         "mode": "Heist"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Gem Grab"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Gem Grab"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Gem Grab"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Brawl Ball"
+      },
+      {
+        "date": "2026-12-11",
+        "mode": "Brawl Ball"
       },
       {
         "date": "2026-12-11",
