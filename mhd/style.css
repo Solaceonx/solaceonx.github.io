@@ -94,3 +94,99 @@ code{font:11px ui-monospace,SFMono-Regular,monospace;background:#eef1ea;padding:
 /* Home page (scripts/build_home.py) */
 .home-group{margin:34px 0 0}.home-group>h2{font:600 10px ui-monospace,SFMono-Regular,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;display:flex;gap:12px;align-items:center}.home-group>h2:after{content:'';flex:1;border-top:1px solid var(--line)}.home-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;align-items:start}.home-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:9px;overflow:hidden;color:inherit;min-width:0}.home-card:hover{border-color:var(--glm)}.home-card img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;object-position:center;background:#fff;border-bottom:1px solid var(--line)}.home-card .home-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px}.home-card h3{margin:0;font-size:15px;font-weight:620;letter-spacing:-.01em;display:flex;gap:10px;align-items:baseline}.home-card h3 span{font:10px ui-monospace,monospace;color:var(--muted)}.home-card p{margin:0;font-size:12px;line-height:1.6;color:var(--muted)}.home-card .home-meta{font:10px ui-monospace,monospace;color:#6c7a72;margin-top:4px}.home-news{list-style:none;padding:0;margin:0}.home-news li{display:grid;grid-template-columns:92px 1fr;gap:14px;padding:9px 0;border-bottom:1px solid #edf0e9;font-size:12px;color:var(--muted);line-height:1.6}.home-news li:last-child{border-bottom:0}.home-news time{font:11px ui-monospace,monospace;color:var(--ink)}.home-codes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px;margin:0}.home-codes dl{margin:0}.home-codes h4{font:600 9px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}.home-codes dl div{display:flex;justify-content:space-between;gap:10px;font-size:12px;padding:6px 0;border-bottom:1px solid #edf0e9}.home-codes dt{color:var(--ink)}.home-codes dd{margin:0;font:10px/1.8 ui-monospace,monospace;color:var(--muted);text-align:right}
 @media(max-width:650px){.home-codes{grid-template-columns:1fr}.home-news li{grid-template-columns:1fr;gap:2px}}
+
+/* Benchmark results and controls. */
+.decision-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 0 0 18px;
+}
+.decision-jumps a, .decision a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.decision h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+.decision table {
+  width: 100%;
+  min-width: 530px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+.decision thead th {
+  padding: 9px 12px;
+  background: #eef3ee;
+  font-weight: 600;
+}
+.decision td, .decision tbody th {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.decision tbody th {
+  font-weight: 600;
+}
+.decision tbody th span, .decision td span {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+.decision td strong {
+  font-weight: 600;
+}
+.decision details summary {
+  padding: 7px 0;
+  font-size: 14px;
+  color: var(--accent);
+  cursor: pointer;
+}
+.decision-muted {
+  color: var(--muted);
+}
+.decision-controls {
+  display: grid;
+  grid-template-columns: minmax(190px, 1.8fr) repeat(3, minmax(125px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+  max-width: 900px;
+}
+.decision-controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.decision-controls [hidden] {
+  display: none;
+}
+.decision-controls select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #aab9ac;
+  border-radius: 5px;
+  color: var(--ink);
+  background: #fff;
+}
+.decision .decision-context {
+  font-size: 14px;
+  margin: 8px 0;
+}
+.code-guide tbody th {
+  min-width: 150px;
+}
+.code-guide td {
+  width: 40%;
+}
+@media (max-width: 780px) {
+  .decision-controls { grid-template-columns: repeat(2, minmax(130px, 1fr)); }
+}
+@media (max-width: 370px) {
+  .decision-controls { grid-template-columns: 1fr; }
+}
