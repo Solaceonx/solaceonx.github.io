@@ -100350,106 +100350,106 @@
   {
     "date": "2026-12-17",
     "label": "Dec 17",
-    "fetchedAt": "2026-12-17T00:05:18.341Z",
+    "fetchedAt": "2026-12-17T05:52:47.645Z",
     "tag": "#QVCQGUC99",
     "name": "Solaceonx",
-    "trophies": 40206,
-    "highestTrophies": 40206,
-    "lifetimeWinsTotal": 8761,
-    "threeVsThreeVictories": 7530,
+    "trophies": 40526,
+    "highestTrophies": 40526,
+    "lifetimeWinsTotal": 8795,
+    "threeVsThreeVictories": 7564,
     "soloVictories": 227,
     "duoVictories": 1004,
     "rankedPoints": 6808,
-    "trophyGamesTotal": 609,
-    "trophyWinsTotal": 395,
-    "trophyLossesTotal": 209,
+    "trophyGamesTotal": 634,
+    "trophyWinsTotal": 411,
+    "trophyLossesTotal": 218,
     "rankedGamesTotal": 805,
     "rankedWinsTotal": 453,
     "rankedLossesTotal": 350,
     "trophyRecentGames": [
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "victory",
-        "battleTime": "20261217T000423.000Z"
+        "battleTime": "20261217T015713.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "victory",
-        "battleTime": "20261217T000237.000Z"
+        "battleTime": "20261217T015506.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
+        "result": "victory",
+        "battleTime": "20261217T015247.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "defeat",
-        "battleTime": "20261217T000002.000Z"
+        "battleTime": "20261217T015112.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "victory",
-        "battleTime": "20261216T235716.000Z"
+        "battleTime": "20261217T014952.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
+        "result": "victory",
+        "battleTime": "20261217T014736.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
+        "result": "victory",
+        "battleTime": "20261217T014505.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "defeat",
-        "battleTime": "20261216T235531.000Z"
+        "battleTime": "20261217T014305.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "defeat",
-        "battleTime": "20261216T235239.000Z"
+        "battleTime": "20261217T014010.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "victory",
-        "battleTime": "20261216T235030.000Z"
+        "battleTime": "20261217T013715.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "defeat",
-        "battleTime": "20261216T234810.000Z"
+        "battleTime": "20261217T013536.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "victory",
-        "battleTime": "20261216T234611.000Z"
-      },
-      {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
-        "result": "victory",
-        "battleTime": "20261216T234353.000Z"
-      },
-      {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
-        "result": "victory",
-        "battleTime": "20261216T234123.000Z"
-      },
-      {
-        "brawler": "NORI",
-        "image": "assets/brawlers/16000107.png",
-        "mode": "Hot Zone2v2",
-        "result": "defeat",
-        "battleTime": "20261216T233824.000Z"
+        "battleTime": "20261217T013420.000Z"
       }
     ],
     "trophyModeCounts": {
@@ -100465,7 +100465,7 @@
       "Basket Brawl": 30,
       "Duo Showdown": 55,
       "Trio Showdown": 18,
-      "Heist": 5,
+      "Heist": 30,
       "Mega Duo Showdown": 13,
       "Brawl Arena": 1,
       "Hot Zone2v2": 23
@@ -100479,7 +100479,7 @@
       "RUFFS": 2,
       "8-BIT": 3,
       "SURGE": 73,
-      "KAZE": 46,
+      "KAZE": 71,
       "BYRON": 14,
       "BO": 9,
       "MICO": 1,
@@ -101000,10 +101000,6 @@
       "RUBY": {
         "id": 16000113,
         "image": "assets/brawlers/16000113.png"
-      },
-      "REY": {
-        "id": 16000112,
-        "image": "assets/brawlers/16000112.png"
       }
     },
     "topBrawlers": [
@@ -101090,31 +101086,6 @@
     ],
     "trackingSchemaVersion": 2,
     "seenBattleKeys": [
-      "20260924T053838.000Z:15000115:gemGrab:gemGrab:soloRanked",
-      "20260924T054317.000Z:15000293:hotZone:hotZone:soloRanked",
-      "20260924T054439.000Z:15000293:hotZone:hotZone:soloRanked",
-      "20260924T054834.000Z:15000115:gemGrab:gemGrab:soloRanked",
-      "20260924T055013.000Z:15000115:gemGrab:gemGrab:soloRanked",
-      "20260924T055600.000Z:15000115:gemGrab:gemGrab:soloRanked",
-      "20260924T055802.000Z:15000115:gemGrab:gemGrab:soloRanked",
-      "20260924T060237.000Z:15000300:hotZone:hotZone:soloRanked",
-      "20260924T060523.000Z:15000300:hotZone:hotZone:soloRanked",
-      "20260924T060746.000Z:15000300:hotZone:hotZone:soloRanked",
-      "20260924T061154.000Z:15000118:brawlBall:brawlBall:ranked",
-      "20260925T230654.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T230805.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T231029.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T231136.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T231243.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T231636.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T231904.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T232021.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T232315.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T232437.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T232547.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T232718.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T232914.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T233045.000Z:15001270:brawlBall:brawlBall:ranked",
       "20260925T233212.000Z:15001270:brawlBall:brawlBall:ranked",
       "20260925T233400.000Z:15001270:brawlBall:brawlBall:ranked",
       "20260925T233503.000Z:15001270:brawlBall:brawlBall:ranked",
@@ -101689,7 +101660,32 @@
       "20261216T235716.000Z:15000893:hotZone2v2:hotZone:ranked",
       "20261217T000002.000Z:15000893:hotZone2v2:hotZone:ranked",
       "20261217T000237.000Z:15000893:hotZone2v2:hotZone:ranked",
-      "20261217T000423.000Z:15000893:hotZone2v2:hotZone:ranked"
+      "20261217T000423.000Z:15000893:hotZone2v2:hotZone:ranked",
+      "20261217T011018.000Z:15001386:heist:heist:ranked",
+      "20261217T011156.000Z:15001386:heist:heist:ranked",
+      "20261217T011407.000Z:15001386:heist:heist:ranked",
+      "20261217T011530.000Z:15001386:heist:heist:ranked",
+      "20261217T011649.000Z:15001386:heist:heist:ranked",
+      "20261217T011927.000Z:15001386:heist:heist:ranked",
+      "20261217T012112.000Z:15001386:heist:heist:ranked",
+      "20261217T012236.000Z:15001386:heist:heist:ranked",
+      "20261217T012431.000Z:15001386:heist:heist:ranked",
+      "20261217T012616.000Z:15001386:heist:heist:ranked",
+      "20261217T012757.000Z:15001386:heist:heist:ranked",
+      "20261217T012944.000Z:15001386:heist:heist:ranked",
+      "20261217T013243.000Z:15001386:heist:heist:ranked",
+      "20261217T013420.000Z:15001386:heist:heist:ranked",
+      "20261217T013536.000Z:15001386:heist:heist:ranked",
+      "20261217T013715.000Z:15001386:heist:heist:ranked",
+      "20261217T014010.000Z:15001386:heist:heist:ranked",
+      "20261217T014305.000Z:15001386:heist:heist:ranked",
+      "20261217T014505.000Z:15001386:heist:heist:ranked",
+      "20261217T014736.000Z:15001386:heist:heist:ranked",
+      "20261217T014952.000Z:15001386:heist:heist:ranked",
+      "20261217T015112.000Z:15001386:heist:heist:ranked",
+      "20261217T015247.000Z:15001386:heist:heist:ranked",
+      "20261217T015506.000Z:15001386:heist:heist:ranked",
+      "20261217T015713.000Z:15001386:heist:heist:ranked"
     ],
     "rankedGamesLog": [
       {

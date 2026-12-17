@@ -734,93 +734,93 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-17",
         "label": "Dec 17",
-        "trophies": 40206
+        "trophies": 40526
       }
     ],
     "recentGames": [
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "victory",
-        "battleTime": "20261217T000423.000Z"
+        "battleTime": "20261217T015713.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "victory",
-        "battleTime": "20261217T000237.000Z"
+        "battleTime": "20261217T015506.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
+        "result": "victory",
+        "battleTime": "20261217T015247.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "defeat",
-        "battleTime": "20261217T000002.000Z"
+        "battleTime": "20261217T015112.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "victory",
-        "battleTime": "20261216T235716.000Z"
+        "battleTime": "20261217T014952.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
+        "result": "victory",
+        "battleTime": "20261217T014736.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
+        "result": "victory",
+        "battleTime": "20261217T014505.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "defeat",
-        "battleTime": "20261216T235531.000Z"
+        "battleTime": "20261217T014305.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "defeat",
-        "battleTime": "20261216T235239.000Z"
+        "battleTime": "20261217T014010.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "victory",
-        "battleTime": "20261216T235030.000Z"
+        "battleTime": "20261217T013715.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "defeat",
-        "battleTime": "20261216T234810.000Z"
+        "battleTime": "20261217T013536.000Z"
       },
       {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Heist",
         "result": "victory",
-        "battleTime": "20261216T234611.000Z"
-      },
-      {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
-        "result": "victory",
-        "battleTime": "20261216T234353.000Z"
-      },
-      {
-        "brawler": "DRACO",
-        "image": "assets/brawlers/16000080.png",
-        "mode": "Hot Zone2v2",
-        "result": "victory",
-        "battleTime": "20261216T234123.000Z"
-      },
-      {
-        "brawler": "NORI",
-        "image": "assets/brawlers/16000107.png",
-        "mode": "Hot Zone2v2",
-        "result": "defeat",
-        "battleTime": "20261216T233824.000Z"
+        "battleTime": "20261217T013420.000Z"
       }
     ],
     "gamesHistory": [
@@ -1537,7 +1537,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-17",
         "label": "Dec 17",
-        "games": 609
+        "games": 634
       }
     ],
     "lifetimeWinsHistory": [
@@ -2274,7 +2274,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-17",
         "label": "Dec 17",
-        "wins": 8761
+        "wins": 8795
       }
     ],
     "winsHistory": [
@@ -2991,7 +2991,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-17",
         "label": "Dec 17",
-        "wins": 395
+        "wins": 411
       }
     ],
     "lossesHistory": [
@@ -3708,7 +3708,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-17",
         "label": "Dec 17",
-        "losses": 209
+        "losses": 218
       }
     ],
     "modes": [
@@ -3748,6 +3748,11 @@ window.BRAWL_DATA = {
         "image": null
       },
       {
+        "mode": "Heist",
+        "count": 30,
+        "image": null
+      },
+      {
         "mode": "Gem Grab",
         "count": 29,
         "image": null
@@ -3775,11 +3780,6 @@ window.BRAWL_DATA = {
       {
         "mode": "Air Hockey",
         "count": 11,
-        "image": null
-      },
-      {
-        "mode": "Heist",
-        "count": 5,
         "image": null
       },
       {
