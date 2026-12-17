@@ -730,9 +730,99 @@ window.BRAWL_DATA = {
         "date": "2026-12-16",
         "label": "Dec 16",
         "trophies": 40046
+      },
+      {
+        "date": "2026-12-17",
+        "label": "Dec 17",
+        "trophies": 40206
       }
     ],
-    "recentGames": [],
+    "recentGames": [
+      {
+        "brawler": "DRACO",
+        "image": "assets/brawlers/16000080.png",
+        "mode": "Hot Zone2v2",
+        "result": "victory",
+        "battleTime": "20261217T000423.000Z"
+      },
+      {
+        "brawler": "DRACO",
+        "image": "assets/brawlers/16000080.png",
+        "mode": "Hot Zone2v2",
+        "result": "victory",
+        "battleTime": "20261217T000237.000Z"
+      },
+      {
+        "brawler": "DRACO",
+        "image": "assets/brawlers/16000080.png",
+        "mode": "Hot Zone2v2",
+        "result": "defeat",
+        "battleTime": "20261217T000002.000Z"
+      },
+      {
+        "brawler": "DRACO",
+        "image": "assets/brawlers/16000080.png",
+        "mode": "Hot Zone2v2",
+        "result": "victory",
+        "battleTime": "20261216T235716.000Z"
+      },
+      {
+        "brawler": "DRACO",
+        "image": "assets/brawlers/16000080.png",
+        "mode": "Hot Zone2v2",
+        "result": "defeat",
+        "battleTime": "20261216T235531.000Z"
+      },
+      {
+        "brawler": "DRACO",
+        "image": "assets/brawlers/16000080.png",
+        "mode": "Hot Zone2v2",
+        "result": "defeat",
+        "battleTime": "20261216T235239.000Z"
+      },
+      {
+        "brawler": "DRACO",
+        "image": "assets/brawlers/16000080.png",
+        "mode": "Hot Zone2v2",
+        "result": "victory",
+        "battleTime": "20261216T235030.000Z"
+      },
+      {
+        "brawler": "DRACO",
+        "image": "assets/brawlers/16000080.png",
+        "mode": "Hot Zone2v2",
+        "result": "defeat",
+        "battleTime": "20261216T234810.000Z"
+      },
+      {
+        "brawler": "DRACO",
+        "image": "assets/brawlers/16000080.png",
+        "mode": "Hot Zone2v2",
+        "result": "victory",
+        "battleTime": "20261216T234611.000Z"
+      },
+      {
+        "brawler": "DRACO",
+        "image": "assets/brawlers/16000080.png",
+        "mode": "Hot Zone2v2",
+        "result": "victory",
+        "battleTime": "20261216T234353.000Z"
+      },
+      {
+        "brawler": "DRACO",
+        "image": "assets/brawlers/16000080.png",
+        "mode": "Hot Zone2v2",
+        "result": "victory",
+        "battleTime": "20261216T234123.000Z"
+      },
+      {
+        "brawler": "NORI",
+        "image": "assets/brawlers/16000107.png",
+        "mode": "Hot Zone2v2",
+        "result": "defeat",
+        "battleTime": "20261216T233824.000Z"
+      }
+    ],
     "gamesHistory": [
       {
         "date": "2026-06-30",
@@ -1443,6 +1533,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-16",
         "label": "Dec 16",
         "games": 584
+      },
+      {
+        "date": "2026-12-17",
+        "label": "Dec 17",
+        "games": 609
       }
     ],
     "lifetimeWinsHistory": [
@@ -2175,6 +2270,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-16",
         "label": "Dec 16",
         "wins": 8742
+      },
+      {
+        "date": "2026-12-17",
+        "label": "Dec 17",
+        "wins": 8761
       }
     ],
     "winsHistory": [
@@ -2887,6 +2987,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-16",
         "label": "Dec 16",
         "wins": 380
+      },
+      {
+        "date": "2026-12-17",
+        "label": "Dec 17",
+        "wins": 395
       }
     ],
     "lossesHistory": [
@@ -3599,6 +3704,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-16",
         "label": "Dec 16",
         "losses": 199
+      },
+      {
+        "date": "2026-12-17",
+        "label": "Dec 17",
+        "losses": 209
       }
     ],
     "modes": [
@@ -3643,6 +3753,11 @@ window.BRAWL_DATA = {
         "image": null
       },
       {
+        "mode": "Hot Zone2v2",
+        "count": 23,
+        "image": null
+      },
+      {
         "mode": "Trio Showdown",
         "count": 18,
         "image": null
@@ -3664,7 +3779,7 @@ window.BRAWL_DATA = {
       },
       {
         "mode": "Heist",
-        "count": 3,
+        "count": 5,
         "image": null
       },
       {
@@ -4492,6 +4607,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-16",
         "label": "Dec 16",
         "points": 6808
+      },
+      {
+        "date": "2026-12-17",
+        "label": "Dec 17",
+        "points": 6808
       }
     ],
     "gamesHistory": [
@@ -5203,6 +5323,11 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-16",
         "label": "Dec 16",
+        "games": 805
+      },
+      {
+        "date": "2026-12-17",
+        "label": "Dec 17",
         "games": 805
       }
     ],
@@ -5916,6 +6041,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-16",
         "label": "Dec 16",
         "wins": 453
+      },
+      {
+        "date": "2026-12-17",
+        "label": "Dec 17",
+        "wins": 453
       }
     ],
     "lossesHistory": [
@@ -6628,6 +6758,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-16",
         "label": "Dec 16",
         "losses": 350
+      },
+      {
+        "date": "2026-12-17",
+        "label": "Dec 17",
+        "losses": 350
       }
     ],
     "modes": [
@@ -6662,83 +6797,7 @@ window.BRAWL_DATA = {
         "image": null
       }
     ],
-    "currentSeasonBrawlers": [
-      {
-        "name": "EDGAR",
-        "count": 17,
-        "image": "assets/brawlers/16000043.png"
-      },
-      {
-        "name": "MR. P",
-        "count": 12,
-        "image": "assets/brawlers/16000031.png"
-      },
-      {
-        "name": "POCO",
-        "count": 10,
-        "image": "assets/brawlers/16000013.png"
-      },
-      {
-        "name": "HANK",
-        "count": 9,
-        "image": "assets/brawlers/16000069.png"
-      },
-      {
-        "name": "BROCK",
-        "count": 7,
-        "image": "assets/brawlers/16000003.png"
-      },
-      {
-        "name": "COLETTE",
-        "count": 7,
-        "image": "assets/brawlers/16000039.png"
-      },
-      {
-        "name": "TICK",
-        "count": 6,
-        "image": "assets/brawlers/16000022.png"
-      },
-      {
-        "name": "8-BIT",
-        "count": 5,
-        "image": "assets/brawlers/16000027.png"
-      },
-      {
-        "name": "BUZZ",
-        "count": 5,
-        "image": "assets/brawlers/16000049.png"
-      },
-      {
-        "name": "ASH",
-        "count": 3,
-        "image": "assets/brawlers/16000051.png"
-      },
-      {
-        "name": "BARLEY",
-        "count": 2,
-        "image": "assets/brawlers/16000006.png"
-      },
-      {
-        "name": "BYRON",
-        "count": 2,
-        "image": "assets/brawlers/16000042.png"
-      },
-      {
-        "name": "GENE",
-        "count": 2,
-        "image": "assets/brawlers/16000021.png"
-      },
-      {
-        "name": "BELLE",
-        "count": 1,
-        "image": "assets/brawlers/16000046.png"
-      },
-      {
-        "name": "MICO",
-        "count": 1,
-        "image": "assets/brawlers/16000075.png"
-      }
-    ],
+    "currentSeasonBrawlers": [],
     "allTimeBrawlers": [
       {
         "name": "BYRON",
@@ -6966,6 +7025,10 @@ window.BRAWL_DATA = {
       {
         "date": "2026-11-19",
         "label": "Nov 19"
+      },
+      {
+        "date": "2026-12-17",
+        "label": "Dec 17"
       }
     ],
     "rankedGamesLog": [
