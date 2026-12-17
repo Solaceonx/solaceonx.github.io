@@ -4611,7 +4611,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-17",
         "label": "Dec 17",
-        "points": 6808
+        "points": 0
       }
     ],
     "gamesHistory": [
