@@ -100350,22 +100350,22 @@
   {
     "date": "2026-12-17",
     "label": "Dec 17",
-    "fetchedAt": "2026-12-17T13:05:28.943Z",
+    "fetchedAt": "2026-12-17T23:38:29.176Z",
     "tag": "#QVCQGUC99",
     "name": "Solaceonx",
     "trophies": 40526,
     "highestTrophies": 40526,
-    "lifetimeWinsTotal": 8795,
-    "threeVsThreeVictories": 7564,
+    "lifetimeWinsTotal": 8799,
+    "threeVsThreeVictories": 7568,
     "soloVictories": 227,
     "duoVictories": 1004,
-    "rankedPoints": 0,
+    "rankedPoints": 5616,
     "trophyGamesTotal": 634,
     "trophyWinsTotal": 411,
     "trophyLossesTotal": 218,
-    "rankedGamesTotal": 805,
-    "rankedWinsTotal": 453,
-    "rankedLossesTotal": 350,
+    "rankedGamesTotal": 811,
+    "rankedWinsTotal": 457,
+    "rankedLossesTotal": 352,
     "trophyRecentGames": [
       {
         "brawler": "KAZE",
@@ -100509,16 +100509,20 @@
     },
     "rankedModeCounts": {
       "Knockout": 124,
-      "Heist": 140,
+      "Heist": 146,
       "Brawl Ball": 137,
       "Hot Zone": 117,
       "Bounty": 125,
       "Gem Grab": 162
     },
     "rankedSeasonStart": "2026-12-17",
-    "rankedCurrentBrawlerCounts": {},
+    "rankedCurrentBrawlerCounts": {
+      "8-BIT": 2,
+      "EDGAR": 2,
+      "MICO": 2
+    },
     "rankedAllTimeBrawlerCounts": {
-      "MICO": 36,
+      "MICO": 38,
       "BYRON": 85,
       "BARLEY": 7,
       "BELLE": 47,
@@ -100528,10 +100532,10 @@
       "POCO": 61,
       "KIT": 15,
       "JAE-YONG": 1,
-      "8-BIT": 67,
+      "8-BIT": 69,
       "MANDY": 13,
       "BUZZ": 21,
-      "EDGAR": 61,
+      "EDGAR": 63,
       "BO": 63,
       "COLETTE": 39,
       "BROCK": 58,
@@ -101086,12 +101090,6 @@
     ],
     "trackingSchemaVersion": 2,
     "seenBattleKeys": [
-      "20260925T233212.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T233400.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T233503.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T233619.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T233712.000Z:15001270:brawlBall:brawlBall:ranked",
-      "20260925T233937.000Z:15001270:brawlBall:brawlBall:ranked",
       "20260925T234308.000Z:15001300:megaBoss20P:lastStand",
       "20260925T234512.000Z:15001300:megaBoss20P:lastStand",
       "20260925T234705.000Z:15001300:megaBoss20P:lastStand",
@@ -101685,7 +101683,13 @@
       "20261217T015112.000Z:15001386:heist:heist:ranked",
       "20261217T015247.000Z:15001386:heist:heist:ranked",
       "20261217T015506.000Z:15001386:heist:heist:ranked",
-      "20261217T015713.000Z:15001386:heist:heist:ranked"
+      "20261217T015713.000Z:15001386:heist:heist:ranked",
+      "20261217T194637.000Z:15000053:heist:heist:soloRanked",
+      "20261217T194833.000Z:15000053:heist:heist:soloRanked",
+      "20261217T195235.000Z:15000019:heist:heist:soloRanked",
+      "20261217T195412.000Z:15000019:heist:heist:soloRanked",
+      "20261217T200629.000Z:15000018:heist:heist:soloRanked",
+      "20261217T200733.000Z:15000018:heist:heist:soloRanked"
     ],
     "rankedGamesLog": [
       {
@@ -102843,6 +102847,30 @@
       {
         "date": "2026-12-11",
         "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "Heist"
       }
     ]
   }

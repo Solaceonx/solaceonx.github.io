@@ -2274,7 +2274,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-17",
         "label": "Dec 17",
-        "wins": 8795
+        "wins": 8799
       }
     ],
     "winsHistory": [
@@ -4611,7 +4611,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-17",
         "label": "Dec 17",
-        "points": 0
+        "points": 5616
       }
     ],
     "gamesHistory": [
@@ -5328,7 +5328,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-17",
         "label": "Dec 17",
-        "games": 805
+        "games": 811
       }
     ],
     "winsHistory": [
@@ -6045,7 +6045,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-17",
         "label": "Dec 17",
-        "wins": 453
+        "wins": 457
       }
     ],
     "lossesHistory": [
@@ -6762,7 +6762,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-17",
         "label": "Dec 17",
-        "losses": 350
+        "losses": 352
       }
     ],
     "modes": [
@@ -6773,7 +6773,7 @@ window.BRAWL_DATA = {
       },
       {
         "mode": "Heist",
-        "count": 140,
+        "count": 146,
         "image": null
       },
       {
@@ -6797,7 +6797,23 @@ window.BRAWL_DATA = {
         "image": null
       }
     ],
-    "currentSeasonBrawlers": [],
+    "currentSeasonBrawlers": [
+      {
+        "name": "8-BIT",
+        "count": 2,
+        "image": "assets/brawlers/16000027.png"
+      },
+      {
+        "name": "EDGAR",
+        "count": 2,
+        "image": "assets/brawlers/16000043.png"
+      },
+      {
+        "name": "MICO",
+        "count": 2,
+        "image": "assets/brawlers/16000075.png"
+      }
+    ],
     "allTimeBrawlers": [
       {
         "name": "BYRON",
@@ -6806,7 +6822,7 @@ window.BRAWL_DATA = {
       },
       {
         "name": "8-BIT",
-        "count": 67,
+        "count": 69,
         "image": "assets/brawlers/16000027.png"
       },
       {
@@ -6816,7 +6832,7 @@ window.BRAWL_DATA = {
       },
       {
         "name": "EDGAR",
-        "count": 61,
+        "count": 63,
         "image": "assets/brawlers/16000043.png"
       },
       {
@@ -6846,7 +6862,7 @@ window.BRAWL_DATA = {
       },
       {
         "name": "MICO",
-        "count": 36,
+        "count": 38,
         "image": "assets/brawlers/16000075.png"
       },
       {
@@ -8187,6 +8203,30 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-11",
         "mode": "Bounty"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "Heist"
       }
     ]
   },
