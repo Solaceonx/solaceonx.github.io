@@ -739,93 +739,30 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-18",
         "label": "Dec 18",
-        "trophies": 40526
+        "trophies": 40518
       }
     ],
     "recentGames": [
       {
         "brawler": "KAZE",
         "image": "assets/brawlers/16000094.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261218T060940.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261218T060828.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
         "mode": "Heist",
         "result": "victory",
         "battleTime": "20261217T015713.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "victory",
-        "battleTime": "20261217T015506.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "victory",
-        "battleTime": "20261217T015247.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "defeat",
-        "battleTime": "20261217T015112.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "victory",
-        "battleTime": "20261217T014952.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "victory",
-        "battleTime": "20261217T014736.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "victory",
-        "battleTime": "20261217T014505.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "defeat",
-        "battleTime": "20261217T014305.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "defeat",
-        "battleTime": "20261217T014010.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "victory",
-        "battleTime": "20261217T013715.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "defeat",
-        "battleTime": "20261217T013536.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "victory",
-        "battleTime": "20261217T013420.000Z"
       }
     ],
     "gamesHistory": [
@@ -1547,7 +1484,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-18",
         "label": "Dec 18",
-        "games": 634
+        "games": 636
       }
     ],
     "lifetimeWinsHistory": [
@@ -2289,7 +2226,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-18",
         "label": "Dec 18",
-        "wins": 8800
+        "wins": 8804
       }
     ],
     "winsHistory": [
@@ -3733,13 +3670,13 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-18",
         "label": "Dec 18",
-        "losses": 218
+        "losses": 220
       }
     ],
     "modes": [
       {
         "mode": "Brawl Ball",
-        "count": 263,
+        "count": 265,
         "image": null
       },
       {
@@ -4641,7 +4578,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-18",
         "label": "Dec 18",
-        "points": 5530
+        "points": 5313
       }
     ],
     "gamesHistory": [
@@ -5363,7 +5300,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-18",
         "label": "Dec 18",
-        "games": 814
+        "games": 827
       }
     ],
     "winsHistory": [
@@ -6085,7 +6022,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-18",
         "label": "Dec 18",
-        "wins": 458
+        "wins": 462
       }
     ],
     "lossesHistory": [
@@ -6807,7 +6744,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-18",
         "label": "Dec 18",
-        "losses": 354
+        "losses": 363
       }
     ],
     "modes": [
@@ -6818,7 +6755,7 @@ window.BRAWL_DATA = {
       },
       {
         "mode": "Heist",
-        "count": 147,
+        "count": 149,
         "image": null
       },
       {
@@ -6828,7 +6765,7 @@ window.BRAWL_DATA = {
       },
       {
         "mode": "Knockout",
-        "count": 126,
+        "count": 132,
         "image": null
       },
       {
@@ -6838,15 +6775,30 @@ window.BRAWL_DATA = {
       },
       {
         "mode": "Hot Zone",
-        "count": 117,
+        "count": 122,
         "image": null
       }
     ],
     "currentSeasonBrawlers": [
       {
         "name": "EDGAR",
-        "count": 4,
+        "count": 7,
         "image": "assets/brawlers/16000043.png"
+      },
+      {
+        "name": "MICO",
+        "count": 5,
+        "image": "assets/brawlers/16000075.png"
+      },
+      {
+        "name": "MR. P",
+        "count": 3,
+        "image": "assets/brawlers/16000031.png"
+      },
+      {
+        "name": "TICK",
+        "count": 3,
+        "image": "assets/brawlers/16000022.png"
       },
       {
         "name": "8-BIT",
@@ -6854,14 +6806,9 @@ window.BRAWL_DATA = {
         "image": "assets/brawlers/16000027.png"
       },
       {
-        "name": "MICO",
+        "name": "HANK",
         "count": 2,
-        "image": "assets/brawlers/16000075.png"
-      },
-      {
-        "name": "MR. P",
-        "count": 1,
-        "image": "assets/brawlers/16000031.png"
+        "image": "assets/brawlers/16000069.png"
       }
     ],
     "allTimeBrawlers": [
@@ -6877,7 +6824,7 @@ window.BRAWL_DATA = {
       },
       {
         "name": "EDGAR",
-        "count": 65,
+        "count": 68,
         "image": "assets/brawlers/16000043.png"
       },
       {
@@ -6886,14 +6833,14 @@ window.BRAWL_DATA = {
         "image": "assets/brawlers/16000014.png"
       },
       {
+        "name": "TICK",
+        "count": 63,
+        "image": "assets/brawlers/16000022.png"
+      },
+      {
         "name": "POCO",
         "count": 61,
         "image": "assets/brawlers/16000013.png"
-      },
-      {
-        "name": "TICK",
-        "count": 60,
-        "image": "assets/brawlers/16000022.png"
       },
       {
         "name": "BROCK",
@@ -6906,18 +6853,18 @@ window.BRAWL_DATA = {
         "image": "assets/brawlers/16000046.png"
       },
       {
+        "name": "MICO",
+        "count": 41,
+        "image": "assets/brawlers/16000075.png"
+      },
+      {
         "name": "COLETTE",
         "count": 39,
         "image": "assets/brawlers/16000039.png"
       },
       {
-        "name": "MICO",
-        "count": 38,
-        "image": "assets/brawlers/16000075.png"
-      },
-      {
         "name": "MR. P",
-        "count": 30,
+        "count": 32,
         "image": "assets/brawlers/16000031.png"
       },
       {
@@ -6937,7 +6884,7 @@ window.BRAWL_DATA = {
       },
       {
         "name": "HANK",
-        "count": 16,
+        "count": 18,
         "image": "assets/brawlers/16000069.png"
       },
       {
@@ -8289,6 +8236,58 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-18",
         "mode": "Heist"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Hot Zone"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Hot Zone"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Knockout"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Knockout"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Knockout"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Hot Zone"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Hot Zone"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Hot Zone"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Knockout"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Knockout"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Knockout"
       }
     ]
   },
