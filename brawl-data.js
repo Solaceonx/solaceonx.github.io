@@ -735,6 +735,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-17",
         "label": "Dec 17",
         "trophies": 40526
+      },
+      {
+        "date": "2026-12-18",
+        "label": "Dec 18",
+        "trophies": 40526
       }
     ],
     "recentGames": [
@@ -1538,6 +1543,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-17",
         "label": "Dec 17",
         "games": 634
+      },
+      {
+        "date": "2026-12-18",
+        "label": "Dec 18",
+        "games": 634
       }
     ],
     "lifetimeWinsHistory": [
@@ -2275,6 +2285,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-17",
         "label": "Dec 17",
         "wins": 8799
+      },
+      {
+        "date": "2026-12-18",
+        "label": "Dec 18",
+        "wins": 8800
       }
     ],
     "winsHistory": [
@@ -2992,6 +3007,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-17",
         "label": "Dec 17",
         "wins": 411
+      },
+      {
+        "date": "2026-12-18",
+        "label": "Dec 18",
+        "wins": 411
       }
     ],
     "lossesHistory": [
@@ -3708,6 +3728,11 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-17",
         "label": "Dec 17",
+        "losses": 218
+      },
+      {
+        "date": "2026-12-18",
+        "label": "Dec 18",
         "losses": 218
       }
     ],
@@ -4612,6 +4637,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-17",
         "label": "Dec 17",
         "points": 5616
+      },
+      {
+        "date": "2026-12-18",
+        "label": "Dec 18",
+        "points": 5530
       }
     ],
     "gamesHistory": [
@@ -5329,6 +5359,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-17",
         "label": "Dec 17",
         "games": 811
+      },
+      {
+        "date": "2026-12-18",
+        "label": "Dec 18",
+        "games": 814
       }
     ],
     "winsHistory": [
@@ -6046,6 +6081,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-17",
         "label": "Dec 17",
         "wins": 457
+      },
+      {
+        "date": "2026-12-18",
+        "label": "Dec 18",
+        "wins": 458
       }
     ],
     "lossesHistory": [
@@ -6763,6 +6803,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-17",
         "label": "Dec 17",
         "losses": 352
+      },
+      {
+        "date": "2026-12-18",
+        "label": "Dec 18",
+        "losses": 354
       }
     ],
     "modes": [
@@ -6773,7 +6818,7 @@ window.BRAWL_DATA = {
       },
       {
         "mode": "Heist",
-        "count": 146,
+        "count": 147,
         "image": null
       },
       {
@@ -6782,13 +6827,13 @@ window.BRAWL_DATA = {
         "image": null
       },
       {
-        "mode": "Bounty",
-        "count": 125,
+        "mode": "Knockout",
+        "count": 126,
         "image": null
       },
       {
-        "mode": "Knockout",
-        "count": 124,
+        "mode": "Bounty",
+        "count": 125,
         "image": null
       },
       {
@@ -6799,19 +6844,24 @@ window.BRAWL_DATA = {
     ],
     "currentSeasonBrawlers": [
       {
+        "name": "EDGAR",
+        "count": 4,
+        "image": "assets/brawlers/16000043.png"
+      },
+      {
         "name": "8-BIT",
         "count": 2,
         "image": "assets/brawlers/16000027.png"
       },
       {
-        "name": "EDGAR",
-        "count": 2,
-        "image": "assets/brawlers/16000043.png"
-      },
-      {
         "name": "MICO",
         "count": 2,
         "image": "assets/brawlers/16000075.png"
+      },
+      {
+        "name": "MR. P",
+        "count": 1,
+        "image": "assets/brawlers/16000031.png"
       }
     ],
     "allTimeBrawlers": [
@@ -6826,14 +6876,14 @@ window.BRAWL_DATA = {
         "image": "assets/brawlers/16000027.png"
       },
       {
+        "name": "EDGAR",
+        "count": 65,
+        "image": "assets/brawlers/16000043.png"
+      },
+      {
         "name": "BO",
         "count": 63,
         "image": "assets/brawlers/16000014.png"
-      },
-      {
-        "name": "EDGAR",
-        "count": 63,
-        "image": "assets/brawlers/16000043.png"
       },
       {
         "name": "POCO",
@@ -6867,7 +6917,7 @@ window.BRAWL_DATA = {
       },
       {
         "name": "MR. P",
-        "count": 29,
+        "count": 30,
         "image": "assets/brawlers/16000031.png"
       },
       {
@@ -8226,6 +8276,18 @@ window.BRAWL_DATA = {
       },
       {
         "date": "2026-12-17",
+        "mode": "Heist"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Knockout"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "Knockout"
+      },
+      {
+        "date": "2026-12-18",
         "mode": "Heist"
       }
     ]
