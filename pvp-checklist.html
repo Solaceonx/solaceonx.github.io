@@ -89,7 +89,11 @@ function ink(t){return ['dark','dragon','ghost'].includes(t)?'#f9fdff':'#000'}
 function speciesRow(x){
  const types=typing[x.n].filter(t=>palette[t]);
  const badges=types.map(t=>'<span style="background:linear-gradient('+palette[t][0]+' 30%,'+palette[t][1]+' 99%);color:'+ink(t)+'">'+t+'</span>').join('');
- const attacks=(x.attacks||[]).map(([name,type])=>'<span style="--move:'+palette[type][0]+'">'+name+'</span>').join('');
+ const attacks=(x.attacks||[]).map(([name,type])=>{
+  const label=escapeText(name);
+  const marked=isSpecialMove(name,searchSpecies[x.n]?.[3])?'<strong title="Special move">'+label+'*</strong>':label;
+  return '<span style="--move:'+palette[type][0]+'">'+marked+'</span>';
+ }).join('');
  return '<div class="species"><img alt="" loading="lazy" src="data:image/png;base64,'+images[art[x.n]]+'"><div><b>'+(compare&&tab!==3?'#'+x.r+' · ':'')+escapeText(x.n)+'</b><div class="types">'+badges+'</div>'+(attacks?'<div class="attacks">'+attacks+'</div>':'')+'</div></div>';
 }
 const $=id=>document.getElementById(id);
@@ -182,6 +186,9 @@ function numericMatch(value, range){
  const [low,high]=range.split('-');
  return (!low||value>=Number(low))&&(!high||value<=Number(high));
 }
+function isSpecialMove(name,special){
+ return name==='Return'||name==='Frustration'||(special?.includes(name.toLowerCase())??false);
+}
 function matchPokemonTerm(term,row,source){
  const [dex,flags,family,special]=searchSpecies[row.n]||[];
  const name=row.n.toLowerCase(), nickname=source.toLowerCase();
@@ -194,7 +201,7 @@ function matchPokemonTerm(term,row,source){
   const [,slot,move]=/^@([123]?)(.*)$/.exec(term);
   if(!row.attacks||move==='weather')return null;
   const moves=slot?row.attacks.slice(Number(slot)-1,Number(slot)):row.attacks;
-  if(move==='special')return special?moves.some(([name])=>name==='Return'||name==='Frustration'||special.includes(name.toLowerCase())):null;
+  if(move==='special')return special?moves.some(([name])=>isSpecialMove(name,special)):null;
   return moves.some(([name,type])=>name.toLowerCase().startsWith(move)||type===move);
  }
  if(term.startsWith('#')||inventoryTerms.test(term))return null;
