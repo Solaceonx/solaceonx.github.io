@@ -21,6 +21,7 @@ button{border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor
 .who{font:800 clamp(38px,5.4vw,66px)/1 "Saira Condensed",sans-serif;overflow-wrap:break-word}
 .big{font-size:clamp(84px,12vw,150px);color:var(--hot)}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;margin-top:18px}.facts b{display:block;font:800 30px/1.1 "Saira Condensed",sans-serif}.facts span{font-size:14px}
+#parts{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px;font-size:17px}#parts:empty{display:none}#parts b{font:800 28px/1 "Saira Condensed",sans-serif}
 .warn{background:#fff;color:#14201a;padding:8px 12px;border-radius:6px;margin-top:14px;font-size:15px}
 svg{display:block;width:100%;max-width:600px;margin:auto;height:auto}svg text{font-family:Saira,sans-serif;fill:#fff}
 .key{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:center;font-size:15px}.key i{display:inline-block;width:22px;height:0;border-top:4px solid var(--hot);vertical-align:middle;margin-right:7px}.key .b i{border-top:3px dashed #fff}
@@ -43,14 +44,14 @@ td button{border:0;background:none;padding:0;min-height:40px;text-align:left;col
 
 .site{background:#0e3a26;color:#fff;font:600 15px Saira,system-ui,sans-serif}.site div{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:0 22px;padding:0 max(5vw,16px);box-sizing:content-box}
 .site a{color:#fff;text-decoration:none;min-height:44px;display:flex;align-items:center;border-bottom:3px solid transparent;border-top:3px solid transparent}.site a:hover{border-bottom-color:rgb(255 255 255/.5)}.site a[aria-current]{border-bottom-color:#ff8a3c}
-</style></head><body><nav class="site" aria-label="Studies"><div><a href="./">Overview</a><a href="wr-profiles.html">WR profiles</a><a href="wr-success.html">WR success</a><a href="rb-profiles.html">RB profiles</a><a href="dt-profiles.html" aria-current=page>DT profiles</a><a href="pay.html">Pay</a></div></nav>
+</style></head><body><nav class="site" aria-label="Studies"><div><a href="./">Overview</a><a href="wr-profiles.html">WR profiles</a><a href="wr-success.html">WR success</a><a href="rb-profiles.html">RB profiles</a><a href="te-profiles.html">TE profiles</a><a href="dt-profiles.html" aria-current=page>DT profiles</a><a href="pay.html">Pay</a></div></nav>
 <section id="hero" class="band"><div class="in">
 <h1>DT player profiles</h1>
 <p>Six skills for the 42 defensive tackles in the Big Data Bowl group with NFL regular-season snaps, 2023–2025.</p>
 <div class="row" id="sets" role="group" aria-label="Seasons"></div>
 <div class="pick"><label for="a">Player<select id="a"></select></label><label for="b">Compare with<select id="b"></select></label><button id="prev">Previous</button><button id="next">Next</button></div>
-<div class="top"><div><div class="who" id="name"></div><div id="meta"></div><div class="big" id="score"></div><div id="range"></div><div id="warn" class="warn" hidden></div><div class="facts" id="facts"></div></div>
-<div><svg id="hex" viewBox="0 0 600 500" role="img" aria-labelledby="hexlabel"></svg><div class="key" id="hexlabel"></div></div></div>
+<div class="top"><div><div class="who" id="name"></div><div id="meta"></div><div class="big" id="score"></div><div id="range"></div><div id="parts"></div><div id="warn" class="warn" hidden></div><div class="facts" id="facts"></div></div>
+<div><svg id="hex" viewBox="-48 0 696 514" role="img" aria-labelledby="hexlabel"></svg><div class="key" id="hexlabel"></div></div></div>
 </div></section>
 <section class="band"><div class="in"><h2>Skill by skill</h2><p class="mute"><span id="scale"></span> The faded band shows one standard error. Skills with few chances are pulled toward 100.</p><div id="skills"></div></div></section>
 <section id="mix" class="band"><div class="in two"><div><h2>Set the weights</h2><p class="small">Move a slider and every rating recalculates. Weights always scale to 100%.</p><div class="row" id="presets"></div><div id="weights"></div><p class="small mute">Pick the role you want to judge. Only 14 season pairs exist, too few to fit weights.</p></div>
@@ -73,8 +74,10 @@ $('a').innerHTML=names;$('b').innerHTML='<option value="0">Nobody</option>'+name
 $('sets').innerHTML=Object.keys(D.sets).length>1?D.order.map(s=>`<button aria-pressed="${s==k}">${esc(s)}</button>`).join(''):''}
 const r=z=>100+15*z,clamp=v=>Math.max(60,Math.min(145,v));
 function rate(){const t=w.reduce((x,y)=>x+y,0)||1,u=w.map(v=>v/t);for(const p of P){p.s=K.reduce((x,k,i)=>x+u[i]*p.z[k],0);p.e=Math.sqrt(K.reduce((x,k,i)=>x+(u[i]*p.error[k])**2,0))}
-const q=P.filter(p=>p.enough),m=q.reduce((x,p)=>x+p.s,0)/q.length,sd=Math.sqrt(q.reduce((x,p)=>x+(p.s-m)**2,0)/q.length)||1;for(const p of P){p.r=100+15*(p.s-m)/sd;p.se=15*p.e/sd}q.sort((x,y)=>y.r-x.r).forEach((p,i)=>p.k=i+1);return u}
-const pt=(i,v)=>{const g=Math.PI*(i/3-.5),d=(clamp(v)-60)/85*182;return[300+d*Math.cos(g),250+d*Math.sin(g)]};
+const q=P.filter(p=>p.enough),m=q.reduce((x,p)=>x+p.s,0)/q.length,sd=Math.sqrt(q.reduce((x,p)=>x+(p.s-m)**2,0)/q.length)||1;for(const p of P){p.r=100+15*(p.s-m)/sd;p.se=15*p.e/sd}
+for(const g in D.groups||{}){const I=D.groups[g].map(k=>K.indexOf(k)),z=I.reduce((x,i)=>x+u[i],0),v=I.map(i=>z?u[i]/z:1/I.length),f=p=>I.reduce((x,i,j)=>x+v[j]*p.z[K[i]],0),l=q.map(f),c=l.reduce((x,y)=>x+y,0)/l.length,e=Math.sqrt(l.reduce((x,y)=>x+(y-c)**2,0)/l.length)||1;for(const p of P)(p.g=p.g||{})[g]=100+15*(f(p)-c)/e}
+q.sort((x,y)=>y.r-x.r).forEach((p,i)=>p.k=i+1);return u}
+const pt=(i,v)=>{const g=Math.PI*(2*i/K.length-.5),d=(clamp(v)-60)/85*182;return[300+d*Math.cos(g),250+d*Math.sin(g)]};
 const poly=f=>K.map((k,i)=>pt(i,f(k)).map(v=>v.toFixed(1)).join()).join(' ');
 function hex(p,o){let h='';for(const v of[80,120,140])h+=`<polygon points="${poly(()=>v)}" fill="none" stroke="#fff" stroke-opacity=".28"/>`;
 K.forEach((k,i)=>{const e=pt(i,145);h+=`<line x1="300" y1="250" x2="${e[0]}" y2="${e[1]}" stroke="#fff" stroke-opacity=".28"/>`});
@@ -82,12 +85,12 @@ h+=`<polygon points="${poly(()=>100)}" fill="none" stroke="#fff" stroke-width="2
 if(o)h+=`<polygon points="${poly(k=>r(o.z[k]))}" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-width="3" stroke-dasharray="10 6"/>`;
 h+=`<polygon points="${poly(k=>r(p.z[k]))}" fill="#ff8a3c" fill-opacity=".35" stroke="#ff8a3c" stroke-width="4" stroke-linejoin="round"/>`;
 K.forEach((k,i)=>{const c=pt(i,r(p.z[k]));h+=`<circle cx="${c[0]}" cy="${c[1]}" r="6" fill="#ff8a3c" stroke="#17573a" stroke-width="2"><title>${N[k]}: ${r(p.z[k]).toFixed(0)}</title></circle>`;
-const g=Math.PI*(i/3-.5),x=300+202*Math.cos(g),y=250+212*Math.sin(g),t=i%3==0?'middle':i<3?'start':'end',yy=i==0?y-10:i==3?y+12:y-4;
+const g=Math.PI*(2*i/K.length-.5),c0=Math.cos(g),s0=Math.sin(g),x=300+202*c0,y=250+212*s0,t=Math.abs(c0)<.01?'middle':c0>0?'start':'end',yy=s0<-.99?y-10:s0>.99?y+12:y-4;
 h+=`<text x="${x}" y="${yy}" text-anchor="${t}" font-size="17">${S[k]||N[k]}</text><text x="${x}" y="${yy+23}" text-anchor="${t}" font-size="23" font-weight="600">${r(p.z[k]).toFixed(0)}${o?` / ${r(o.z[k]).toFixed(0)}`:''}</text>`});
-$('hex').innerHTML=h;$('hexlabel').innerHTML=`<span><i></i>${esc(p.name)}</span>`+(o?`<span class="b"><i></i>${esc(o.name)}</span>`:'')+'<span>Dotted hexagon: average, 100</span>'}
+$('hex').innerHTML=h;$('hexlabel').innerHTML=`<span><i></i>${esc(p.name)}</span>`+(o?`<span class="b"><i></i>${esc(o.name)}</span>`:'')+'<span>Dotted line: average, 100</span>'}
 function show(){const u=rate(),p=by[a],o=by[b];$('a').value=a;$('b').value=b;
 $('name').textContent=p.name;$('meta').textContent=p.meta;
-$('score').textContent=p.r.toFixed(0);$('range').textContent=`Give or take ${p.se.toFixed(0)} points`+(p.enough?` · ranked ${p.k} of ${P.filter(x=>x.enough).length}`:' · not ranked')+(o?` · ${o.name} is ${o.r.toFixed(0)}`:'');
+$('score').textContent=p.r.toFixed(0);$('range').textContent=`Give or take ${p.se.toFixed(0)} points`+(p.enough?` · ranked ${p.k} of ${P.filter(x=>x.enough).length}`:' · not ranked')+(o?` · ${o.name} is ${o.r.toFixed(0)}`:'');$('parts').innerHTML=Object.keys(D.groups||{}).map(g=>`<span><b>${p.g[g].toFixed(0)}</b> ${g}</span>`).join('');
 $('warn').hidden=p.enough;$('warn').textContent=`${p.small} This rating says little about the player yet.`;
 $('facts').innerHTML=p.facts.map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
 hex(p,o);
