@@ -107240,23 +107240,30 @@
   {
     "date": "2026-12-27",
     "label": "Dec 27",
-    "fetchedAt": "2026-12-27T05:45:38.387Z",
+    "fetchedAt": "2026-12-27T23:55:26.743Z",
     "tag": "#QVCQGUC99",
     "name": "Solaceonx",
-    "trophies": 40518,
-    "highestTrophies": 40526,
-    "lifetimeWinsTotal": 8804,
-    "threeVsThreeVictories": 7573,
+    "trophies": 40528,
+    "highestTrophies": 40528,
+    "lifetimeWinsTotal": 8805,
+    "threeVsThreeVictories": 7574,
     "soloVictories": 227,
     "duoVictories": 1004,
     "rankedPoints": 5313,
-    "trophyGamesTotal": 636,
-    "trophyWinsTotal": 411,
+    "trophyGamesTotal": 637,
+    "trophyWinsTotal": 412,
     "trophyLossesTotal": 220,
     "rankedGamesTotal": 827,
     "rankedWinsTotal": 462,
     "rankedLossesTotal": 363,
     "trophyRecentGames": [
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261227T191332.000Z"
+      },
       {
         "brawler": "KAZE",
         "image": "assets/brawlers/16000094.png",
@@ -107270,18 +107277,11 @@
         "mode": "Brawl Ball",
         "result": "defeat",
         "battleTime": "20261218T060828.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "victory",
-        "battleTime": "20261217T015713.000Z"
       }
     ],
     "trophyModeCounts": {
       "Knockout": 35,
-      "Brawl Ball": 265,
+      "Brawl Ball": 266,
       "Hot Zone": 38,
       "Knockout5V5": 3,
       "Air Hockey": 11,
@@ -107306,7 +107306,7 @@
       "RUFFS": 2,
       "8-BIT": 3,
       "SURGE": 73,
-      "KAZE": 73,
+      "KAZE": 74,
       "BYRON": 14,
       "BO": 9,
       "MICO": 1,
@@ -107920,7 +107920,6 @@
     ],
     "trackingSchemaVersion": 2,
     "seenBattleKeys": [
-      "20260929T214106.000Z:15000072:heist:heist:soloRanked",
       "20260929T214234.000Z:15000072:heist:heist:soloRanked",
       "20260929T214400.000Z:15000072:heist:heist:soloRanked",
       "20260929T214847.000Z:15000011:gemGrab:gemGrab:soloRanked",
@@ -108519,7 +108518,8 @@
       "20261218T060133.000Z:15000440:knockout:knockout:soloRanked",
       "20261218T060417.000Z:15000440:knockout:knockout:soloRanked",
       "20261218T060828.000Z:15000026:brawlBall:brawlBall:ranked",
-      "20261218T060940.000Z:15000026:brawlBall:brawlBall:ranked"
+      "20261218T060940.000Z:15000026:brawlBall:brawlBall:ranked",
+      "20261227T191332.000Z:15000024:brawlBall:brawlBall:ranked"
     ],
     "rankedGamesLog": [
       {

@@ -784,10 +784,17 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-27",
         "label": "Dec 27",
-        "trophies": 40518
+        "trophies": 40528
       }
     ],
     "recentGames": [
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261227T191332.000Z"
+      },
       {
         "brawler": "KAZE",
         "image": "assets/brawlers/16000094.png",
@@ -801,13 +808,6 @@ window.BRAWL_DATA = {
         "mode": "Brawl Ball",
         "result": "defeat",
         "battleTime": "20261218T060828.000Z"
-      },
-      {
-        "brawler": "KAZE",
-        "image": "assets/brawlers/16000094.png",
-        "mode": "Heist",
-        "result": "victory",
-        "battleTime": "20261217T015713.000Z"
       }
     ],
     "gamesHistory": [
@@ -1574,7 +1574,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-27",
         "label": "Dec 27",
-        "games": 636
+        "games": 637
       }
     ],
     "lifetimeWinsHistory": [
@@ -2361,7 +2361,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-27",
         "label": "Dec 27",
-        "wins": 8804
+        "wins": 8805
       }
     ],
     "winsHistory": [
@@ -3128,7 +3128,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-27",
         "label": "Dec 27",
-        "wins": 411
+        "wins": 412
       }
     ],
     "lossesHistory": [
@@ -3901,7 +3901,7 @@ window.BRAWL_DATA = {
     "modes": [
       {
         "mode": "Brawl Ball",
-        "count": 265,
+        "count": 266,
         "image": null
       },
       {
