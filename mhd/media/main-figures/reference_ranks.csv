@@ -2,7 +2,7 @@ setup,label,eligible,paired_hits,common_hits,common_score,own512_hits,own512_sco
 glm,GLM LLF,False,7,7,,16,,,,,
 glm_fix_hll16,GLM f16/HLL fixed,True,14,14,20.547091679895665,16,11.433601973280172,14,14,,
 glm_fix_hlld,GLM HLLD fixed,True,15,15,5.409481144895571,15,6.8197526803886905,6,9,3,5
-ct_fix,"CT prototype, fixed",True,13,14,93.79806154340304,15,50.922837401523054,21,20,9,8
+ct_fix,CT prototype,True,13,14,93.79806154340304,15,50.922837401523054,21,20,9,8
 athenak_matched,AthenaK PLM/HLLE,True,16,16,29.058986147735382,16,16.960931883221814,18,16,,
 athenak_best,AthenaK PPM/HLLD,True,14,14,6.314979937861264,14,5.868617425261441,9,6,4,3
 athenakf32_matched,AthenaK PLM/HLLE fp32,False,5,5,,15,,,,,
@@ -37,4 +37,4 @@ arepo_moving,AREPO moving mesh,True,14,14,6355.126979280985,14,6188.718969590605
 arepo_static,AREPO static mesh,True,13,14,5544.060596364224,13,3623.8051098575897,26,26,11,11
 gizmo_mfm,GIZMO MFM,False,5,6,,11,,,,,
 phantom_sph,Phantom SPMHD,False,1,1,,7,,,,,
-mhdale_ale,MHD-ALE,False,4,4,,8,,,,,
+mhdale_ale,MHD-ALE,False,2,2,,5,,,,,
