@@ -790,6 +790,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-28",
         "label": "Dec 28",
         "trophies": 40528
+      },
+      {
+        "date": "2026-12-29",
+        "label": "Dec 29",
+        "trophies": 40528
       }
     ],
     "recentGames": [
@@ -1585,6 +1590,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-28",
         "label": "Dec 28",
         "games": 637
+      },
+      {
+        "date": "2026-12-29",
+        "label": "Dec 29",
+        "games": 637
       }
     ],
     "lifetimeWinsHistory": [
@@ -2377,6 +2387,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-28",
         "label": "Dec 28",
         "wins": 8805
+      },
+      {
+        "date": "2026-12-29",
+        "label": "Dec 29",
+        "wins": 8805
       }
     ],
     "winsHistory": [
@@ -3149,6 +3164,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-28",
         "label": "Dec 28",
         "wins": 412
+      },
+      {
+        "date": "2026-12-29",
+        "label": "Dec 29",
+        "wins": 412
       }
     ],
     "lossesHistory": [
@@ -3920,6 +3940,11 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-28",
         "label": "Dec 28",
+        "losses": 220
+      },
+      {
+        "date": "2026-12-29",
+        "label": "Dec 29",
         "losses": 220
       }
     ],
@@ -4879,6 +4904,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-28",
         "label": "Dec 28",
         "points": 5313
+      },
+      {
+        "date": "2026-12-29",
+        "label": "Dec 29",
+        "points": 5313
       }
     ],
     "gamesHistory": [
@@ -5650,6 +5680,11 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-28",
         "label": "Dec 28",
+        "games": 827
+      },
+      {
+        "date": "2026-12-29",
+        "label": "Dec 29",
         "games": 827
       }
     ],
@@ -6423,6 +6458,11 @@ window.BRAWL_DATA = {
         "date": "2026-12-28",
         "label": "Dec 28",
         "wins": 462
+      },
+      {
+        "date": "2026-12-29",
+        "label": "Dec 29",
+        "wins": 462
       }
     ],
     "lossesHistory": [
@@ -7194,6 +7234,11 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-28",
         "label": "Dec 28",
+        "losses": 363
+      },
+      {
+        "date": "2026-12-29",
+        "label": "Dec 29",
         "losses": 363
       }
     ],
