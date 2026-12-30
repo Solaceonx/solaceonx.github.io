@@ -799,30 +799,93 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-30",
         "label": "Dec 30",
-        "trophies": 40528
+        "trophies": 40601
       }
     ],
     "recentGames": [
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261230T073719.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T073539.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T073247.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T072958.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261230T072752.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T072559.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T072237.000Z"
+      },
       {
         "brawler": "KAZE",
         "image": "assets/brawlers/16000094.png",
         "mode": "Brawl Ball",
         "result": "victory",
-        "battleTime": "20261227T191332.000Z"
+        "battleTime": "20261230T071853.000Z"
       },
       {
         "brawler": "KAZE",
         "image": "assets/brawlers/16000094.png",
         "mode": "Brawl Ball",
         "result": "defeat",
-        "battleTime": "20261218T060940.000Z"
+        "battleTime": "20261230T071759.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T071541.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T071335.000Z"
       },
       {
         "brawler": "KAZE",
         "image": "assets/brawlers/16000094.png",
         "mode": "Brawl Ball",
         "result": "defeat",
-        "battleTime": "20261218T060828.000Z"
+        "battleTime": "20261230T071205.000Z"
       }
     ],
     "gamesHistory": [
@@ -1604,7 +1667,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-30",
         "label": "Dec 30",
-        "games": 637
+        "games": 650
       }
     ],
     "lifetimeWinsHistory": [
@@ -2406,7 +2469,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-30",
         "label": "Dec 30",
-        "wins": 8805
+        "wins": 8813
       }
     ],
     "winsHistory": [
@@ -3188,7 +3251,7 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-30",
         "label": "Dec 30",
-        "wins": 412
+        "wins": 420
       }
     ],
     "lossesHistory": [
@@ -3970,13 +4033,13 @@ window.BRAWL_DATA = {
       {
         "date": "2026-12-30",
         "label": "Dec 30",
-        "losses": 220
+        "losses": 225
       }
     ],
     "modes": [
       {
         "mode": "Brawl Ball",
-        "count": 266,
+        "count": 279,
         "image": null
       },
       {

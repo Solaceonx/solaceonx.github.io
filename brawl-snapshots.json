@@ -109289,48 +109289,111 @@
   {
     "date": "2026-12-30",
     "label": "Dec 30",
-    "fetchedAt": "2026-12-30T02:41:57.562Z",
+    "fetchedAt": "2026-12-30T11:53:34.407Z",
     "tag": "#QVCQGUC99",
     "name": "Solaceonx",
-    "trophies": 40528,
-    "highestTrophies": 40528,
-    "lifetimeWinsTotal": 8805,
-    "threeVsThreeVictories": 7574,
+    "trophies": 40601,
+    "highestTrophies": 40603,
+    "lifetimeWinsTotal": 8813,
+    "threeVsThreeVictories": 7582,
     "soloVictories": 227,
     "duoVictories": 1004,
     "rankedPoints": 5313,
-    "trophyGamesTotal": 637,
-    "trophyWinsTotal": 412,
-    "trophyLossesTotal": 220,
+    "trophyGamesTotal": 650,
+    "trophyWinsTotal": 420,
+    "trophyLossesTotal": 225,
     "rankedGamesTotal": 827,
     "rankedWinsTotal": 462,
     "rankedLossesTotal": 363,
     "trophyRecentGames": [
       {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261230T073719.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T073539.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T073247.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T072958.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "defeat",
+        "battleTime": "20261230T072752.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T072559.000Z"
+      },
+      {
+        "brawler": "LOU",
+        "image": "assets/brawlers/16000041.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T072237.000Z"
+      },
+      {
         "brawler": "KAZE",
         "image": "assets/brawlers/16000094.png",
         "mode": "Brawl Ball",
         "result": "victory",
-        "battleTime": "20261227T191332.000Z"
+        "battleTime": "20261230T071853.000Z"
       },
       {
         "brawler": "KAZE",
         "image": "assets/brawlers/16000094.png",
         "mode": "Brawl Ball",
         "result": "defeat",
-        "battleTime": "20261218T060940.000Z"
+        "battleTime": "20261230T071759.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T071541.000Z"
+      },
+      {
+        "brawler": "KAZE",
+        "image": "assets/brawlers/16000094.png",
+        "mode": "Brawl Ball",
+        "result": "victory",
+        "battleTime": "20261230T071335.000Z"
       },
       {
         "brawler": "KAZE",
         "image": "assets/brawlers/16000094.png",
         "mode": "Brawl Ball",
         "result": "defeat",
-        "battleTime": "20261218T060828.000Z"
+        "battleTime": "20261230T071205.000Z"
       }
     ],
     "trophyModeCounts": {
       "Knockout": 35,
-      "Brawl Ball": 266,
+      "Brawl Ball": 279,
       "Hot Zone": 38,
       "Knockout5V5": 3,
       "Air Hockey": 11,
@@ -109355,7 +109418,7 @@
       "RUFFS": 2,
       "8-BIT": 3,
       "SURGE": 73,
-      "KAZE": 74,
+      "KAZE": 80,
       "BYRON": 14,
       "BO": 9,
       "MICO": 1,
@@ -109381,7 +109444,7 @@
       "MAISIE": 1,
       "NORI": 28,
       "PIERCE": 18,
-      "LOU": 25
+      "LOU": 32
     },
     "rankedModeCounts": {
       "Knockout": 132,
@@ -109969,19 +110032,6 @@
     ],
     "trackingSchemaVersion": 2,
     "seenBattleKeys": [
-      "20260929T214234.000Z:15000072:heist:heist:soloRanked",
-      "20260929T214400.000Z:15000072:heist:heist:soloRanked",
-      "20260929T214847.000Z:15000011:gemGrab:gemGrab:soloRanked",
-      "20260929T215117.000Z:15000011:gemGrab:gemGrab:soloRanked",
-      "20260929T215302.000Z:15000011:gemGrab:gemGrab:soloRanked",
-      "20260929T215627.000Z:15000144:brawlBall:brawlBall:ranked",
-      "20260929T215827.000Z:15000144:brawlBall:brawlBall:ranked",
-      "20260929T220217.000Z:15000144:brawlBall:brawlBall:ranked",
-      "20260929T220400.000Z:15000144:brawlBall:brawlBall:ranked",
-      "20260929T220535.000Z:15000144:brawlBall:brawlBall:ranked",
-      "20260929T220629.000Z:15000144:brawlBall:brawlBall:ranked",
-      "20260929T220738.000Z:15000144:brawlBall:brawlBall:ranked",
-      "20260929T220845.000Z:15000144:brawlBall:brawlBall:ranked",
       "20260929T221006.000Z:15000144:brawlBall:brawlBall:ranked",
       "20260929T221202.000Z:15000144:brawlBall:brawlBall:ranked",
       "20260929T223416.000Z:15000144:brawlBall:brawlBall:ranked",
@@ -110568,7 +110618,20 @@
       "20261218T060417.000Z:15000440:knockout:knockout:soloRanked",
       "20261218T060828.000Z:15000026:brawlBall:brawlBall:ranked",
       "20261218T060940.000Z:15000026:brawlBall:brawlBall:ranked",
-      "20261227T191332.000Z:15000024:brawlBall:brawlBall:ranked"
+      "20261227T191332.000Z:15000024:brawlBall:brawlBall:ranked",
+      "20261230T070939.000Z:15001378:brawlBall:brawlBall:ranked",
+      "20261230T071205.000Z:15001378:brawlBall:brawlBall:ranked",
+      "20261230T071335.000Z:15001378:brawlBall:brawlBall:ranked",
+      "20261230T071541.000Z:15001378:brawlBall:brawlBall:ranked",
+      "20261230T071759.000Z:15001378:brawlBall:brawlBall:ranked",
+      "20261230T071853.000Z:15001378:brawlBall:brawlBall:ranked",
+      "20261230T072237.000Z:15001378:brawlBall:brawlBall:ranked",
+      "20261230T072559.000Z:15001378:brawlBall:brawlBall:ranked",
+      "20261230T072752.000Z:15001378:brawlBall:brawlBall:ranked",
+      "20261230T072958.000Z:15001378:brawlBall:brawlBall:ranked",
+      "20261230T073247.000Z:15001378:brawlBall:brawlBall:ranked",
+      "20261230T073539.000Z:15001378:brawlBall:brawlBall:ranked",
+      "20261230T073719.000Z:15001378:brawlBall:brawlBall:ranked"
     ],
     "rankedGamesLog": [
       {
