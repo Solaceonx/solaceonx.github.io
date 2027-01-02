@@ -810,6 +810,11 @@ window.BRAWL_DATA = {
         "date": "2027-01-01",
         "label": "Jan 1",
         "trophies": 40601
+      },
+      {
+        "date": "2027-01-02",
+        "label": "Jan 2",
+        "trophies": 40601
       }
     ],
     "recentGames": [
@@ -1688,6 +1693,11 @@ window.BRAWL_DATA = {
         "date": "2027-01-01",
         "label": "Jan 1",
         "games": 650
+      },
+      {
+        "date": "2027-01-02",
+        "label": "Jan 2",
+        "games": 650
       }
     ],
     "lifetimeWinsHistory": [
@@ -2500,6 +2510,11 @@ window.BRAWL_DATA = {
         "date": "2027-01-01",
         "label": "Jan 1",
         "wins": 8813
+      },
+      {
+        "date": "2027-01-02",
+        "label": "Jan 2",
+        "wins": 8813
       }
     ],
     "winsHistory": [
@@ -3292,6 +3307,11 @@ window.BRAWL_DATA = {
         "date": "2027-01-01",
         "label": "Jan 1",
         "wins": 420
+      },
+      {
+        "date": "2027-01-02",
+        "label": "Jan 2",
+        "wins": 420
       }
     ],
     "lossesHistory": [
@@ -4083,6 +4103,11 @@ window.BRAWL_DATA = {
       {
         "date": "2027-01-01",
         "label": "Jan 1",
+        "losses": 225
+      },
+      {
+        "date": "2027-01-02",
+        "label": "Jan 2",
         "losses": 225
       }
     ],
@@ -5062,6 +5087,11 @@ window.BRAWL_DATA = {
         "date": "2027-01-01",
         "label": "Jan 1",
         "points": 5313
+      },
+      {
+        "date": "2027-01-02",
+        "label": "Jan 2",
+        "points": 5313
       }
     ],
     "gamesHistory": [
@@ -5853,6 +5883,11 @@ window.BRAWL_DATA = {
       {
         "date": "2027-01-01",
         "label": "Jan 1",
+        "games": 827
+      },
+      {
+        "date": "2027-01-02",
+        "label": "Jan 2",
         "games": 827
       }
     ],
@@ -6646,6 +6681,11 @@ window.BRAWL_DATA = {
         "date": "2027-01-01",
         "label": "Jan 1",
         "wins": 462
+      },
+      {
+        "date": "2027-01-02",
+        "label": "Jan 2",
+        "wins": 462
       }
     ],
     "lossesHistory": [
@@ -7437,6 +7477,11 @@ window.BRAWL_DATA = {
       {
         "date": "2027-01-01",
         "label": "Jan 1",
+        "losses": 363
+      },
+      {
+        "date": "2027-01-02",
+        "label": "Jan 2",
         "losses": 363
       }
     ],
